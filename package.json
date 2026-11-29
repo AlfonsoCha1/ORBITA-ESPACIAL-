@@ -1,0 +1,16 @@
+{
+  "name": "orbita-laboratorio-espacial",
+  "version": "1.0.0",
+  "description": "ÓRBITA — Laboratorio espacial: plataforma educativa 3D/2D de ingeniería espacial, observación de la Tierra y astronomía, con panel de administración. Un regalo de Alfonso Chavarín para Jorge Antonio Chavarín Montoya.",
+  "author": "Alfonso Chavarín",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node --watch server/server.mjs",
+    "reset:content": "node scripts/build-content.mjs --force",
+    "check": "node scripts/check.mjs"
+  }
+}

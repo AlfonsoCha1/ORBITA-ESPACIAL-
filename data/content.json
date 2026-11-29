@@ -1,0 +1,5540 @@
+{
+ "meta": {
+  "nombre": "ÓRBITA — Laboratorio espacial",
+  "version": 1,
+  "actualizado": "2026-11-29T08:30:34.460Z",
+  "verificado": "2026-11-29"
+ },
+ "sitio": [
+  {
+   "id": "principal",
+   "heroTitulo1": "Del aula al",
+   "heroTitulo2": "espacio",
+   "heroSubtitulo": "Explora el universo. Entiende la Tierra. Diseña el futuro.",
+   "dedicatoriaPara": "Jorge Antonio Chavarín Montoya",
+   "dedicatoriaDe": "Alfonso Chavarín",
+   "dedicatoriaTexto": "Para mi hermano mayor, que convirtió su pasión por el espacio en su camino profesional. Este laboratorio es tuyo: para explorar, aprender, diseñar y seguir construyendo tu camino entre satélites, rovers y estrellas.",
+   "mostrarIntro": true,
+   "aviso": "Los datos dinámicos (estados de misiones, cifras) se verificaron en fuentes oficiales el 29 de noviembre de 2026. Revisa siempre la fuente enlazada."
+  }
+ ],
+ "novedades": [
+  {
+   "id": "voyager-dia-luz",
+   "fecha": "2026-11-18",
+   "titulo": "Voyager 1 está a un día luz de la Tierra",
+   "resumen": "Una orden enviada hoy tarda 24 horas en llegar a la sonda, lanzada en 1977.",
+   "fuente": "https://science.nasa.gov/mission/voyager/"
+  },
+  {
+   "id": "bepi-mercurio",
+   "fecha": "2026-11-21",
+   "titulo": "BepiColombo inicia su inserción en órbita de Mercurio",
+   "resumen": "Comienza una secuencia de 16 maniobras; los orbitadores se separarán en diciembre.",
+   "fuente": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo"
+  },
+  {
+   "id": "hera-didymos",
+   "fecha": "2026-11-11",
+   "titulo": "Hera llegó al sistema de asteroides Didymos",
+   "resumen": "Estudiará el cráter y la órbita que dejó el impacto de DART.",
+   "fuente": "https://www.esa.int/Space_Safety/Hera"
+  },
+  {
+   "id": "mmx-despega",
+   "fecha": "2026-10-20",
+   "titulo": "Despega MMX rumbo a las lunas de Marte",
+   "resumen": "JAXA busca traer muestras de Fobos hacia 2031.",
+   "fuente": "https://www.mmx.jaxa.jp/en/"
+  },
+  {
+   "id": "esa-basura-2026",
+   "fecha": "2026-09-14",
+   "titulo": "ESA publica su Informe del Entorno Espacial 2026",
+   "resumen": "Advierte un crecimiento acelerado de objetos en órbita baja.",
+   "fuente": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2026"
+  },
+  {
+   "id": "roman-despega",
+   "fecha": "2026-08-30",
+   "titulo": "Despega el telescopio Nancy Grace Roman",
+   "resumen": "Mapeará el cielo para estudiar la energía oscura y encontrar exoplanetas.",
+   "fuente": "https://science.nasa.gov/mission/roman-space-telescope/"
+  },
+  {
+   "id": "artemis2",
+   "fecha": "2026-04-10",
+   "titulo": "Artemis II regresa tras rodear la Luna",
+   "resumen": "Cuatro astronautas volaron más lejos que cualquier humano anterior.",
+   "fuente": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  }
+ ],
+ "planetas": [
+  {
+   "id": "sol",
+   "nombre": "Sol",
+   "tipo": "Estrella",
+   "orden": 0,
+   "radioKm": 695700,
+   "distanciaUA": 0,
+   "periodoOrbitalDias": 0,
+   "rotacionHoras": 609.12,
+   "gravedad": 274,
+   "tempC": "≈ 5,500 °C en la superficie visible (fotosfera)",
+   "atmosfera": "Plasma: ~73 % hidrógeno y ~25 % helio (en masa)",
+   "composicion": "Gas ionizado (plasma) con fusión nuclear en el núcleo",
+   "lunas": "—",
+   "color": "#FFB454",
+   "dato": "Contiene alrededor del 99.8 % de toda la masa del Sistema Solar.",
+   "pregunta": "¿Por qué el viento solar puede afectar a los satélites y a las redes eléctricas en la Tierra?",
+   "misiones": [
+    "soho",
+    "aditya-l1"
+   ],
+   "fuente": "https://science.nasa.gov/sun/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "mercurio",
+   "nombre": "Mercurio",
+   "tipo": "Planeta rocoso",
+   "orden": 1,
+   "radioKm": 2440,
+   "distanciaUA": 0.387,
+   "periodoOrbitalDias": 88,
+   "rotacionHoras": 1407.6,
+   "gravedad": 3.7,
+   "tempC": "De −173 °C (noche) a 427 °C (día)",
+   "atmosfera": "Exosfera muy tenue (oxígeno, sodio, hidrógeno, helio, potasio)",
+   "composicion": "Núcleo metálico enorme (cerca del 85 % de su radio) y manto rocoso",
+   "lunas": "0",
+   "color": "#9A9A9A",
+   "dato": "Un día solar en Mercurio (de amanecer a amanecer) dura unos 176 días terrestres: más que su año.",
+   "pregunta": "¿Por qué un planeta tan cercano al Sol podría tener hielo en cráteres polares?",
+   "misiones": [
+    "bepicolombo"
+   ],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "venus",
+   "nombre": "Venus",
+   "tipo": "Planeta rocoso",
+   "orden": 2,
+   "radioKm": 6052,
+   "distanciaUA": 0.723,
+   "periodoOrbitalDias": 224.7,
+   "rotacionHoras": -5832.5,
+   "gravedad": 8.87,
+   "tempC": "≈ 464 °C en promedio",
+   "atmosfera": "96.5 % CO₂, 3.5 % N₂; presión ~92 veces la terrestre; nubes de ácido sulfúrico",
+   "composicion": "Rocoso, tamaño parecido a la Tierra",
+   "lunas": "0",
+   "color": "#E8C27A",
+   "dato": "Gira al revés (rotación retrógrada) y tan lento que su día sideral es más largo que su año.",
+   "pregunta": "¿Qué nos enseña el efecto invernadero extremo de Venus sobre el clima de la Tierra?",
+   "misiones": [],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "tierra",
+   "nombre": "Tierra",
+   "tipo": "Planeta rocoso",
+   "orden": 3,
+   "radioKm": 6371,
+   "distanciaUA": 1,
+   "periodoOrbitalDias": 365.25,
+   "rotacionHoras": 23.93,
+   "gravedad": 9.81,
+   "tempC": "≈ 15 °C en promedio",
+   "atmosfera": "78 % N₂, 21 % O₂, argón, vapor de agua y CO₂",
+   "composicion": "Núcleo de hierro-níquel, manto de silicatos, corteza y océanos de agua líquida",
+   "lunas": "1",
+   "color": "#49A6F2",
+   "dato": "Es el único lugar donde sabemos que existe vida. Los satélites de observación la miran a diario.",
+   "pregunta": "¿Qué cambia más rápido en México visto desde el espacio: bosques, costas o ciudades?",
+   "misiones": [
+    "landsat-9",
+    "terra",
+    "aqua",
+    "sentinel-2",
+    "nisar",
+    "goes-19"
+   ],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "marte",
+   "nombre": "Marte",
+   "tipo": "Planeta rocoso",
+   "orden": 4,
+   "radioKm": 3390,
+   "distanciaUA": 1.524,
+   "periodoOrbitalDias": 687,
+   "rotacionHoras": 24.6,
+   "gravedad": 3.71,
+   "tempC": "≈ −65 °C en promedio",
+   "atmosfera": "95 % CO₂; presión menor al 1 % de la terrestre",
+   "composicion": "Rocoso; óxidos de hierro le dan su color",
+   "lunas": "2 (Fobos y Deimos)",
+   "color": "#D0623C",
+   "dato": "Tiene el volcán más alto conocido del Sistema Solar: Olympus Mons, unas 2.5 veces la altura del Everest.",
+   "pregunta": "¿Qué podríamos descubrir en las rocas de un antiguo lago marciano?",
+   "misiones": [
+    "perseverance",
+    "curiosity",
+    "tianwen-1",
+    "hope",
+    "mmx",
+    "mars-sample-return"
+   ],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "jupiter",
+   "nombre": "Júpiter",
+   "tipo": "Gigante gaseoso",
+   "orden": 5,
+   "radioKm": 69911,
+   "distanciaUA": 5.2,
+   "periodoOrbitalDias": 4333,
+   "rotacionHoras": 9.9,
+   "gravedad": 24.79,
+   "tempC": "≈ −110 °C en la cima de las nubes",
+   "atmosfera": "≈ 90 % H₂ y ≈ 10 % He, con amoniaco y metano",
+   "composicion": "Gas y líquido; posible núcleo difuso",
+   "lunas": "Más de 90 conocidas (la cifra cambia con nuevos descubrimientos)",
+   "color": "#D9B38C",
+   "dato": "La Gran Mancha Roja es una tormenta más grande que la Tierra, observada desde hace siglos.",
+   "pregunta": "¿Puede haber un océano habitable bajo el hielo de una de sus lunas?",
+   "misiones": [
+    "juno",
+    "europa-clipper",
+    "juice"
+   ],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "saturno",
+   "nombre": "Saturno",
+   "tipo": "Gigante gaseoso",
+   "orden": 6,
+   "radioKm": 58232,
+   "distanciaUA": 9.58,
+   "periodoOrbitalDias": 10759,
+   "rotacionHoras": 10.7,
+   "gravedad": 10.44,
+   "tempC": "≈ −140 °C en la cima de las nubes",
+   "atmosfera": "Hidrógeno y helio",
+   "composicion": "Gas y líquido; densidad media menor que la del agua",
+   "lunas": "Más de 270 conocidas (la cifra cambia)",
+   "color": "#E3CF95",
+   "dato": "Sus anillos miden cientos de miles de kilómetros de ancho pero en muchas zonas solo decenas de metros de grosor.",
+   "pregunta": "¿Por qué Titán es un laboratorio para entender la química previa a la vida?",
+   "misiones": [],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "urano",
+   "nombre": "Urano",
+   "tipo": "Gigante helado",
+   "orden": 7,
+   "radioKm": 25362,
+   "distanciaUA": 19.2,
+   "periodoOrbitalDias": 30687,
+   "rotacionHoras": -17.2,
+   "gravedad": 8.69,
+   "tempC": "≈ −195 °C",
+   "atmosfera": "Hidrógeno, helio y metano (el metano le da su color)",
+   "composicion": "Mezcla de \"hielos\" (agua, amoniaco, metano) sobre núcleo rocoso",
+   "lunas": "Más de 25 conocidas",
+   "color": "#7FDDE8",
+   "dato": "Su eje está inclinado unos 98°: gira prácticamente \"acostado\".",
+   "pregunta": "¿Qué pudo haber inclinado tanto a un planeta entero?",
+   "misiones": [],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "neptuno",
+   "nombre": "Neptuno",
+   "tipo": "Gigante helado",
+   "orden": 8,
+   "radioKm": 24622,
+   "distanciaUA": 30.05,
+   "periodoOrbitalDias": 60190,
+   "rotacionHoras": 16.1,
+   "gravedad": 11.15,
+   "tempC": "≈ −200 °C",
+   "atmosfera": "Hidrógeno, helio y metano",
+   "composicion": "Hielos y núcleo rocoso",
+   "lunas": "16 conocidas",
+   "color": "#3F6FE0",
+   "dato": "Fue el primer planeta encontrado con matemáticas antes que con un telescopio (1846).",
+   "pregunta": "¿Cómo se predice un planeta que nadie ha visto?",
+   "misiones": [
+    "voyager-1"
+   ],
+   "fuente": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "verificado": "2026-11-29"
+  }
+ ],
+ "lunas": [
+  {
+   "id": "luna",
+   "nombre": "Luna",
+   "planeta": "tierra",
+   "radioKm": 1737,
+   "dato": "Se aleja de la Tierra unos 3.8 cm por año; lo sabemos por rayos láser rebotados en retrorreflectores dejados por misiones Apolo.",
+   "importancia": "Es el siguiente paso de la exploración humana y un archivo geológico de la historia temprana del Sistema Solar.",
+   "pistas": [
+    "Siempre nos muestra casi la misma cara.",
+    "Doce personas han caminado sobre ella.",
+    "En 2026 Artemis II llevó astronautas a su alrededor."
+   ],
+   "misiones": [
+    "artemis-ii",
+    "chandrayaan-3",
+    "change-6",
+    "slim",
+    "danuri",
+    "colmena"
+   ]
+  },
+  {
+   "id": "fobos",
+   "nombre": "Fobos",
+   "planeta": "marte",
+   "radioKm": 11,
+   "dato": "Orbita tan cerca de Marte que se acerca poco a poco; en decenas de millones de años podría romperse o caer.",
+   "importancia": "MMX (JAXA) busca traer la primera muestra de una luna de Marte.",
+   "pistas": [
+    "Tiene forma de papa.",
+    "Da más de tres vueltas a su planeta en un día marciano.",
+    "Su nombre significa \"miedo\"."
+   ],
+   "misiones": [
+    "mmx"
+   ]
+  },
+  {
+   "id": "io",
+   "nombre": "Ío",
+   "planeta": "jupiter",
+   "radioKm": 1822,
+   "dato": "Es el cuerpo con más actividad volcánica conocida del Sistema Solar.",
+   "importancia": "Muestra cómo las mareas gravitacionales pueden calentar el interior de un mundo.",
+   "pistas": [
+    "Su superficie amarilla está cubierta de azufre.",
+    "Cientos de volcanes activos.",
+    "Es la luna galileana más cercana a su planeta."
+   ],
+   "misiones": [
+    "juno"
+   ]
+  },
+  {
+   "id": "europa",
+   "nombre": "Europa",
+   "planeta": "jupiter",
+   "radioKm": 1561,
+   "dato": "Hay fuerte evidencia de un océano de agua salada bajo su corteza de hielo.",
+   "importancia": "Es uno de los mejores lugares para evaluar la habitabilidad (no para afirmar que hay vida).",
+   "pistas": [
+    "Superficie de hielo surcada por grietas.",
+    "Probable océano bajo el hielo.",
+    "Europa Clipper llegará a su sistema en 2030."
+   ],
+   "misiones": [
+    "europa-clipper",
+    "juice"
+   ]
+  },
+  {
+   "id": "ganimedes",
+   "nombre": "Ganímedes",
+   "planeta": "jupiter",
+   "radioKm": 2634,
+   "dato": "Es la luna más grande del Sistema Solar, más grande que Mercurio, y tiene su propio campo magnético.",
+   "importancia": "JUICE (ESA) será la primera nave en orbitar una luna distinta a la nuestra.",
+   "pistas": [
+    "Más grande que el planeta Mercurio.",
+    "Tiene campo magnético propio.",
+    "Destino final de JUICE."
+   ],
+   "misiones": [
+    "juice"
+   ]
+  },
+  {
+   "id": "calisto",
+   "nombre": "Calisto",
+   "planeta": "jupiter",
+   "radioKm": 2410,
+   "dato": "Una de las superficies más craterizadas conocidas: casi no ha cambiado en miles de millones de años.",
+   "importancia": "Sirve como registro antiguo de impactos.",
+   "pistas": [
+    "Oscura y llena de cráteres.",
+    "La más lejana de las lunas galileanas.",
+    "Casi sin actividad geológica."
+   ],
+   "misiones": [
+    "juice"
+   ]
+  },
+  {
+   "id": "titan",
+   "nombre": "Titán",
+   "planeta": "saturno",
+   "radioKm": 2575,
+   "dato": "Tiene una atmósfera densa de nitrógeno y lagos de metano y etano líquidos.",
+   "importancia": "Su química orgánica ayuda a estudiar procesos anteriores a la vida.",
+   "pistas": [
+    "Atmósfera más densa que la terrestre.",
+    "Lagos que no son de agua.",
+    "La sonda Huygens aterrizó ahí en 2005."
+   ],
+   "misiones": []
+  },
+  {
+   "id": "encelado",
+   "nombre": "Encélado",
+   "planeta": "saturno",
+   "radioKm": 252,
+   "dato": "Lanza chorros de vapor de agua y hielo desde su polo sur; Cassini voló a través de ellos.",
+   "importancia": "Muestra que un mundo pequeño puede tener un océano interno activo.",
+   "pistas": [
+    "Pequeña y muy brillante.",
+    "Géiseres en su polo sur.",
+    "Alimenta uno de los anillos de su planeta."
+   ],
+   "misiones": []
+  },
+  {
+   "id": "triton",
+   "nombre": "Tritón",
+   "planeta": "neptuno",
+   "radioKm": 1353,
+   "dato": "Gira en sentido contrario a la rotación de su planeta: probablemente fue capturado.",
+   "importancia": "Posible objeto del Cinturón de Kuiper atrapado por Neptuno.",
+   "pistas": [
+    "Órbita retrógrada.",
+    "Voyager 2 vio géiseres de nitrógeno en 1989.",
+    "La luna grande de un gigante helado."
+   ],
+   "misiones": [
+    "voyager-1"
+   ]
+  }
+ ],
+ "exoplanetas": [
+  {
+   "id": "51-peg-b",
+   "nombre": "51 Pegasi b",
+   "estrella": "51 Pegasi (tipo solar)",
+   "distanciaAL": 50,
+   "metodo": "Velocidad radial",
+   "anio": 1995,
+   "tipo": "Júpiter caliente",
+   "dato": "Primer exoplaneta hallado alrededor de una estrella parecida al Sol. Sus descubridores (Mayor y Queloz) recibieron el Nobel de Física 2019.",
+   "cautela": "Demasiado caliente para la vida como la conocemos."
+  },
+  {
+   "id": "trappist-1",
+   "nombre": "Sistema TRAPPIST-1",
+   "estrella": "TRAPPIST-1 (enana roja ultrafría)",
+   "distanciaAL": 40,
+   "metodo": "Tránsito",
+   "anio": 2017,
+   "tipo": "Siete planetas rocosos",
+   "dato": "Siete planetas del tamaño de la Tierra; varios en la zona donde podría existir agua líquida.",
+   "cautela": "Las enanas rojas lanzan fulguraciones que podrían arrancar atmósferas; el telescopio Webb sigue estudiándolos."
+  },
+  {
+   "id": "proxima-b",
+   "nombre": "Proxima Centauri b",
+   "estrella": "Proxima Centauri",
+   "distanciaAL": 4.2,
+   "metodo": "Velocidad radial",
+   "anio": 2016,
+   "tipo": "Planeta probablemente rocoso",
+   "dato": "Orbita la estrella más cercana al Sol, dentro de su zona habitable.",
+   "cautela": "No sabemos si tiene atmósfera. \"Zona habitable\" no significa \"habitado\"."
+  },
+  {
+   "id": "kepler-186f",
+   "nombre": "Kepler-186f",
+   "estrella": "Kepler-186",
+   "distanciaAL": 580,
+   "metodo": "Tránsito",
+   "anio": 2014,
+   "tipo": "Tamaño terrestre",
+   "dato": "Primer planeta del tamaño de la Tierra confirmado en la zona habitable de otra estrella.",
+   "cautela": "Conocemos su tamaño, no su composición ni su atmósfera."
+  },
+  {
+   "id": "k2-18-b",
+   "nombre": "K2-18 b",
+   "estrella": "K2-18 (enana roja)",
+   "distanciaAL": 124,
+   "metodo": "Tránsito",
+   "anio": 2015,
+   "tipo": "Sub-Neptuno",
+   "dato": "El telescopio Webb detectó metano y dióxido de carbono en su atmósfera.",
+   "cautela": "Las afirmaciones sobre posibles biofirmas son debatidas y no están confirmadas."
+  },
+  {
+   "id": "wasp-39-b",
+   "nombre": "WASP-39 b",
+   "estrella": "WASP-39",
+   "distanciaAL": 700,
+   "metodo": "Tránsito",
+   "anio": 2011,
+   "tipo": "Saturno caliente",
+   "dato": "Webb obtuvo ahí la primera detección clara de CO₂ en la atmósfera de un exoplaneta (2022).",
+   "cautela": "Es un mundo gaseoso y muy caliente."
+  },
+  {
+   "id": "hd-209458-b",
+   "nombre": "HD 209458 b",
+   "estrella": "HD 209458",
+   "distanciaAL": 159,
+   "metodo": "Tránsito",
+   "anio": 1999,
+   "tipo": "Júpiter caliente",
+   "dato": "Primer exoplaneta visto en tránsito y uno de los primeros con atmósfera detectada.",
+   "cautela": "Su atmósfera se escapa lentamente por el calor de su estrella."
+  },
+  {
+   "id": "kepler-16b",
+   "nombre": "Kepler-16b",
+   "estrella": "Sistema de dos estrellas",
+   "distanciaAL": 245,
+   "metodo": "Tránsito",
+   "anio": 2011,
+   "tipo": "Gigante gaseoso circumbinario",
+   "dato": "Gira alrededor de dos soles a la vez.",
+   "cautela": "Es gaseoso y frío."
+  }
+ ],
+ "agencias": [
+  {
+   "id": "nasa",
+   "nombre": "Administración Nacional de Aeronáutica y el Espacio",
+   "siglas": "NASA",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "agencia-publica",
+   "fundada": 1958,
+   "sede": {
+    "ciudad": "Washington D. C.",
+    "lat": 38.883,
+    "lon": -77.016
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro Espacial Kennedy (Florida)",
+     "lat": 28.573,
+     "lon": -80.649
+    }
+   ],
+   "descripcion": "Agencia civil de EE. UU. para ciencia espacial, exploración humana, aeronáutica y observación de la Tierra. Opera centros como JPL, Goddard y Johnson, y publica gran parte de sus datos de forma abierta.",
+   "web": "https://www.nasa.gov",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "noaa",
+   "nombre": "Administración Nacional Oceánica y Atmosférica",
+   "siglas": "NOAA",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "agencia-publica",
+   "fundada": 1970,
+   "sede": {
+    "ciudad": "Silver Spring, Maryland",
+    "lat": 38.99,
+    "lon": -77.03
+   },
+   "lanzamiento": [],
+   "descripcion": "Opera satélites meteorológicos como la serie GOES, cuyas imágenes usa también el Servicio Meteorológico Nacional de México.",
+   "web": "https://www.noaa.gov",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "usgs",
+   "nombre": "Servicio Geológico de EE. UU.",
+   "siglas": "USGS",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "agencia-publica",
+   "fundada": 1879,
+   "sede": {
+    "ciudad": "Reston, Virginia",
+    "lat": 38.947,
+    "lon": -77.367
+   },
+   "lanzamiento": [],
+   "descripcion": "Opera los satélites Landsat junto con NASA y distribuye su archivo de forma gratuita desde 2008.",
+   "web": "https://www.usgs.gov/landsat-missions",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa",
+   "nombre": "Agencia Espacial Europea",
+   "siglas": "ESA",
+   "pais": "Europa (organización intergubernamental)",
+   "region": "europa",
+   "tipo": "org-internacional",
+   "fundada": 1975,
+   "sede": {
+    "ciudad": "París",
+    "lat": 48.849,
+    "lon": 2.303
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Puerto espacial europeo, Kurú (Guayana Francesa)",
+     "lat": 5.236,
+     "lon": -52.769
+    }
+   ],
+   "descripcion": "Reúne a más de 20 Estados miembros que financian programas comunes. Su puerto espacial está en Sudamérica, no en Europa: un ejemplo de que el país de una agencia no es el lugar de lanzamiento.",
+   "web": "https://www.esa.int",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "cnes",
+   "nombre": "Centro Nacional de Estudios Espaciales",
+   "siglas": "CNES",
+   "pais": "Francia",
+   "region": "europa",
+   "tipo": "agencia-publica",
+   "fundada": 1961,
+   "sede": {
+    "ciudad": "París",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "lanzamiento": [],
+   "descripcion": "Agencia francesa; socia de MMX, SWOT y muchas misiones de la ESA.",
+   "web": "https://cnes.fr",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "dlr",
+   "nombre": "Centro Aeroespacial Alemán",
+   "siglas": "DLR",
+   "pais": "Alemania",
+   "region": "europa",
+   "tipo": "centro-investigacion",
+   "fundada": 1969,
+   "sede": {
+    "ciudad": "Colonia",
+    "lat": 50.85,
+    "lon": 7.12
+   },
+   "lanzamiento": [],
+   "descripcion": "Investigación aeroespacial alemana; codesarrolló el rover Idefix de MMX con CNES.",
+   "web": "https://www.dlr.de",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "eumetsat",
+   "nombre": "Organización Europea para la Explotación de Satélites Meteorológicos",
+   "siglas": "EUMETSAT",
+   "pais": "Europa (organización intergubernamental)",
+   "region": "europa",
+   "tipo": "org-internacional",
+   "fundada": 1986,
+   "sede": {
+    "ciudad": "Darmstadt",
+    "lat": 49.87,
+    "lon": 8.65
+   },
+   "lanzamiento": [],
+   "descripcion": "Opera satélites meteorológicos europeos y servicios de datos climáticos.",
+   "web": "https://www.eumetsat.int",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "jaxa",
+   "nombre": "Agencia Japonesa de Exploración Aeroespacial",
+   "siglas": "JAXA",
+   "pais": "Japón",
+   "region": "asia-pacifico",
+   "tipo": "agencia-publica",
+   "fundada": 2003,
+   "sede": {
+    "ciudad": "Chōfu, Tokio",
+    "lat": 35.68,
+    "lon": 139.56
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro Espacial de Tanegashima",
+     "lat": 30.4,
+     "lon": 130.97
+    }
+   ],
+   "descripcion": "Responsable de misiones como SLIM, Hayabusa2 y MMX, y socia de BepiColombo.",
+   "web": "https://global.jaxa.jp",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "isro",
+   "nombre": "Organización de Investigación Espacial de la India",
+   "siglas": "ISRO",
+   "pais": "India",
+   "region": "asia-pacifico",
+   "tipo": "agencia-publica",
+   "fundada": 1969,
+   "sede": {
+    "ciudad": "Bengaluru",
+    "lat": 13.03,
+    "lon": 77.57
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro Espacial Satish Dhawan, Sriharikota",
+     "lat": 13.72,
+     "lon": 80.23
+    }
+   ],
+   "descripcion": "Aterrizó cerca del polo sur lunar con Chandrayaan-3 y lanzó NISAR junto con NASA.",
+   "web": "https://www.isro.gov.in",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "cnsa",
+   "nombre": "Administración Nacional del Espacio de China",
+   "siglas": "CNSA",
+   "pais": "China",
+   "region": "asia-pacifico",
+   "tipo": "agencia-publica",
+   "fundada": 1993,
+   "sede": {
+    "ciudad": "Pekín",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro de Lanzamiento de Wenchang",
+     "lat": 19.61,
+     "lon": 110.95
+    },
+    {
+     "nombre": "Centro de Lanzamiento de Jiuquan",
+     "lat": 40.96,
+     "lon": 100.29
+    }
+   ],
+   "descripcion": "Programa Chang’e (Luna) y Tianwen (Marte y asteroides). Trajo las primeras muestras de la cara oculta de la Luna (Chang’e-6, 2024).",
+   "web": "https://www.cnsa.gov.cn/english/",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "kasa",
+   "nombre": "Administración Aeroespacial de Corea",
+   "siglas": "KASA",
+   "pais": "Corea del Sur",
+   "region": "asia-pacifico",
+   "tipo": "agencia-publica",
+   "fundada": 2024,
+   "sede": {
+    "ciudad": "Sacheon",
+    "lat": 35,
+    "lon": 128.06
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro Espacial Naro",
+     "lat": 34.43,
+     "lon": 127.53
+    }
+   ],
+   "descripcion": "Creada el 27 de mayo de 2024. KARI sigue existiendo como instituto de investigación bajo su dirección (cohete Nuri, orbitador lunar Danuri).",
+   "web": "https://www.kasa.go.kr",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "roscosmos",
+   "nombre": "Corporación Estatal Roscosmos",
+   "siglas": "Roscosmos",
+   "pais": "Rusia",
+   "region": "europa",
+   "tipo": "agencia-publica",
+   "fundada": 1992,
+   "sede": {
+    "ciudad": "Moscú",
+    "lat": 55.78,
+    "lon": 37.6
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Cosmódromo de Baikonur (en Kazajistán, arrendado)",
+     "lat": 45.96,
+     "lon": 63.31
+    },
+    {
+     "nombre": "Cosmódromo de Vostochny",
+     "lat": 51.88,
+     "lon": 128.33
+    }
+   ],
+   "descripcion": "Socia de la Estación Espacial Internacional. Baikonur está en Kazajistán: otro caso donde agencia y sitio de lanzamiento están en países distintos.",
+   "web": "https://www.roscosmos.ru",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "csa",
+   "nombre": "Agencia Espacial Canadiense",
+   "siglas": "CSA / ASC",
+   "pais": "Canadá",
+   "region": "canada",
+   "tipo": "agencia-publica",
+   "fundada": 1989,
+   "sede": {
+    "ciudad": "Saint-Hubert, Quebec",
+    "lat": 45.52,
+    "lon": -73.39
+   },
+   "lanzamiento": [],
+   "descripcion": "Brazos robóticos Canadarm y el astronauta Jeremy Hansen en Artemis II (2026), primer no estadounidense en viajar más allá de la órbita baja.",
+   "web": "https://www.asc-csa.gc.ca",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "aem",
+   "nombre": "Agencia Espacial Mexicana",
+   "siglas": "AEM",
+   "pais": "México",
+   "region": "mexico",
+   "tipo": "agencia-publica",
+   "fundada": 2010,
+   "sede": {
+    "ciudad": "Ciudad de México",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "lanzamiento": [],
+   "descripcion": "Organismo descentralizado sectorizado en la Agencia de Transformación Digital y Telecomunicaciones (ATDT) desde enero de 2025. En 2026 la prensa reporta incertidumbre institucional, recortes y la renuncia de su director en julio de 2026. Apoyó AzTechSat-1 y Colmena.",
+   "web": "https://www.gob.mx/aem",
+   "nota": "Situación en cambio: verifica en gob.mx antes de citar su estructura actual.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "alce",
+   "nombre": "Agencia Latinoamericana y Caribeña del Espacio",
+   "siglas": "ALCE",
+   "pais": "América Latina y el Caribe (organismo regional)",
+   "region": "latinoamerica",
+   "tipo": "org-internacional",
+   "fundada": 2021,
+   "sede": {
+    "ciudad": "Sede en México (según su convenio constitutivo)",
+    "lat": 19.36,
+    "lon": -99.18
+   },
+   "lanzamiento": [],
+   "descripcion": "Constituida en septiembre de 2021 en la cumbre de la CELAC, impulsada por México y Argentina, para coordinar cooperación espacial regional.",
+   "web": "https://cja.sre.gob.mx",
+   "nota": "Estado operativo por documentar con fuentes oficiales vigentes.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "aeb",
+   "nombre": "Agencia Espacial Brasileña",
+   "siglas": "AEB",
+   "pais": "Brasil",
+   "region": "latinoamerica",
+   "tipo": "agencia-publica",
+   "fundada": 1994,
+   "sede": {
+    "ciudad": "Brasilia",
+    "lat": -15.79,
+    "lon": -47.88
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Centro de Lanzamiento de Alcântara",
+     "lat": -2.37,
+     "lon": -44.4
+    }
+   ],
+   "descripcion": "Coordina el programa espacial de Brasil; el INPE desarrolló el satélite de observación Amazonia-1.",
+   "web": "https://www.gov.br/aeb",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "conae",
+   "nombre": "Comisión Nacional de Actividades Espaciales",
+   "siglas": "CONAE",
+   "pais": "Argentina",
+   "region": "latinoamerica",
+   "tipo": "agencia-publica",
+   "fundada": 1991,
+   "sede": {
+    "ciudad": "Buenos Aires",
+    "lat": -34.6,
+    "lon": -58.38
+   },
+   "lanzamiento": [],
+   "descripcion": "Desarrolló los satélites radar SAOCOM (banda L), usados para humedad del suelo y emergencias.",
+   "web": "https://www.argentina.gob.ar/ciencia/conae",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "afsa",
+   "nombre": "Agencia Espacial Africana",
+   "siglas": "AfSA",
+   "pais": "Unión Africana (organismo continental)",
+   "region": "africa",
+   "tipo": "org-internacional",
+   "fundada": 2025,
+   "sede": {
+    "ciudad": "El Cairo (Ciudad Espacial de Egipto)",
+    "lat": 30.03,
+    "lon": 31.47
+   },
+   "lanzamiento": [],
+   "descripcion": "Inaugurada formalmente el 20 de abril de 2025 para coordinar los programas espaciales de los países africanos.",
+   "web": "https://au.int",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "uaesa",
+   "nombre": "Centro Espacial Mohammed bin Rashid",
+   "siglas": "MBRSC",
+   "pais": "Emiratos Árabes Unidos",
+   "region": "medio-oriente",
+   "tipo": "agencia-publica",
+   "fundada": 2006,
+   "sede": {
+    "ciudad": "Dubái",
+    "lat": 25.23,
+    "lon": 55.39
+   },
+   "lanzamiento": [],
+   "descripcion": "Desarrolló la sonda Hope (Al-Amal), en órbita de Marte desde 2021, lanzada desde Japón.",
+   "web": "https://www.mbrsc.ae",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "spacex",
+   "nombre": "Space Exploration Technologies",
+   "siglas": "SpaceX",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "empresa",
+   "fundada": 2002,
+   "sede": {
+    "ciudad": "Starbase, Texas",
+    "lat": 25.997,
+    "lon": -97.156
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Complejo de Lanzamiento 40, Cabo Cañaveral",
+     "lat": 28.562,
+     "lon": -80.577
+    }
+   ],
+   "descripcion": "Empresa privada de cohetes reutilizables (Falcon 9, Falcon Heavy) y satélites; lanza misiones de NASA bajo contrato. No es una agencia.",
+   "web": "https://www.spacex.com",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "rocketlab",
+   "nombre": "Rocket Lab",
+   "siglas": "Rocket Lab",
+   "pais": "Estados Unidos / Nueva Zelanda",
+   "region": "asia-pacifico",
+   "tipo": "empresa",
+   "fundada": 2006,
+   "sede": {
+    "ciudad": "Long Beach, California",
+    "lat": 33.77,
+    "lon": -118.19
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Península de Mahia (Nueva Zelanda)",
+     "lat": -39.26,
+     "lon": 177.86
+    }
+   ],
+   "descripcion": "Empresa de cohetes pequeños (Electron) y naves; lanza desde Nueva Zelanda y EE. UU.",
+   "web": "https://www.rocketlabcorp.com",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet",
+   "nombre": "Planet Labs PBC",
+   "siglas": "Planet",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "empresa",
+   "fundada": 2010,
+   "sede": {
+    "ciudad": "San Francisco",
+    "lat": 37.77,
+    "lon": -122.41
+   },
+   "lanzamiento": [],
+   "descripcion": "Opera constelaciones comerciales de observación de la Tierra (PlanetScope, SkySat) y ofrece APIs de datos. Tiene un programa de Educación e Investigación para universitarios.",
+   "web": "https://docs.planet.com",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "unam",
+   "nombre": "Universidad Nacional Autónoma de México",
+   "siglas": "UNAM",
+   "pais": "México",
+   "region": "mexico",
+   "tipo": "universidad",
+   "fundada": 1910,
+   "sede": {
+    "ciudad": "Ciudad de México",
+    "lat": 19.33,
+    "lon": -99.19
+   },
+   "lanzamiento": [],
+   "descripcion": "Su Laboratorio de Instrumentación Espacial (LINX, Instituto de Ciencias Nucleares) desarrolló Colmena, la primera misión mexicana con destino a la Luna.",
+   "web": "https://linx.nucleares.unam.mx",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "upaep",
+   "nombre": "Universidad Popular Autónoma del Estado de Puebla",
+   "siglas": "UPAEP",
+   "pais": "México",
+   "region": "mexico",
+   "tipo": "universidad",
+   "fundada": 1973,
+   "sede": {
+    "ciudad": "Puebla",
+    "lat": 19.04,
+    "lon": -98.2
+   },
+   "lanzamiento": [],
+   "descripcion": "Estudiantes y profesores construyeron AzTechSat-1, desplegado desde la Estación Espacial Internacional en 2020.",
+   "web": "https://upaep.mx",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "surrey",
+   "nombre": "University of Surrey – Surrey Space Centre",
+   "siglas": "Surrey",
+   "pais": "Reino Unido",
+   "region": "europa",
+   "tipo": "universidad",
+   "fundada": 1966,
+   "sede": {
+    "ciudad": "Guildford",
+    "lat": 51.24,
+    "lon": -0.59
+   },
+   "lanzamiento": [],
+   "descripcion": "Centro pionero en satélites pequeños. Ahí Jorge hizo su maestría en Space Engineering y su tesis sobre control con rueda de reacción.",
+   "web": "https://www.surrey.ac.uk/surrey-space-centre",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "ussf",
+   "nombre": "Fuerza Espacial de Estados Unidos",
+   "siglas": "USSF",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "agencia-publica",
+   "fundada": 2019,
+   "sede": {
+    "ciudad": "Arlington, Virginia",
+    "lat": 38.87,
+    "lon": -77.06
+   },
+   "lanzamiento": [
+    {
+     "nombre": "Base de la Fuerza Espacial Vandenberg",
+     "lat": 34.74,
+     "lon": -120.57
+    }
+   ],
+   "descripcion": "Rama militar que opera la constelación GPS, de uso civil gratuito en todo el mundo.",
+   "web": "https://www.gps.gov",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "sct",
+   "nombre": "Secretaría de Comunicaciones y Transportes (histórico)",
+   "siglas": "SCT",
+   "pais": "México",
+   "region": "mexico",
+   "tipo": "agencia-publica",
+   "fundada": 1891,
+   "sede": {
+    "ciudad": "Ciudad de México",
+    "lat": 19.4,
+    "lon": -99.15
+   },
+   "lanzamiento": [],
+   "descripcion": "Responsable del sistema satelital Morelos en 1985. Hoy las funciones satelitales del gobierno se reorganizaron (Mexsat, ATDT).",
+   "web": "https://www.gob.mx",
+   "nota": "Entrada histórica.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "astrobotic",
+   "nombre": "Astrobotic Technology",
+   "siglas": "Astrobotic",
+   "pais": "Estados Unidos",
+   "region": "estados-unidos",
+   "tipo": "empresa",
+   "fundada": 2007,
+   "sede": {
+    "ciudad": "Pittsburgh",
+    "lat": 40.44,
+    "lon": -79.99
+   },
+   "lanzamiento": [],
+   "descripcion": "Construyó el módulo lunar Peregrine que llevó a Colmena (UNAM) en 2024.",
+   "web": "https://www.astrobotic.com",
+   "verificado": "2026-11-29"
+  }
+ ],
+ "misiones": [
+  {
+   "verificado": "2026-11-29",
+   "id": "artemis-ii",
+   "nombre": "Artemis II",
+   "agencias": [
+    "nasa",
+    "csa"
+   ],
+   "region": "estados-unidos",
+   "destino": "luna",
+   "tipo": "tripulada",
+   "anio": 2026,
+   "estado": "completada",
+   "objetivo": "Primer vuelo tripulado de la nave Orion alrededor de la Luna para probar sus sistemas con personas a bordo.",
+   "instrumentos": "Nave Orion, cohete SLS, cámaras y sistemas de soporte vital",
+   "problema": "Validar que una nave puede llevar humanos al espacio profundo y regresarlos con seguridad.",
+   "socios": "NASA y la Agencia Espacial Canadiense (astronauta Jeremy Hansen); ESA aporta el módulo de servicio de Orion.",
+   "resultados": "Despegó el 1 de abril de 2026 y amerizó el 10 de abril de 2026 tras sobrevolar la Luna; la tripulación vio zonas de la cara oculta.",
+   "como": {
+    "instrumento": "Telemetría de Orion y fotografías de la tripulación",
+    "dato": "Distancia récord para humanos y desempeño del escudo térmico",
+    "limitacion": "Fue una prueba sin alunizaje: Artemis III es la que intentará descender."
+   },
+   "fuente": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+   "temas": [
+    "luna",
+    "humanos"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "perseverance",
+   "nombre": "Perseverance (Mars 2020)",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "marte",
+   "tipo": "rover",
+   "anio": 2020,
+   "estado": "activa",
+   "objetivo": "Buscar señales de vida microbiana antigua en el cráter Jezero y recolectar muestras de roca.",
+   "instrumentos": "Mastcam-Z, SuperCam, PIXL, SHERLOC, RIMFAX, MOXIE (experimento de oxígeno) y el helicóptero Ingenuity",
+   "problema": "¿Hubo vida en Marte cuando tenía agua líquida?",
+   "socios": "Instrumentos con participación de Francia (CNES), España y Noruega.",
+   "resultados": "Ha sellado decenas de tubos con muestras. Ingenuity realizó el primer vuelo motorizado en otro planeta (2021) y terminó su misión en enero de 2024.",
+   "como": {
+    "instrumento": "PIXL y SHERLOC (espectrómetros)",
+    "dato": "Mapas de composición química a escala de milímetros",
+    "limitacion": "Confirmar vida pasada requeriría analizar muestras en laboratorios de la Tierra."
+   },
+   "fuente": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+   "temas": [
+    "marte",
+    "robots"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "curiosity",
+   "nombre": "Curiosity (MSL)",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "marte",
+   "tipo": "rover",
+   "anio": 2011,
+   "estado": "activa",
+   "objetivo": "Evaluar si el cráter Gale tuvo condiciones habitables.",
+   "instrumentos": "ChemCam, SAM (laboratorio químico), CheMin, cámaras",
+   "problema": "¿Marte tuvo ambientes con agua, energía y química favorables a la vida?",
+   "socios": "Instrumentos con participación de Francia, España, Rusia y Canadá.",
+   "resultados": "Encontró evidencia de un antiguo lago y moléculas orgánicas en rocas.",
+   "como": {
+    "instrumento": "SAM",
+    "dato": "Compuestos orgánicos y variaciones de metano",
+    "limitacion": "Los orgánicos no prueban vida: también se forman sin ella."
+   },
+   "fuente": "https://science.nasa.gov/mission/msl-curiosity/",
+   "temas": [
+    "marte",
+    "robots"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "mars-sample-return",
+   "nombre": "Mars Sample Return",
+   "agencias": [
+    "nasa",
+    "esa"
+   ],
+   "region": "estados-unidos",
+   "destino": "marte",
+   "tipo": "retorno-muestras",
+   "anio": 2030,
+   "estado": "cancelada",
+   "objetivo": "Traer a la Tierra las muestras recolectadas por Perseverance.",
+   "instrumentos": "Concepto de módulo de ascenso marciano y orbitador de retorno",
+   "problema": "Analizar rocas marcianas con equipos que no caben en un rover.",
+   "socios": "NASA y ESA.",
+   "resultados": "La ley de gasto de enero de 2026 no financió el programa existente; NASA quedó a cargo de desarrollar tecnologías para un retorno futuro.",
+   "como": {
+    "instrumento": "—",
+    "dato": "—",
+    "limitacion": "Las muestras siguen en Marte; China planea su propio retorno de muestras (Tianwen-3)."
+   },
+   "fuente": "https://www.planetary.org/space-missions/mars-sample-return",
+   "temas": [
+    "marte"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "tianwen-1",
+   "nombre": "Tianwen-1 y rover Zhurong",
+   "agencias": [
+    "cnsa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "marte",
+   "tipo": "orbitador",
+   "anio": 2020,
+   "estado": "completada",
+   "objetivo": "Orbitar, aterrizar y recorrer Marte en una sola misión.",
+   "instrumentos": "Orbitador con cámaras y radar; rover con radar de penetración",
+   "problema": "Primera exploración china de la superficie marciana.",
+   "socios": "Instrumentos con participación internacional menor.",
+   "resultados": "Zhurong aterrizó en 2021 en Utopia Planitia; entró en hibernación en 2022.",
+   "como": {
+    "instrumento": "Radar de penetración de Zhurong",
+    "dato": "Capas del subsuelo",
+    "limitacion": "Interpretar capas enterradas requiere modelos y comparación con otras misiones."
+   },
+   "fuente": "https://www.cnsa.gov.cn/english/",
+   "temas": [
+    "marte",
+    "robots"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "hope",
+   "nombre": "Hope (Emirates Mars Mission)",
+   "agencias": [
+    "uaesa"
+   ],
+   "region": "medio-oriente",
+   "destino": "marte",
+   "tipo": "orbitador",
+   "anio": 2020,
+   "estado": "activa",
+   "objetivo": "Estudiar el clima y la atmósfera de Marte a lo largo del día y las estaciones.",
+   "instrumentos": "Cámara EXI, espectrómetros infrarrojo (EMIRS) y ultravioleta (EMUS)",
+   "problema": "Entender cómo Marte pierde su atmósfera.",
+   "socios": "Desarrollada con universidades de EE. UU.; lanzada desde Japón.",
+   "resultados": "En órbita desde febrero de 2021; publica datos abiertos.",
+   "como": {
+    "instrumento": "EMUS",
+    "dato": "Mapas de hidrógeno y oxígeno en la atmósfera alta",
+    "limitacion": "Ve la atmósfera desde lejos; no mide la superficie directamente."
+   },
+   "fuente": "https://www.emiratesmarsmission.ae",
+   "temas": [
+    "marte",
+    "clima"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "mmx",
+   "nombre": "MMX (Martian Moons eXploration)",
+   "agencias": [
+    "jaxa",
+    "cnes",
+    "dlr",
+    "nasa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "marte",
+   "tipo": "retorno-muestras",
+   "anio": 2026,
+   "estado": "en-ruta",
+   "objetivo": "Estudiar Fobos y Deimos y traer unos 10 g de muestra de Fobos.",
+   "instrumentos": "13 instrumentos y el rover franco-alemán Idefix",
+   "problema": "¿Las lunas de Marte son asteroides capturados o restos de un impacto?",
+   "socios": "JAXA con CNES, DLR, NASA y ESA.",
+   "resultados": "Despegó el 20 de octubre de 2026 (hora de Japón) en un cohete H3; regreso a la Tierra previsto en 2031.",
+   "como": {
+    "instrumento": "Muestreador y cámaras",
+    "dato": "Muestra física de Fobos",
+    "limitacion": "Aún en viaje: los resultados llegarán años después."
+   },
+   "fuente": "https://www.mmx.jaxa.jp/en/",
+   "temas": [
+    "marte",
+    "muestras"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "chandrayaan-3",
+   "nombre": "Chandrayaan-3",
+   "agencias": [
+    "isro"
+   ],
+   "region": "asia-pacifico",
+   "destino": "luna",
+   "tipo": "aterrizador",
+   "anio": 2023,
+   "estado": "completada",
+   "objetivo": "Demostrar un aterrizaje suave cerca del polo sur lunar.",
+   "instrumentos": "Módulo Vikram y rover Pragyan",
+   "problema": "Acceder a la región polar, de interés por posible hielo.",
+   "socios": "ISRO; carga útil de NASA (retrorreflector láser).",
+   "resultados": "Aterrizó el 23 de agosto de 2023; India se convirtió en el primer país en aterrizar cerca del polo sur.",
+   "como": {
+    "instrumento": "Espectrómetros de Pragyan",
+    "dato": "Composición del suelo, incluido azufre",
+    "limitacion": "Operó solo un día lunar (~14 días terrestres)."
+   },
+   "fuente": "https://www.isro.gov.in",
+   "temas": [
+    "luna",
+    "robots"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "change-6",
+   "nombre": "Chang’e-6",
+   "agencias": [
+    "cnsa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "luna",
+   "tipo": "retorno-muestras",
+   "anio": 2024,
+   "estado": "completada",
+   "objetivo": "Traer las primeras muestras de la cara oculta de la Luna.",
+   "instrumentos": "Orbitador, aterrizador, ascensor y cápsula de retorno",
+   "problema": "¿Por qué las dos caras de la Luna son tan distintas?",
+   "socios": "Cargas de Francia, Italia, Suecia/ESA y Pakistán.",
+   "resultados": "Regresó con muestras de la cuenca Polo Sur-Aitken en junio de 2024.",
+   "como": {
+    "instrumento": "Laboratorios en Tierra",
+    "dato": "Edades y química de rocas de la cara oculta",
+    "limitacion": "Una sola zona de muestreo no representa toda la cara oculta."
+   },
+   "fuente": "https://www.cnsa.gov.cn/english/",
+   "temas": [
+    "luna",
+    "muestras"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "change-7",
+   "nombre": "Chang’e-7",
+   "agencias": [
+    "cnsa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "luna",
+   "tipo": "aterrizador",
+   "anio": 2027,
+   "estado": "planeada",
+   "objetivo": "Buscar hielo de agua en el polo sur lunar con orbitador, aterrizador, rover y un \"saltador\".",
+   "instrumentos": "Saltador para cráteres en sombra permanente; cargas internacionales",
+   "problema": "¿Hay hielo aprovechable para futuras bases?",
+   "socios": "Cargas de varios países.",
+   "resultados": "Su lanzamiento previsto para agosto de 2026 se pospuso; China anunció que no ocurriría en la ventana de 2026.",
+   "como": {
+    "instrumento": "Espectrómetros del saltador",
+    "dato": "Presencia de agua en cráteres oscuros",
+    "limitacion": "Aún no ha despegado."
+   },
+   "fuente": "https://www.planetary.org/space-missions/change-7",
+   "temas": [
+    "luna"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "slim",
+   "nombre": "SLIM",
+   "agencias": [
+    "jaxa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "luna",
+   "tipo": "aterrizador",
+   "anio": 2023,
+   "estado": "completada",
+   "objetivo": "Demostrar un aterrizaje de precisión (a ~100 m del objetivo).",
+   "instrumentos": "Navegación por visión, cámara multibanda, mini-robots LEV",
+   "problema": "Aterrizar donde se quiere y no solo donde es fácil.",
+   "socios": "JAXA con universidades y empresas japonesas.",
+   "resultados": "Aterrizó en enero de 2024 con gran precisión, aunque quedó de cabeza; aun así operó varias semanas.",
+   "como": {
+    "instrumento": "Navegación basada en cráteres",
+    "dato": "Error de aterrizaje muy pequeño",
+    "limitacion": "La posición invertida limitó la energía solar."
+   },
+   "fuente": "https://global.jaxa.jp",
+   "temas": [
+    "luna",
+    "navegacion"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "danuri",
+   "nombre": "Danuri (KPLO)",
+   "agencias": [
+    "kasa",
+    "nasa"
+   ],
+   "region": "asia-pacifico",
+   "destino": "luna",
+   "tipo": "orbitador",
+   "anio": 2022,
+   "estado": "activa",
+   "objetivo": "Primer orbitador lunar de Corea del Sur.",
+   "instrumentos": "Cámaras, magnetómetro y ShadowCam de NASA",
+   "problema": "Ver dentro de cráteres en sombra permanente.",
+   "socios": "KARI/KASA y NASA.",
+   "resultados": "En órbita lunar desde diciembre de 2022.",
+   "como": {
+    "instrumento": "ShadowCam",
+    "dato": "Imágenes de cráteres oscuros con luz reflejada",
+    "limitacion": "Ver la superficie no basta para confirmar hielo."
+   },
+   "fuente": "https://www.kasa.go.kr",
+   "temas": [
+    "luna"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "colmena",
+   "nombre": "Colmena",
+   "agencias": [
+    "unam",
+    "aem",
+    "astrobotic"
+   ],
+   "region": "mexico",
+   "destino": "luna",
+   "tipo": "robots",
+   "anio": 2024,
+   "estado": "parcial",
+   "objetivo": "Desplegar cinco microrrobots autónomos (menos de 60 g cada uno) en la superficie lunar.",
+   "instrumentos": "Microrrobots con navegación autónoma, a bordo del módulo Peregrine",
+   "problema": "Probar enjambres de robots muy pequeños para explorar la Luna y asteroides.",
+   "socios": "UNAM (LINX), AEM, SRE, estado de Hidalgo; transporte por Astrobotic.",
+   "resultados": "Despegó el 8 de enero de 2024; una fuga de propelente en Peregrine impidió alunizar y la nave reingresó el 18 de enero. Aun así, Colmena operó en el espacio profundo. El LINX planea Colmena 2.",
+   "como": {
+    "instrumento": "Telemetría de los microrrobots",
+    "dato": "Funcionamiento de electrónica en el espacio profundo",
+    "limitacion": "No llegó a la superficie, objetivo principal."
+   },
+   "fuente": "https://linx.nucleares.unam.mx",
+   "temas": [
+    "luna",
+    "robots",
+    "mexico"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "europa-clipper",
+   "nombre": "Europa Clipper",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "jupiter",
+   "tipo": "orbitador",
+   "anio": 2024,
+   "estado": "en-ruta",
+   "objetivo": "Evaluar si la luna Europa tiene condiciones adecuadas para la vida.",
+   "instrumentos": "Radar de penetración de hielo, espectrómetros, magnetómetro, cámaras",
+   "problema": "¿Qué tan profundo y salado es el océano de Europa?",
+   "socios": "NASA (JPL y APL).",
+   "resultados": "Lanzada en octubre de 2024; llegará al sistema de Júpiter en 2030.",
+   "como": {
+    "instrumento": "REASON (radar)",
+    "dato": "Grosor de la corteza de hielo",
+    "limitacion": "Evaluará habitabilidad, no buscará vida directamente."
+   },
+   "fuente": "https://science.nasa.gov/mission/europa-clipper/",
+   "temas": [
+    "jupiter",
+    "habitabilidad"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "juice",
+   "nombre": "JUICE",
+   "agencias": [
+    "esa"
+   ],
+   "region": "europa",
+   "destino": "jupiter",
+   "tipo": "orbitador",
+   "anio": 2023,
+   "estado": "en-ruta",
+   "objetivo": "Estudiar Ganímedes, Calisto y Europa; terminar orbitando Ganímedes.",
+   "instrumentos": "10 instrumentos: radar, cámaras, magnetómetro, espectrómetros",
+   "problema": "¿Qué hace habitable a una luna helada?",
+   "socios": "ESA con instrumentos de varios países, incluida NASA.",
+   "resultados": "Lanzada en abril de 2023; llegada a Júpiter prevista en 2031.",
+   "como": {
+    "instrumento": "RIME (radar)",
+    "dato": "Estructura del hielo",
+    "limitacion": "Aún en viaje."
+   },
+   "fuente": "https://www.esa.int/Science_Exploration/Space_Science/Juice",
+   "temas": [
+    "jupiter",
+    "habitabilidad"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "juno",
+   "nombre": "Juno",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "jupiter",
+   "tipo": "orbitador",
+   "anio": 2011,
+   "estado": "completada",
+   "objetivo": "Estudiar el interior, la atmósfera y el campo magnético de Júpiter.",
+   "instrumentos": "Radiómetro de microondas, magnetómetro, JunoCam",
+   "problema": "¿Cómo se formó el planeta más grande?",
+   "socios": "NASA con Italia (ASI) y Francia.",
+   "resultados": "En órbita desde 2016; su misión extendida terminó en septiembre de 2025. NASA no confirmó públicamente su estado posterior.",
+   "como": {
+    "instrumento": "Radiómetro de microondas",
+    "dato": "Profundidad de las bandas atmosféricas",
+    "limitacion": "El interior se infiere con modelos de gravedad."
+   },
+   "fuente": "https://science.nasa.gov/mission/juno/",
+   "temas": [
+    "jupiter"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "bepicolombo",
+   "nombre": "BepiColombo",
+   "agencias": [
+    "esa",
+    "jaxa"
+   ],
+   "region": "europa",
+   "destino": "mercurio",
+   "tipo": "orbitador",
+   "anio": 2018,
+   "estado": "activa",
+   "objetivo": "Poner dos orbitadores (MPO de ESA y Mio de JAXA) alrededor de Mercurio.",
+   "instrumentos": "Altímetro láser, espectrómetros, magnetómetros, cámaras",
+   "problema": "¿Por qué Mercurio tiene un núcleo tan grande y un campo magnético?",
+   "socios": "ESA y JAXA; instrumentos de DLR y otros.",
+   "resultados": "Tras 8 años de viaje, la inserción en órbita de Mercurio comenzó el 21 de noviembre de 2026 con una secuencia de maniobras hasta marzo de 2027; la ciencia está prevista desde abril de 2027.",
+   "como": {
+    "instrumento": "BELA (altímetro láser)",
+    "dato": "Topografía de Mercurio",
+    "limitacion": "Fase de llegada en curso: consulta ESA para el estado más reciente."
+   },
+   "fuente": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+   "temas": [
+    "mercurio"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "hera",
+   "nombre": "Hera",
+   "agencias": [
+    "esa"
+   ],
+   "region": "europa",
+   "destino": "asteroides",
+   "tipo": "defensa-planetaria",
+   "anio": 2024,
+   "estado": "activa",
+   "objetivo": "Estudiar el asteroide Dimorphos después del impacto de DART.",
+   "instrumentos": "Cámara de encuadre, imagen térmica, dos CubeSats (Milani y Juventas)",
+   "problema": "¿Podemos desviar un asteroide peligroso con un impacto?",
+   "socios": "ESA con contribución de JAXA (cámara térmica).",
+   "resultados": "Lanzada el 7 de octubre de 2024; llegó al sistema Didymos en noviembre de 2026.",
+   "como": {
+    "instrumento": "Cámara de encuadre y CubeSats",
+    "dato": "Forma y masa de Dimorphos tras el choque",
+    "limitacion": "Los resultados detallados se publicarán en los próximos meses."
+   },
+   "fuente": "https://www.esa.int/Space_Safety/Hera",
+   "temas": [
+    "defensa-planetaria"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "dart",
+   "nombre": "DART",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "asteroides",
+   "tipo": "defensa-planetaria",
+   "anio": 2021,
+   "estado": "completada",
+   "objetivo": "Chocar contra Dimorphos para cambiar su órbita.",
+   "instrumentos": "Cámara DRACO y CubeSat italiano LICIACube",
+   "problema": "Probar la técnica de impacto cinético.",
+   "socios": "NASA con ASI (Italia).",
+   "resultados": "El impacto del 26 de septiembre de 2022 acortó la órbita de Dimorphos en unos 32 minutos.",
+   "como": {
+    "instrumento": "Telescopios en Tierra",
+    "dato": "Cambio en el periodo orbital por curvas de luz",
+    "limitacion": "Funciona si se detecta el asteroide con años de anticipación."
+   },
+   "fuente": "https://science.nasa.gov/mission/dart/",
+   "temas": [
+    "defensa-planetaria"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "psyche",
+   "nombre": "Psyche",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "asteroides",
+   "tipo": "orbitador",
+   "anio": 2023,
+   "estado": "en-ruta",
+   "objetivo": "Visitar un asteroide rico en metal.",
+   "instrumentos": "Magnetómetro, espectrómetros, cámaras; prueba de comunicación láser DSOC",
+   "problema": "¿Es Psyche el núcleo expuesto de un planeta temprano?",
+   "socios": "NASA (JPL, ASU).",
+   "resultados": "Lanzada en octubre de 2023; llegada prevista en 2029. Su demostración láser transmitió datos desde el espacio profundo.",
+   "como": {
+    "instrumento": "Espectrómetro de rayos gamma y neutrones",
+    "dato": "Composición elemental",
+    "limitacion": "Aún en viaje."
+   },
+   "fuente": "https://science.nasa.gov/mission/psyche/",
+   "temas": [
+    "asteroides",
+    "comunicaciones"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "voyager-1",
+   "nombre": "Voyager 1",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "espacio-interestelar",
+   "tipo": "sobrevuelo",
+   "anio": 1977,
+   "estado": "activa",
+   "objetivo": "Sobrevolar Júpiter y Saturno; hoy estudia el espacio interestelar.",
+   "instrumentos": "Magnetómetro, detectores de plasma y rayos cósmicos; Disco de Oro",
+   "problema": "¿Dónde termina la influencia del Sol?",
+   "socios": "NASA (JPL).",
+   "resultados": "Cruzó la heliopausa en 2012 y el 18 de noviembre de 2026 se convirtió en el primer objeto humano a un día luz de la Tierra: una señal tarda 24 horas en llegar.",
+   "como": {
+    "instrumento": "Subsistema de ciencia de plasma",
+    "dato": "Densidad del medio interestelar",
+    "limitacion": "Su energía nuclear disminuye; apagan instrumentos para ahorrar."
+   },
+   "fuente": "https://science.nasa.gov/mission/voyager/",
+   "temas": [
+    "comunicaciones",
+    "interestelar"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "jwst",
+   "nombre": "Telescopio Espacial James Webb",
+   "agencias": [
+    "nasa",
+    "esa",
+    "csa"
+   ],
+   "region": "estados-unidos",
+   "destino": "universo",
+   "tipo": "telescopio",
+   "anio": 2021,
+   "estado": "activa",
+   "objetivo": "Observar en infrarrojo las primeras galaxias, la formación de estrellas y atmósferas de exoplanetas.",
+   "instrumentos": "NIRCam, NIRSpec, MIRI, NIRISS/FGS; espejo de 6.5 m",
+   "problema": "¿Cómo se formaron las primeras galaxias?",
+   "socios": "NASA, ESA y CSA.",
+   "resultados": "Opera desde 2022 en el punto L2 del sistema Sol-Tierra.",
+   "como": {
+    "instrumento": "NIRSpec",
+    "dato": "Espectros de galaxias muy lejanas",
+    "limitacion": "El tiempo de observación es limitado y muy competido."
+   },
+   "fuente": "https://science.nasa.gov/mission/webb/",
+   "temas": [
+    "universo",
+    "exoplanetas"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "hubble",
+   "nombre": "Telescopio Espacial Hubble",
+   "agencias": [
+    "nasa",
+    "esa"
+   ],
+   "region": "estados-unidos",
+   "destino": "universo",
+   "tipo": "telescopio",
+   "anio": 1990,
+   "estado": "activa",
+   "objetivo": "Observar el universo en visible y ultravioleta sin la distorsión de la atmósfera.",
+   "instrumentos": "WFC3, ACS, COS, STIS",
+   "problema": "Medir la expansión del universo y mucho más.",
+   "socios": "NASA y ESA.",
+   "resultados": "Más de tres décadas de ciencia; sus datos ayudaron a descubrir la expansión acelerada del universo.",
+   "como": {
+    "instrumento": "WFC3",
+    "dato": "Imágenes de galaxias y supernovas",
+    "limitacion": "Su órbita decae lentamente."
+   },
+   "fuente": "https://science.nasa.gov/mission/hubble/",
+   "temas": [
+    "universo"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "roman",
+   "nombre": "Telescopio Espacial Nancy Grace Roman",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "universo",
+   "tipo": "telescopio",
+   "anio": 2026,
+   "estado": "activa",
+   "objetivo": "Mapear grandes regiones del cielo para estudiar energía oscura y encontrar miles de exoplanetas.",
+   "instrumentos": "Instrumento de campo amplio y coronógrafo",
+   "problema": "¿Qué es la energía oscura?",
+   "socios": "NASA (Goddard, JPL) y contribuciones internacionales.",
+   "resultados": "Lanzado el 30 de agosto de 2026 en un Falcon Heavy, meses antes de su fecha comprometida.",
+   "como": {
+    "instrumento": "Cámara de campo amplio",
+    "dato": "Mapas de millones de galaxias",
+    "limitacion": "En puesta en marcha: primeras imágenes por llegar."
+   },
+   "fuente": "https://science.nasa.gov/mission/roman-space-telescope/",
+   "temas": [
+    "universo",
+    "exoplanetas"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "aditya-l1",
+   "nombre": "Aditya-L1",
+   "agencias": [
+    "isro"
+   ],
+   "region": "asia-pacifico",
+   "destino": "sol",
+   "tipo": "observatorio",
+   "anio": 2023,
+   "estado": "activa",
+   "objetivo": "Observar el Sol de forma continua desde el punto L1.",
+   "instrumentos": "Coronógrafo VELC, telescopio ultravioleta SUIT y detectores de partículas",
+   "problema": "Entender las eyecciones de masa coronal que afectan satélites.",
+   "socios": "ISRO e institutos indios.",
+   "resultados": "Llegó a L1 en enero de 2024.",
+   "como": {
+    "instrumento": "VELC",
+    "dato": "Imágenes de la corona solar",
+    "limitacion": "Mide desde un solo punto de vista."
+   },
+   "fuente": "https://www.isro.gov.in",
+   "temas": [
+    "sol",
+    "clima-espacial"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "soho",
+   "nombre": "SOHO",
+   "agencias": [
+    "esa",
+    "nasa"
+   ],
+   "region": "europa",
+   "destino": "sol",
+   "tipo": "observatorio",
+   "anio": 1995,
+   "estado": "activa",
+   "objetivo": "Vigilar el Sol desde L1.",
+   "instrumentos": "Coronógrafo LASCO y otros",
+   "problema": "Pronosticar tormentas solares.",
+   "socios": "ESA y NASA.",
+   "resultados": "Más de 30 años observando; también ha descubierto miles de cometas.",
+   "como": {
+    "instrumento": "LASCO",
+    "dato": "Eyecciones de masa coronal",
+    "limitacion": "Equipo antiguo con redundancias reducidas."
+   },
+   "fuente": "https://soho.nascom.nasa.gov",
+   "temas": [
+    "sol",
+    "clima-espacial"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "landsat-1",
+   "nombre": "Landsat 1 (ERTS-1)",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 1972,
+   "estado": "completada",
+   "objetivo": "Primer satélite civil dedicado a observar los recursos terrestres.",
+   "instrumentos": "Escáner multiespectral MSS",
+   "problema": "Mapear cultivos, bosques y agua de forma sistemática.",
+   "socios": "NASA y Departamento del Interior.",
+   "resultados": "Inició el registro continuo más largo de imágenes de la Tierra desde el espacio.",
+   "como": {
+    "instrumento": "MSS",
+    "dato": "Imágenes en 4 bandas espectrales",
+    "limitacion": "Resolución de unos 60–80 m."
+   },
+   "fuente": "https://landsat.gsfc.nasa.gov",
+   "temas": [
+    "tierra",
+    "bosques"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "landsat-9",
+   "nombre": "Landsat 8 y 9",
+   "agencias": [
+    "nasa",
+    "usgs"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2021,
+   "estado": "activa",
+   "objetivo": "Continuar el registro Landsat con imágenes de 30 m y bandas térmicas.",
+   "instrumentos": "OLI-2 (óptico) y TIRS-2 (térmico)",
+   "problema": "Medir cambios de bosques, agua, ciudades y cultivos.",
+   "socios": "NASA construye; USGS opera y distribuye gratis.",
+   "resultados": "Juntos revisitan cada punto cada 8 días aprox.",
+   "como": {
+    "instrumento": "OLI-2",
+    "dato": "Reflectancia en bandas visibles e infrarrojas",
+    "limitacion": "Las nubes bloquean la vista óptica."
+   },
+   "fuente": "https://www.usgs.gov/landsat-missions",
+   "temas": [
+    "tierra",
+    "bosques",
+    "agua",
+    "incendios"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "terra",
+   "nombre": "Terra",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 1999,
+   "estado": "activa",
+   "objetivo": "Observar de forma integrada tierra, océanos y atmósfera.",
+   "instrumentos": "MODIS, ASTER, MISR, CERES, MOPITT",
+   "problema": "Entender el sistema climático de la Tierra.",
+   "socios": "NASA con Japón (ASTER) y Canadá (MOPITT).",
+   "resultados": "Sus imágenes MODIS alimentan NASA Worldview; su órbita está derivando al final de su vida.",
+   "como": {
+    "instrumento": "MODIS",
+    "dato": "Imágenes diarias de 250 m a 1 km en 36 bandas",
+    "limitacion": "Resolución gruesa para detalles locales."
+   },
+   "fuente": "https://terra.nasa.gov",
+   "temas": [
+    "tierra",
+    "incendios",
+    "clima"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "aqua",
+   "nombre": "Aqua",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2002,
+   "estado": "activa",
+   "objetivo": "Estudiar el ciclo del agua.",
+   "instrumentos": "MODIS, AIRS, AMSR-E (ya apagado), CERES",
+   "problema": "Medir vapor, nubes, lluvia y temperatura del mar.",
+   "socios": "NASA con Japón y Brasil.",
+   "resultados": "Junto con Terra da dos pasadas diarias de MODIS.",
+   "como": {
+    "instrumento": "MODIS",
+    "dato": "Temperatura superficial del mar",
+    "limitacion": "Las nubes impiden ver la superficie en óptico e infrarrojo."
+   },
+   "fuente": "https://aqua.nasa.gov",
+   "temas": [
+    "tierra",
+    "oceanos",
+    "agua"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "nimbus",
+   "nombre": "Programa Nimbus",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 1964,
+   "estado": "completada",
+   "objetivo": "Probar instrumentos meteorológicos y de observación terrestre.",
+   "instrumentos": "Radiómetros; TOMS (ozono) y CZCS (color del océano) en Nimbus-7",
+   "problema": "Medir la atmósfera y los océanos desde órbita.",
+   "socios": "NASA.",
+   "resultados": "Siete satélites (1964–1978); pioneros en medir el ozono y el color del mar.",
+   "como": {
+    "instrumento": "TOMS",
+    "dato": "Ozono total",
+    "limitacion": "Tecnología temprana con calibración difícil."
+   },
+   "fuente": "https://earthdata.nasa.gov",
+   "temas": [
+    "tierra",
+    "clima",
+    "oceanos"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "seasat",
+   "nombre": "Seasat",
+   "agencias": [
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 1978,
+   "estado": "completada",
+   "objetivo": "Observar los océanos con radar desde el espacio.",
+   "instrumentos": "Primer radar de apertura sintética (SAR) civil, altímetro, dispersómetro",
+   "problema": "Ver el mar sin importar nubes ni noche.",
+   "socios": "NASA (JPL).",
+   "resultados": "Funcionó 106 días antes de una falla eléctrica, pero demostró el poder del SAR.",
+   "como": {
+    "instrumento": "SAR en banda L",
+    "dato": "Imágenes de radar del mar y la tierra",
+    "limitacion": "Vida corta por falla de energía."
+   },
+   "fuente": "https://www.jpl.nasa.gov",
+   "temas": [
+    "tierra",
+    "oceanos",
+    "radar"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "sentinel-2",
+   "nombre": "Sentinel-2 (Copernicus)",
+   "agencias": [
+    "esa"
+   ],
+   "region": "europa",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2015,
+   "estado": "activa",
+   "objetivo": "Imágenes multiespectrales de 10 m con datos abiertos.",
+   "instrumentos": "MSI: 13 bandas del visible al infrarrojo de onda corta",
+   "problema": "Monitorear agricultura, bosques, costas y desastres.",
+   "socios": "Unión Europea (Copernicus) y ESA.",
+   "resultados": "Constelación con 2A (2015), 2B (2017) y 2C (2024).",
+   "como": {
+    "instrumento": "MSI",
+    "dato": "Índices como NDVI a 10 m",
+    "limitacion": "Óptico: no ve a través de nubes."
+   },
+   "fuente": "https://sentinels.copernicus.eu",
+   "temas": [
+    "tierra",
+    "bosques",
+    "agricultura",
+    "incendios"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "sentinel-1",
+   "nombre": "Sentinel-1 (Copernicus)",
+   "agencias": [
+    "esa"
+   ],
+   "region": "europa",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2014,
+   "estado": "activa",
+   "objetivo": "Radar de apertura sintética en banda C con datos abiertos.",
+   "instrumentos": "C-SAR",
+   "problema": "Mapear inundaciones y deformación del terreno de día, noche y con nubes.",
+   "socios": "Unión Europea y ESA.",
+   "resultados": "Sentinel-1C se lanzó en diciembre de 2024.",
+   "como": {
+    "instrumento": "C-SAR",
+    "dato": "Retrodispersión de radar",
+    "limitacion": "Interpretar radar requiere entrenamiento: no es una foto."
+   },
+   "fuente": "https://sentinels.copernicus.eu",
+   "temas": [
+    "tierra",
+    "inundaciones",
+    "radar"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "nisar",
+   "nombre": "NISAR",
+   "agencias": [
+    "nasa",
+    "isro"
+   ],
+   "region": "asia-pacifico",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2025,
+   "estado": "activa",
+   "objetivo": "Medir movimientos de la superficie y el hielo con radar en dos frecuencias.",
+   "instrumentos": "SAR en banda L (NASA) y banda S (ISRO), antena de 12 m",
+   "problema": "Detectar hundimientos, deslizamientos, sismos y cambios en bosques.",
+   "socios": "NASA e ISRO; lanzado por ISRO desde Sriharikota.",
+   "resultados": "Lanzado el 30 de julio de 2025; datos públicos de banda L desde julio de 2026.",
+   "como": {
+    "instrumento": "SAR banda L",
+    "dato": "Deformación del terreno a escala de centímetros (InSAR)",
+    "limitacion": "Necesita series de imágenes y procesamiento especializado."
+   },
+   "fuente": "https://science.nasa.gov/mission/nisar/",
+   "temas": [
+    "tierra",
+    "radar",
+    "inundaciones"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "goes-19",
+   "nombre": "GOES-19 (GOES-Este)",
+   "agencias": [
+    "noaa",
+    "nasa"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "meteorologico",
+   "anio": 2024,
+   "estado": "activa",
+   "objetivo": "Vigilancia meteorológica geoestacionaria del continente americano.",
+   "instrumentos": "ABI (16 bandas), detector de rayos GLM, coronógrafo CCOR-1",
+   "problema": "Seguir huracanes, tormentas e incendios casi en tiempo real.",
+   "socios": "NOAA opera; NASA adquiere.",
+   "resultados": "Sus imágenes cubren México cada pocos minutos.",
+   "como": {
+    "instrumento": "ABI",
+    "dato": "Imágenes cada 10 minutos (o menos)",
+    "limitacion": "Resolución de 0.5 a 2 km."
+   },
+   "fuente": "https://www.goes-r.gov",
+   "temas": [
+    "tierra",
+    "clima",
+    "huracanes"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "swot",
+   "nombre": "SWOT",
+   "agencias": [
+    "nasa",
+    "cnes"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2022,
+   "estado": "activa",
+   "objetivo": "Medir la altura del agua en océanos, ríos y lagos.",
+   "instrumentos": "Interferómetro de radar en banda Ka (KaRIn)",
+   "problema": "¿Cuánta agua dulce hay y cómo se mueve?",
+   "socios": "NASA y CNES con Canadá y Reino Unido.",
+   "resultados": "Primer censo global del agua superficial.",
+   "como": {
+    "instrumento": "KaRIn",
+    "dato": "Elevación del agua",
+    "limitacion": "Ríos estrechos son difíciles de medir."
+   },
+   "fuente": "https://swot.jpl.nasa.gov",
+   "temas": [
+    "tierra",
+    "agua"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "saocom",
+   "nombre": "SAOCOM 1A y 1B",
+   "agencias": [
+    "conae"
+   ],
+   "region": "latinoamerica",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2018,
+   "estado": "activa",
+   "objetivo": "Medir humedad del suelo con radar en banda L.",
+   "instrumentos": "SAR banda L",
+   "problema": "Apoyar agricultura y gestión de emergencias.",
+   "socios": "CONAE con la agencia italiana ASI.",
+   "resultados": "1A (2018) y 1B (2020).",
+   "como": {
+    "instrumento": "SAR",
+    "dato": "Mapas de humedad del suelo",
+    "limitacion": "Requiere calibración con mediciones de campo."
+   },
+   "fuente": "https://www.argentina.gob.ar/ciencia/conae",
+   "temas": [
+    "tierra",
+    "agricultura",
+    "radar"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "planetscope",
+   "nombre": "Constelación PlanetScope",
+   "agencias": [
+    "planet"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "observacion-tierra",
+   "anio": 2016,
+   "estado": "activa",
+   "objetivo": "Fotografiar casi toda la superficie terrestre todos los días.",
+   "instrumentos": "Cientos de CubeSats \"Dove/SuperDove\" con cámaras multiespectrales",
+   "problema": "Ver cambios diarios: cultivos, deforestación, desastres.",
+   "socios": "Empresa privada; acceso por suscripción y programa de Educación e Investigación.",
+   "resultados": "Datos disponibles mediante la Data API y otras APIs de Planet.",
+   "como": {
+    "instrumento": "Cámaras SuperDove",
+    "dato": "Imágenes de unos 3 m casi diarias",
+    "limitacion": "Datos comerciales: requieren cuenta y llave API."
+   },
+   "fuente": "https://docs.planet.com",
+   "temas": [
+    "tierra",
+    "agricultura",
+    "bosques",
+    "comercial"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "gps",
+   "nombre": "GPS",
+   "agencias": [
+    "ussf"
+   ],
+   "region": "estados-unidos",
+   "destino": "tierra",
+   "tipo": "navegacion",
+   "anio": 1978,
+   "estado": "activa",
+   "objetivo": "Dar posición, navegación y tiempo en todo el planeta.",
+   "instrumentos": "Constelación en órbita media (~20,200 km) con relojes atómicos",
+   "problema": "Saber dónde estás y qué hora es con precisión.",
+   "socios": "Operado por la Fuerza Espacial de EE. UU.; las señales civiles son gratuitas para todo el mundo.",
+   "resultados": "Capacidad operativa completa desde 1995.",
+   "como": {
+    "instrumento": "Relojes atómicos",
+    "dato": "Tiempo de viaje de la señal",
+    "limitacion": "Interferencias y edificios afectan la precisión."
+   },
+   "fuente": "https://www.gps.gov",
+   "temas": [
+    "navegacion"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "galileo",
+   "nombre": "Galileo",
+   "agencias": [
+    "esa"
+   ],
+   "region": "europa",
+   "destino": "tierra",
+   "tipo": "navegacion",
+   "anio": 2011,
+   "estado": "activa",
+   "objetivo": "Sistema europeo de navegación por satélite de uso civil.",
+   "instrumentos": "Satélites en órbita media con relojes atómicos",
+   "problema": "Autonomía y precisión en navegación.",
+   "socios": "Unión Europea y ESA.",
+   "resultados": "Servicios iniciales desde diciembre de 2016.",
+   "como": {
+    "instrumento": "Relojes de máser de hidrógeno",
+    "dato": "Señales de tiempo",
+    "limitacion": "Comparte las limitaciones físicas de todo GNSS."
+   },
+   "fuente": "https://www.esa.int/Applications/Satellite_navigation",
+   "temas": [
+    "navegacion"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "aztechsat-1",
+   "nombre": "AzTechSat-1",
+   "agencias": [
+    "upaep",
+    "aem",
+    "nasa"
+   ],
+   "region": "mexico",
+   "destino": "tierra",
+   "tipo": "cubesat",
+   "anio": 2019,
+   "estado": "completada",
+   "objetivo": "Probar comunicación entre un CubeSat y la constelación Globalstar.",
+   "instrumentos": "CubeSat 1U con radio para enlace intersatelital",
+   "problema": "Que satélites pequeños no dependan solo de estaciones en tierra.",
+   "socios": "UPAEP, AEM y NASA; apoyo de Conacyt y otras instituciones.",
+   "resultados": "Primer satélite construido por estudiantes en México lanzado desde la Estación Espacial; desplegado el 19 de febrero de 2020.",
+   "como": {
+    "instrumento": "Radio Globalstar",
+    "dato": "Mensajes recibidos vía enlace intersatelital",
+    "limitacion": "Misión corta en órbita baja."
+   },
+   "fuente": "https://www.nasa.gov/centers-and-facilities/ames/what-is-aztechsat-1/",
+   "temas": [
+    "mexico",
+    "cubesat",
+    "comunicaciones"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "iss",
+   "nombre": "Estación Espacial Internacional",
+   "agencias": [
+    "nasa",
+    "roscosmos",
+    "esa",
+    "jaxa",
+    "csa"
+   ],
+   "region": "estados-unidos",
+   "destino": "orbita-baja",
+   "tipo": "estacion",
+   "anio": 1998,
+   "estado": "activa",
+   "objetivo": "Laboratorio orbital con tripulación permanente.",
+   "instrumentos": "Módulos de laboratorio, brazos robóticos, desplegadores de CubeSats",
+   "problema": "Investigar cómo vivir y trabajar en el espacio.",
+   "socios": "Cinco agencias asociadas y muchos países usuarios.",
+   "resultados": "Habitada de forma continua desde noviembre de 2000.",
+   "como": {
+    "instrumento": "Experimentos a bordo",
+    "dato": "Efectos de la microgravedad",
+    "limitacion": "Se planea retirarla hacia 2030."
+   },
+   "fuente": "https://www.nasa.gov/international-space-station/",
+   "temas": [
+    "humanos",
+    "orbita-baja"
+   ]
+  },
+  {
+   "verificado": "2026-11-29",
+   "id": "morelos",
+   "nombre": "Satélites Morelos",
+   "agencias": [
+    "sct",
+    "nasa"
+   ],
+   "region": "mexico",
+   "destino": "tierra",
+   "tipo": "comunicaciones",
+   "anio": 1985,
+   "estado": "completada",
+   "objetivo": "Primeros satélites de comunicaciones de México.",
+   "instrumentos": "Transpondedores para TV, telefonía y datos",
+   "problema": "Conectar a todo el país.",
+   "socios": "Gobierno de México; lanzados en transbordadores de NASA.",
+   "resultados": "Morelos I (junio de 1985) y Morelos II (noviembre de 1985), este último con el astronauta Rodolfo Neri Vela a bordo del transbordador.",
+   "como": {
+    "instrumento": "Transpondedores",
+    "dato": "Cobertura de telecomunicaciones",
+    "limitacion": "Tecnología de su época; ya retirados."
+   },
+   "fuente": "https://www.gob.mx/aem",
+   "temas": [
+    "mexico",
+    "comunicaciones"
+   ]
+  }
+ ],
+ "hitos": [
+  {
+   "id": "sputnik",
+   "anio": 1957,
+   "titulo": "Sputnik 1, primer satélite artificial",
+   "region": "europa",
+   "detalle": "La URSS inicia la era espacial el 4 de octubre."
+  },
+  {
+   "id": "gagarin",
+   "anio": 1961,
+   "titulo": "Yuri Gagarin, primer ser humano en órbita",
+   "region": "europa",
+   "detalle": "Vostok 1 da una vuelta a la Tierra."
+  },
+  {
+   "id": "apolo11",
+   "anio": 1969,
+   "titulo": "Apolo 11 llega a la Luna",
+   "region": "estados-unidos",
+   "detalle": "Primeros humanos caminan en otro mundo."
+  },
+  {
+   "id": "landsat1",
+   "anio": 1972,
+   "titulo": "Landsat 1 empieza a observar la Tierra",
+   "region": "estados-unidos",
+   "detalle": "Comienza el archivo civil de imágenes terrestres más largo."
+  },
+  {
+   "id": "voyagers",
+   "anio": 1977,
+   "titulo": "Despegan las sondas Voyager",
+   "region": "estados-unidos",
+   "detalle": "Visitarán los planetas gigantes y saldrán al espacio interestelar."
+  },
+  {
+   "id": "neri",
+   "anio": 1985,
+   "titulo": "Rodolfo Neri Vela, primer astronauta mexicano",
+   "region": "mexico",
+   "detalle": "Vuela en el transbordador Atlantis (STS-61B) durante el despliegue del satélite Morelos II."
+  },
+  {
+   "id": "hubble",
+   "anio": 1990,
+   "titulo": "Se lanza el telescopio Hubble",
+   "region": "estados-unidos",
+   "detalle": "Cambia nuestra visión del universo."
+  },
+  {
+   "id": "iss",
+   "anio": 1998,
+   "titulo": "Inicia el ensamblaje de la ISS",
+   "region": "europa",
+   "detalle": "Cooperación entre EE. UU., Rusia, Europa, Japón y Canadá."
+  },
+  {
+   "id": "hernandez",
+   "anio": 2009,
+   "titulo": "José Hernández viaja a la ISS",
+   "region": "mexico",
+   "detalle": "Hijo de migrantes mexicanos, vuela en la misión STS-128."
+  },
+  {
+   "id": "aztech",
+   "anio": 2020,
+   "titulo": "AzTechSat-1 se despliega desde la ISS",
+   "region": "mexico",
+   "detalle": "Primer satélite estudiantil mexicano lanzado desde la estación."
+  },
+  {
+   "id": "jwst",
+   "anio": 2021,
+   "titulo": "Se lanza el telescopio James Webb",
+   "region": "estados-unidos",
+   "detalle": "Ve el universo temprano en infrarrojo."
+  },
+  {
+   "id": "katya",
+   "anio": 2022,
+   "titulo": "Katya Echazarreta, primera mujer nacida en México en ir al espacio",
+   "region": "mexico",
+   "detalle": "Vuelo suborbital en la cápsula de Blue Origin."
+  },
+  {
+   "id": "colmena",
+   "anio": 2024,
+   "titulo": "Colmena, primera misión mexicana con destino lunar",
+   "region": "mexico",
+   "detalle": "Microrrobots de la UNAM a bordo de Peregrine."
+  },
+  {
+   "id": "afsa",
+   "anio": 2025,
+   "titulo": "Se inaugura la Agencia Espacial Africana",
+   "region": "africa",
+   "detalle": "Sede en El Cairo."
+  },
+  {
+   "id": "artemis2",
+   "anio": 2026,
+   "titulo": "Artemis II rodea la Luna con cuatro astronautas",
+   "region": "estados-unidos",
+   "detalle": "Primer viaje tripulado a la Luna en más de 50 años."
+  },
+  {
+   "id": "voyager-dia-luz",
+   "anio": 2026,
+   "titulo": "Voyager 1 llega a un día luz de la Tierra",
+   "region": "estados-unidos",
+   "detalle": "18 de noviembre de 2026."
+  }
+ ],
+ "modulos": [
+  {
+   "id": "cielo",
+   "nombre": "Fundamentos del cielo",
+   "color": "#B79BFF"
+  },
+  {
+   "id": "ingenieria",
+   "nombre": "Ingeniería de satélites",
+   "color": "#B7FF3C"
+  },
+  {
+   "id": "tierra",
+   "nombre": "Observación de la Tierra",
+   "color": "#49DDF2"
+  },
+  {
+   "id": "exploracion",
+   "nombre": "Exploración y universo",
+   "color": "#FF61C7"
+  },
+  {
+   "id": "avanzado",
+   "nombre": "Ruta avanzada",
+   "color": "#FFB454"
+  }
+ ],
+ "lecciones": [
+  {
+   "minutos": 10,
+   "recursos": [
+    {
+     "t": "NASA Space Place: ¿Qué es una órbita?",
+     "u": "https://spaceplace.nasa.gov/orbits/sp/"
+    }
+   ],
+   "id": "que-es-una-orbita",
+   "titulo": "¿Qué es una órbita?",
+   "modulo": "cielo",
+   "nivel": "basico",
+   "resumen": "Un satélite no flota: está cayendo todo el tiempo, pero tan rápido de lado que nunca toca el suelo.",
+   "laboratorio": "#/ingenieria?lab=orbitas",
+   "secciones": [
+    {
+     "titulo": "El cañón de Newton",
+     "texto": "Imagina un cañón en una montaña altísima. Si disparas despacio, la bala cae cerca. Más rápido, cae más lejos. Con la velocidad justa, la Tierra se curva bajo la bala al mismo ritmo en que cae: **eso es una órbita**."
+    },
+    {
+     "titulo": "¿Qué tan rápido?",
+     "texto": "Cerca de la Tierra (unos 400 km de altura) se necesitan unos **7.7 km/s**: cruzar México en menos de cuatro minutos. Más alto, la velocidad necesaria es menor y la vuelta tarda más."
+    },
+    {
+     "titulo": "Gravedad en órbita",
+     "texto": "En la Estación Espacial la gravedad sigue siendo cerca del 90 % de la que sentimos aquí. Los astronautas flotan porque caen junto con la estación."
+    }
+   ],
+   "tecnico": "Velocidad circular: v = √(μ/r), con μ = 398,600 km³/s² para la Tierra y r = radio terrestre + altitud. Periodo: T = 2π√(r³/μ). Para 400 km: r ≈ 6,778 km → v ≈ 7.67 km/s, T ≈ 92.6 min. Velocidad de escape: v_esc = √2 · v_circ.",
+   "quiz": [
+    {
+     "p": "¿Por qué los astronautas flotan en la Estación Espacial?",
+     "o": [
+      "No hay gravedad en el espacio",
+      "Están en caída libre junto con la estación",
+      "La estación tiene imanes",
+      "El aire los sostiene"
+     ],
+     "c": 1,
+     "e": "La gravedad a 400 km es ~90 % de la superficial; flotan porque todo cae a la vez."
+    },
+    {
+     "p": "Si subes la altitud de una órbita circular, la velocidad necesaria…",
+     "o": [
+      "Aumenta",
+      "Disminuye",
+      "No cambia",
+      "Se vuelve cero"
+     ],
+     "c": 1,
+     "e": "v = √(μ/r): a mayor r, menor velocidad, aunque el periodo crece."
+    },
+    {
+     "p": "¿Cuánto tarda la Estación Espacial en dar una vuelta a la Tierra?",
+     "o": [
+      "24 horas",
+      "Unos 90 minutos",
+      "Una semana",
+      "10 minutos"
+     ],
+     "c": 1,
+     "e": "A ~400 km el periodo ronda 92 minutos: unas 16 vueltas al día."
+    }
+   ],
+   "actividad": "Abre el simulador de órbitas y encuentra la velocidad mínima para que el proyectil no choque. Anota el número."
+  },
+  {
+   "minutos": 10,
+   "recursos": [
+    {
+     "t": "NASA: Orbits and Kepler’s Laws",
+     "u": "https://science.nasa.gov/resource/orbits-and-keplers-laws/"
+    }
+   ],
+   "id": "leyes-de-kepler",
+   "titulo": "Las tres leyes de Kepler",
+   "modulo": "cielo",
+   "nivel": "basico",
+   "resumen": "Tres reglas describen cómo se mueven planetas y satélites.",
+   "secciones": [
+    {
+     "titulo": "1. Órbitas elípticas",
+     "texto": "Las órbitas son elipses (óvalos) y el Sol está en uno de sus focos, no en el centro."
+    },
+    {
+     "titulo": "2. Áreas iguales",
+     "texto": "Un planeta barre áreas iguales en tiempos iguales: va **más rápido cuando está cerca** del Sol y más lento cuando está lejos."
+    },
+    {
+     "titulo": "3. Periodo y tamaño",
+     "texto": "El cuadrado del periodo es proporcional al cubo del tamaño de la órbita. Por eso Neptuno tarda 165 años en dar una vuelta."
+    }
+   ],
+   "tecnico": "T² = (4π²/μ) · a³. En unidades del Sistema Solar (años y UA): T² = a³. Marte: a = 1.524 UA → T = 1.524^1.5 ≈ 1.88 años ≈ 687 días.",
+   "quiz": [
+    {
+     "p": "¿Dónde se mueve más rápido un planeta en su órbita?",
+     "o": [
+      "En el punto más lejano",
+      "En el punto más cercano al Sol",
+      "Igual en todas partes",
+      "Solo en primavera"
+     ],
+     "c": 1,
+     "e": "Por la segunda ley (y la conservación del momento angular)."
+    },
+    {
+     "p": "Un planeta a 4 UA del Sol tarda…",
+     "o": [
+      "4 años",
+      "8 años",
+      "16 años",
+      "64 años"
+     ],
+     "c": 1,
+     "e": "T = 4^1.5 = 8 años."
+    }
+   ],
+   "actividad": "Con una cuerda, dos chinchetas y un lápiz dibuja una elipse. Mueve las chinchetas y observa cómo cambia la excentricidad."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "fases-luna",
+   "titulo": "Fases de la Luna y eclipses",
+   "modulo": "cielo",
+   "nivel": "basico",
+   "resumen": "La Luna no cambia de forma: cambia la parte iluminada que vemos.",
+   "laboratorio": "#/aprender?ver=cielo",
+   "secciones": [
+    {
+     "titulo": "Medio iluminada siempre",
+     "texto": "El Sol ilumina siempre la mitad de la Luna. Según dónde esté en su órbita, vemos más o menos de esa mitad: nueva, creciente, llena, menguante."
+    },
+    {
+     "titulo": "Un mes lunar",
+     "texto": "De luna nueva a luna nueva pasan unos **29.5 días** (mes sinódico)."
+    },
+    {
+     "titulo": "Eclipses",
+     "texto": "Un eclipse solar ocurre cuando la Luna tapa al Sol (en luna nueva) y uno lunar cuando la sombra de la Tierra cae sobre la Luna (en luna llena). No hay eclipse cada mes porque la órbita lunar está inclinada ~5°."
+    }
+   ],
+   "tecnico": "Mes sinódico ≈ 29.530589 días. La fase aproximada se calcula como la fracción de tiempo transcurrida desde una luna nueva de referencia (por ejemplo, 6 de enero de 2000 a las 18:14 UTC).",
+   "quiz": [
+    {
+     "p": "¿Por qué no hay eclipse solar cada luna nueva?",
+     "o": [
+      "La Luna es muy pequeña",
+      "La órbita lunar está inclinada respecto a la terrestre",
+      "El Sol se mueve",
+      "Solo ocurren en verano"
+     ],
+     "c": 1,
+     "e": "La inclinación de ~5° hace que casi siempre la sombra pase arriba o abajo de la Tierra."
+    },
+    {
+     "p": "En luna llena, la Luna está…",
+     "o": [
+      "Entre la Tierra y el Sol",
+      "Del lado opuesto al Sol",
+      "Detrás del Sol",
+      "Muy cerca de Marte"
+     ],
+     "c": 1,
+     "e": "Por eso sale cuando el Sol se pone."
+    }
+   ],
+   "actividad": "Con una lámpara, una pelota y tu cabeza como Tierra, reproduce las fases en un cuarto oscuro."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "escalas",
+   "titulo": "Escalas del universo",
+   "modulo": "cielo",
+   "nivel": "basico",
+   "resumen": "Los mapas del Sistema Solar casi nunca están a escala. Aquí aprendes por qué.",
+   "laboratorio": "#/telescopio",
+   "secciones": [
+    {
+     "titulo": "Unidad astronómica",
+     "texto": "Una UA es la distancia media Tierra–Sol: unos **150 millones de km**. Neptuno está a 30 UA."
+    },
+    {
+     "titulo": "Año luz",
+     "texto": "Es la distancia que recorre la luz en un año: unos **9.46 billones de km**. La estrella más cercana está a 4.2 años luz."
+    },
+    {
+     "titulo": "Por qué los dibujos mienten",
+     "texto": "Si la Tierra fuera una canica de 1 cm, el Sol sería una pelota de ~1 m a más de 100 m de distancia. En una pantalla, a escala real, los planetas serían invisibles."
+    }
+   ],
+   "tecnico": "1 UA = 149,597,870.7 km. 1 año luz ≈ 63,241 UA. Un \"día luz\" ≈ 25,900 millones de km ≈ 173 UA: la distancia que alcanzó Voyager 1 en noviembre de 2026.",
+   "quiz": [
+    {
+     "p": "¿A cuántas UA está Neptuno aproximadamente?",
+     "o": [
+      "1",
+      "5",
+      "30",
+      "1,000"
+     ],
+     "c": 2,
+     "e": "Unas 30 UA."
+    },
+    {
+     "p": "Voyager 1 alcanzó en 2026 una distancia de…",
+     "o": [
+      "Un año luz",
+      "Un día luz",
+      "Una hora luz",
+      "1 UA"
+     ],
+     "c": 1,
+     "e": "Una señal suya tarda 24 horas en llegar."
+    }
+   ],
+   "actividad": "Haz un modelo del Sistema Solar con papel de baño: 1 cuadrito = 0.1 UA. ¿Cuántos cuadritos hasta Neptuno?"
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "subsistemas",
+   "titulo": "Los subsistemas de un satélite",
+   "modulo": "ingenieria",
+   "nivel": "basico",
+   "resumen": "Un satélite es un equipo de sistemas que dependen unos de otros.",
+   "laboratorio": "#/ingenieria",
+   "secciones": [
+    {
+     "titulo": "Los órganos del satélite",
+     "texto": "**Energía (EPS)**: paneles y baterías. **Comunicaciones (TT&C)**: radios y antenas. **Computadora (OBDH)**: decide y guarda datos. **Actitud (AOCS/GNC)**: hacia dónde apunta. **Térmico**: ni muy frío ni muy caliente. **Estructura**: soporta el lanzamiento. **Carga útil**: la razón de la misión."
+    },
+    {
+     "titulo": "Todo está conectado",
+     "texto": "Una cámara más grande pide más energía, más datos para enviar, más masa y más precisión de apuntado. Diseñar es negociar entre subsistemas."
+    },
+    {
+     "titulo": "Segmento terrestre",
+     "texto": "Sin estaciones en tierra, operadores y software, el satélite está solo. La misión incluye todo eso."
+    }
+   ],
+   "tecnico": "Los presupuestos (masa, potencia, datos, enlace, apuntado) se llevan con márgenes: típicamente 20–30 % al inicio del diseño, que se reducen conforme madura.",
+   "quiz": [
+    {
+     "p": "¿Qué subsistema controla hacia dónde apunta el satélite?",
+     "o": [
+      "EPS",
+      "AOCS/GNC",
+      "Estructura",
+      "Térmico"
+     ],
+     "c": 1,
+     "e": "AOCS: Attitude and Orbit Control System."
+    },
+    {
+     "p": "Si duplicas la resolución de la cámara, ¿qué suele crecer también?",
+     "o": [
+      "Nada",
+      "La cantidad de datos a enviar",
+      "La gravedad",
+      "La órbita"
+     ],
+     "c": 1,
+     "e": "Más píxeles = más datos y más exigencia al enlace."
+    }
+   ],
+   "actividad": "Dibuja un diagrama de bloques de un CubeSat y une con flechas qué subsistema depende de cuál."
+  },
+  {
+   "minutos": 10,
+   "recursos": [
+    {
+     "t": "NASA: Introduction to spacecraft attitude (SmallSat State of the Art, cap. GNC)",
+     "u": "https://www.nasa.gov/smallsat-institute/sst-soa/"
+    }
+   ],
+   "id": "control-actitud",
+   "titulo": "Control de actitud y ruedas de reacción",
+   "modulo": "ingenieria",
+   "nivel": "intermedio",
+   "resumen": "Cómo gira un satélite sin empujarse contra nada.",
+   "laboratorio": "#/ingenieria?lab=rueda",
+   "secciones": [
+    {
+     "titulo": "Girar sin apoyo",
+     "texto": "En el espacio no hay de dónde agarrarse. Una **rueda de reacción** es un disco con motor: si la rueda gira hacia un lado, el satélite gira hacia el otro. El momento angular total se conserva."
+    },
+    {
+     "titulo": "Sensores",
+     "texto": "Para saber su orientación usa sensores solares, magnetómetros, giroscopios y **rastreadores de estrellas** (cámaras que reconocen constelaciones)."
+    },
+    {
+     "titulo": "Saturación",
+     "texto": "Si una perturbación empuja siempre en la misma dirección, la rueda acelera hasta su límite. Se \"descarga\" con magnetorquers (bobinas que empujan contra el campo magnético terrestre) o propulsores."
+    },
+    {
+     "titulo": "En la Tierra también se practica",
+     "texto": "Plataformas sobre colchón de aire casi sin fricción permiten probar estos controles en el laboratorio antes de volar, como la que Jorge modeló en su tesis en Surrey."
+    }
+   ],
+   "tecnico": "Un eje: I_b·ω_b + I_w·ω_w = H (constante). Par del motor τ: I_b·α_b = −τ. Control PD: τ = −(Kp·(θ − θ_ref) + Kd·ω_b). En 3D se usan cuaterniones y la ecuación de Euler: I·ω̇ + ω × (I·ω + h_w) = τ_ext − ḣ_w.",
+   "quiz": [
+    {
+     "p": "Si la rueda de reacción acelera en sentido horario, el satélite gira…",
+     "o": [
+      "Horario",
+      "Antihorario",
+      "No gira",
+      "Depende del Sol"
+     ],
+     "c": 1,
+     "e": "Conservación del momento angular."
+    },
+    {
+     "p": "¿Para qué sirven los magnetorquers en este contexto?",
+     "o": [
+      "Tomar fotos",
+      "Descargar el momento acumulado en las ruedas",
+      "Generar energía",
+      "Medir temperatura"
+     ],
+     "c": 1,
+     "e": "Aplican par usando el campo magnético terrestre."
+    },
+    {
+     "p": "Un rastreador de estrellas mide…",
+     "o": [
+      "La posición GPS",
+      "La orientación del satélite",
+      "La temperatura",
+      "La velocidad de la luz"
+     ],
+     "c": 1,
+     "e": "Compara las estrellas que ve con un catálogo."
+    }
+   ],
+   "actividad": "Siéntate en una silla giratoria con una rueda de bicicleta girando en las manos. Inclínala y siente el par."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "energia-espacio",
+   "titulo": "Energía en el espacio",
+   "modulo": "ingenieria",
+   "nivel": "intermedio",
+   "resumen": "Paneles, baterías y eclipses: el reto de no quedarse sin energía.",
+   "laboratorio": "#/ingenieria?lab=disenador",
+   "secciones": [
+    {
+     "titulo": "Sol fuerte, pero no siempre",
+     "texto": "Fuera de la atmósfera llegan unos **1,361 W por metro cuadrado**. Pero en órbita baja el satélite pasa por la sombra de la Tierra en cada vuelta: hasta ~35 minutos sin Sol."
+    },
+    {
+     "titulo": "Baterías",
+     "texto": "Las baterías cubren los eclipses. Descargarlas mucho en cada ciclo las desgasta, por eso se limita la profundidad de descarga."
+    },
+    {
+     "titulo": "Lejos del Sol",
+     "texto": "La luz disminuye con el cuadrado de la distancia: en Júpiter llega ~4 % de lo que llega a la Tierra. Juno usó paneles enormes; Voyager usa generadores nucleares (RTG)."
+    }
+   ],
+   "tecnico": "P = A · η · S · cos(θ) · f_sol. Fracción de eclipse en órbita circular (peor caso): β = 2·asin(R/(R+h)) / 2π. Para 500 km: ≈ 0.38 → ~36 min de 94.6 min. Energía de batería necesaria: E = P_carga · t_eclipse / DoD.",
+   "quiz": [
+    {
+     "p": "¿Cuánta potencia solar llega por m² fuera de la atmósfera cerca de la Tierra?",
+     "o": [
+      "~136 W",
+      "~1,361 W",
+      "~13,610 W",
+      "~1 W"
+     ],
+     "c": 1,
+     "e": "La constante solar ≈ 1,361 W/m²."
+    },
+    {
+     "p": "A 5.2 UA (Júpiter), la luz solar es aproximadamente…",
+     "o": [
+      "La mitad",
+      "1/5",
+      "1/27 (~4 %)",
+      "Igual"
+     ],
+     "c": 2,
+     "e": "1/5.2² ≈ 0.037."
+    }
+   ],
+   "actividad": "Calcula cuánta área de panel (eficiencia 29 %) necesitas para 10 W promedio en una órbita de 500 km."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "comunicaciones",
+   "titulo": "Comunicaciones y presupuesto de enlace",
+   "modulo": "ingenieria",
+   "nivel": "intermedio",
+   "resumen": "Cómo una señal débil cruza cientos o millones de kilómetros.",
+   "secciones": [
+    {
+     "titulo": "La señal se dispersa",
+     "texto": "Una onda de radio se esparce como luz de linterna: a más distancia, más débil. Las **antenas parabólicas** concentran la energía y la recogen."
+    },
+    {
+     "titulo": "Bandas",
+     "texto": "UHF para CubeSats sencillos (kilobits por segundo), banda S para telemetría y datos medianos, banda X o Ka para muchos datos. Más alta la frecuencia, más datos posibles, pero apuntar es más difícil."
+    },
+    {
+     "titulo": "Ventanas de contacto",
+     "texto": "Un satélite en órbita baja pasa sobre una estación unos minutos varias veces al día. Lo que no se descarga se queda a bordo."
+    },
+    {
+     "titulo": "Retardo",
+     "texto": "A Marte la luz tarda entre ~3 y ~22 minutos; a Voyager 1, un día. Por eso las naves lejanas necesitan autonomía."
+    }
+   ],
+   "tecnico": "Pérdida en espacio libre: FSPL(dB) = 20·log10(4π·d/λ). Margen: Eb/N0 = EIRP − FSPL − pérdidas + G/T − 10·log10(k) − 10·log10(R). k = 1.38×10⁻²³ J/K (−228.6 dBW/K/Hz).",
+   "quiz": [
+    {
+     "p": "Si duplicas la distancia, la pérdida en espacio libre aumenta…",
+     "o": [
+      "3 dB",
+      "6 dB",
+      "10 dB",
+      "No cambia"
+     ],
+     "c": 1,
+     "e": "20·log10(2) ≈ 6 dB."
+    },
+    {
+     "p": "¿Por qué una nave en Marte no se puede manejar con joystick desde la Tierra?",
+     "o": [
+      "No hay internet",
+      "El retardo de minutos",
+      "Las ondas no viajan en el vacío",
+      "Por la gravedad"
+     ],
+     "c": 1,
+     "e": "Las órdenes tardan minutos en llegar."
+    }
+   ],
+   "actividad": "En el laboratorio de Telescopio o en Misiones relámpago envía un \"mensaje\" a Voyager 1 y mira cuánto tardaría."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "cohetes",
+   "titulo": "Cohetes y la ecuación de Tsiolkovsky",
+   "modulo": "ingenieria",
+   "nivel": "intermedio",
+   "resumen": "Por qué los cohetes son casi todo combustible y se separan en etapas.",
+   "laboratorio": "#/ingenieria?lab=cohete",
+   "secciones": [
+    {
+     "titulo": "Acción y reacción",
+     "texto": "El cohete empuja gases hacia abajo y los gases empujan al cohete hacia arriba. No necesita aire para apoyarse."
+    },
+    {
+     "titulo": "El problema del combustible",
+     "texto": "Para ir más rápido necesitas más combustible, que también pesa y hay que acelerar. Por eso más del 85 % de la masa de un cohete al despegar suele ser propelente."
+    },
+    {
+     "titulo": "Etapas",
+     "texto": "Tirar tanques vacíos en el camino ahorra masa. Cada etapa que se separa hace al resto más ligero."
+    }
+   ],
+   "tecnico": "Δv = Isp · g0 · ln(m0/mf). Llegar a órbita baja requiere ~9.3–9.5 km/s incluyendo pérdidas por gravedad y arrastre (la velocidad orbital sola es ~7.8 km/s).",
+   "quiz": [
+    {
+     "p": "¿Qué mide el impulso específico (Isp)?",
+     "o": [
+      "El tamaño del cohete",
+      "La eficiencia del motor",
+      "La altura máxima",
+      "El peso de la carga"
+     ],
+     "c": 1,
+     "e": "Cuánto empuje produce por unidad de propelente consumido."
+    },
+    {
+     "p": "¿Por qué se usan etapas?",
+     "o": [
+      "Por estética",
+      "Para no acelerar tanques vacíos",
+      "Para hacer ruido",
+      "Por la ley"
+     ],
+     "c": 1,
+     "e": "Menos masa muerta = más Δv."
+    }
+   ],
+   "actividad": "En el laboratorio de cohetes prueba si una sola etapa alcanza 9.4 km/s. Luego agrega otra."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "entorno-espacial",
+   "titulo": "El entorno espacial y las pruebas",
+   "modulo": "ingenieria",
+   "nivel": "intermedio",
+   "resumen": "Vacío, radiación, temperatura y vibración: lo que un satélite debe aguantar.",
+   "secciones": [
+    {
+     "titulo": "Lanzamiento",
+     "texto": "Los primeros minutos son los más violentos: vibración, ruido intenso y aceleración. Por eso los satélites se prueban en mesas vibradoras y cámaras acústicas."
+    },
+    {
+     "titulo": "Vacío y temperatura",
+     "texto": "Sin aire, el calor solo se mueve por conducción y radiación. Un lado al Sol puede estar a +100 °C y el otro a −100 °C. Se prueban en cámaras de termovacío."
+    },
+    {
+     "titulo": "Radiación",
+     "texto": "Partículas energéticas pueden cambiar bits en la memoria o dañar chips. Se usan componentes resistentes, blindaje y software que detecta errores."
+    },
+    {
+     "titulo": "Escolar vs. calificado para vuelo",
+     "texto": "Un CubeSat de clase usa componentes comerciales (COTS) y puede aceptar más riesgo. Una misión científica cara exige pruebas, documentación y componentes calificados."
+    }
+   ],
+   "tecnico": "Campaña típica: vibración sinusoidal y aleatoria, choque, termovacío (varios ciclos), compatibilidad electromagnética (EMC), pruebas funcionales antes y después de cada prueba.",
+   "quiz": [
+    {
+     "p": "¿Qué prueba simula el frío y calor del espacio sin aire?",
+     "o": [
+      "Vibración",
+      "Termovacío",
+      "Túnel de viento",
+      "Prueba de agua"
+     ],
+     "c": 1,
+     "e": "La cámara de termovacío."
+    },
+    {
+     "p": "¿Qué puede causar un \"cambio de bit\" en la memoria?",
+     "o": [
+      "El ruido",
+      "Una partícula energética",
+      "La luz de la Luna",
+      "El GPS"
+     ],
+     "c": 1,
+     "e": "Se llama single event upset."
+    }
+   ],
+   "actividad": "Lista 5 componentes de tu celular que fallarían en el espacio y por qué."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "espectro",
+   "titulo": "El espectro electromagnético y los sensores",
+   "modulo": "tierra",
+   "nivel": "basico",
+   "resumen": "Los satélites \"ven\" mucho más que colores.",
+   "laboratorio": "#/tierra?lab=espectro",
+   "secciones": [
+    {
+     "titulo": "Más allá del arcoíris",
+     "texto": "La luz visible es una franja pequeña. El **infrarrojo** revela vegetación sana y calor; las **microondas** atraviesan nubes; los **rayos X** muestran gas muy caliente en el espacio."
+    },
+    {
+     "titulo": "Bandas",
+     "texto": "Un sensor multiespectral mide varias \"bandas\" (rangos de longitud de onda). MODIS tiene 36; Sentinel-2, 13; una cámara de celular, 3."
+    },
+    {
+     "titulo": "Firmas espectrales",
+     "texto": "Cada material refleja distinto: el agua absorbe el infrarrojo y se ve oscura; las plantas lo reflejan mucho. Esa \"firma\" permite identificar superficies."
+    }
+   ],
+   "tecnico": "Visible 0.4–0.7 µm; infrarrojo cercano 0.7–1.3 µm; infrarrojo de onda corta 1.3–3 µm; térmico 8–14 µm; radar banda C ≈ 5.6 cm, banda L ≈ 24 cm.",
+   "quiz": [
+    {
+     "p": "¿Qué parte del espectro permite ver a través de nubes?",
+     "o": [
+      "Visible",
+      "Ultravioleta",
+      "Microondas (radar)",
+      "Rayos X"
+     ],
+     "c": 2,
+     "e": "Las microondas atraviesan las nubes."
+    },
+    {
+     "p": "La vegetación sana refleja mucho…",
+     "o": [
+      "Azul",
+      "Infrarrojo cercano",
+      "Rayos gamma",
+      "Nada"
+     ],
+     "c": 1,
+     "e": "Por eso el NDVI usa el infrarrojo cercano."
+    }
+   ],
+   "actividad": "Usa el explorador del espectro y anota qué sensor usarías para incendios, para nubes y para humedad del suelo."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "resoluciones",
+   "titulo": "Las cuatro resoluciones",
+   "modulo": "tierra",
+   "nivel": "intermedio",
+   "resumen": "Espacial, espectral, temporal y radiométrica: qué significa cada una.",
+   "laboratorio": "#/tierra?lab=resolucion",
+   "secciones": [
+    {
+     "titulo": "Espacial",
+     "texto": "El tamaño del terreno que representa un píxel: MODIS 250 m–1 km, Landsat 30 m, Sentinel-2 10 m, PlanetScope ~3 m."
+    },
+    {
+     "titulo": "Espectral",
+     "texto": "Cuántas bandas y qué tan angostas. Más bandas permiten distinguir materiales parecidos."
+    },
+    {
+     "titulo": "Temporal",
+     "texto": "Cada cuánto se repite la observación del mismo lugar: de minutos (GOES) a días (Landsat, cada 8 días combinando dos satélites)."
+    },
+    {
+     "titulo": "Radiométrica",
+     "texto": "Cuántos niveles de brillo distingue el sensor: 8 bits = 256 niveles; 12 bits = 4,096."
+    }
+   ],
+   "tecnico": "Distancia de muestreo en tierra (GSD) ≈ altitud × tamaño de píxel del detector / distancia focal. Ejemplo: 500 km × 5.5 µm / 0.58 m ≈ 4.7 m.",
+   "quiz": [
+    {
+     "p": "¿Qué resolución describe cada cuánto se repite una imagen del mismo lugar?",
+     "o": [
+      "Espacial",
+      "Espectral",
+      "Temporal",
+      "Radiométrica"
+     ],
+     "c": 2,
+     "e": "Temporal."
+    },
+    {
+     "p": "Con píxeles de 250 m, ¿puedes ver una casa?",
+     "o": [
+      "Sí, claramente",
+      "No, un píxel cubre mucho más que una casa",
+      "Solo de noche",
+      "Solo con radar"
+     ],
+     "c": 1,
+     "e": "Una casa es mucho menor que 250 m."
+    }
+   ],
+   "actividad": "En el laboratorio de resolución, encuentra a partir de qué tamaño de píxel ya no distingues el río."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "indices",
+   "titulo": "Índices espectrales: NDVI y más",
+   "modulo": "tierra",
+   "nivel": "intermedio",
+   "resumen": "Fórmulas simples que convierten bandas en información.",
+   "laboratorio": "#/tierra?lab=ndvi",
+   "secciones": [
+    {
+     "titulo": "NDVI",
+     "texto": "Compara el infrarrojo cercano con el rojo. Plantas sanas: valores altos (0.6–0.9). Suelo: bajos. Agua: negativos."
+    },
+    {
+     "titulo": "Otros índices",
+     "texto": "**NDWI** resalta agua; **NBR** ayuda a ver áreas quemadas comparando infrarrojo cercano y de onda corta."
+    },
+    {
+     "titulo": "Cuidado",
+     "texto": "Un índice no es la verdad: nubes, sombras, humedad o la época del año pueden engañar. Se valida con datos de campo."
+    }
+   ],
+   "tecnico": "NDVI = (NIR − Rojo)/(NIR + Rojo). NDWI (McFeeters) = (Verde − NIR)/(Verde + NIR). NBR = (NIR − SWIR2)/(NIR + SWIR2); severidad: dNBR = NBR_antes − NBR_después.",
+   "quiz": [
+    {
+     "p": "Un píxel con NDVI = −0.3 probablemente es…",
+     "o": [
+      "Bosque denso",
+      "Agua",
+      "Cultivo sano",
+      "Pasto"
+     ],
+     "c": 1,
+     "e": "El agua absorbe el infrarrojo cercano."
+    },
+    {
+     "p": "¿Qué índice usarías para estimar severidad de un incendio?",
+     "o": [
+      "NDVI solo",
+      "NBR (dNBR)",
+      "Ninguno",
+      "Temperatura del mar"
+     ],
+     "c": 1,
+     "e": "dNBR compara antes y después."
+    }
+   ],
+   "actividad": "Calcula a mano el NDVI de un píxel con NIR = 0.45 y Rojo = 0.08."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "radar-sar",
+   "titulo": "Radar SAR: ver de noche y entre nubes",
+   "modulo": "tierra",
+   "nivel": "intermedio",
+   "resumen": "El satélite ilumina la Tierra con su propia señal.",
+   "secciones": [
+    {
+     "titulo": "Sensor activo",
+     "texto": "Un radar emite pulsos de microondas y mide el eco. No necesita luz solar y atraviesa nubes y humo."
+    },
+    {
+     "titulo": "Qué se ve",
+     "texto": "El agua tranquila refleja el pulso lejos del satélite y se ve **oscura**; ciudades y edificios rebotan mucho y se ven **brillantes**. Ideal para inundaciones."
+    },
+    {
+     "titulo": "InSAR",
+     "texto": "Comparando la fase de dos imágenes se miden movimientos de centímetros: hundimientos (como en la Ciudad de México), sismos y volcanes."
+    }
+   ],
+   "tecnico": "Resolución en alcance ≈ c/(2·B) (B = ancho de banda). La apertura sintética usa el movimiento del satélite para simular una antena larga. Bandas: X (~3 cm), C (~5.6 cm), S (~10 cm), L (~24 cm, penetra más la vegetación).",
+   "quiz": [
+    {
+     "p": "En una imagen de radar, un lago tranquilo suele verse…",
+     "o": [
+      "Brillante",
+      "Oscuro",
+      "Rojo",
+      "Invisible siempre"
+     ],
+     "c": 1,
+     "e": "Reflexión especular lejos del sensor."
+    },
+    {
+     "p": "El primer SAR civil en el espacio fue…",
+     "o": [
+      "Sentinel-1",
+      "Seasat (1978)",
+      "NISAR",
+      "Hubble"
+     ],
+     "c": 1,
+     "e": "Seasat, de NASA/JPL."
+    }
+   ],
+   "actividad": "Busca en el Atlas misiones de radar (Seasat, Sentinel-1, SAOCOM, NISAR) y compara sus bandas."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "validacion",
+   "titulo": "Límites, incertidumbre y validación",
+   "modulo": "tierra",
+   "nivel": "basico",
+   "resumen": "Una imagen satelital es evidencia, no una conclusión automática.",
+   "laboratorio": "#/tierra",
+   "secciones": [
+    {
+     "titulo": "Las nubes",
+     "texto": "En temporada de lluvias en México, muchas imágenes ópticas salen nubladas. Hay que buscar otra fecha o usar radar."
+    },
+    {
+     "titulo": "Falsos positivos",
+     "texto": "Un techo de lámina caliente puede parecer un incendio; una sombra puede parecer agua. Los algoritmos se equivocan."
+    },
+    {
+     "titulo": "Datos de campo",
+     "texto": "Para confirmar se compara con mediciones en el lugar, reportes oficiales o fotos verificadas. Siempre di qué **no** puedes concluir."
+    }
+   ],
+   "tecnico": "Matriz de confusión: exactitud global = aciertos/total; precisión del productor y del usuario por clase; índice Kappa. Se calcula con puntos de verificación independientes.",
+   "quiz": [
+    {
+     "p": "Ves una mancha oscura nueva en una imagen óptica. ¿Qué haces?",
+     "o": [
+      "Afirmar que es inundación",
+      "Revisar nubes, sombras y otras fechas, y buscar datos de campo",
+      "Ignorarla",
+      "Borrarla"
+     ],
+     "c": 1,
+     "e": "Primero descarta explicaciones alternativas."
+    }
+   ],
+   "actividad": "En el laboratorio de Tierra compara dos fechas y llena \"qué puedo concluir\" y \"qué no\"."
+  },
+  {
+   "minutos": 10,
+   "recursos": [
+    {
+     "t": "Planet: Autenticación",
+     "u": "https://docs.planet.com/develop/authentication/"
+    },
+    {
+     "t": "Planet: Data API",
+     "u": "https://docs.planet.com/develop/apis/data/"
+    },
+    {
+     "t": "NASA GIBS",
+     "u": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api"
+    }
+   ],
+   "id": "apis-satelitales",
+   "titulo": "APIs de imágenes y cómo proteger tus llaves",
+   "modulo": "tierra",
+   "nivel": "avanzado",
+   "resumen": "Cómo los programas piden imágenes a NASA, Copernicus o Planet sin exponer contraseñas.",
+   "laboratorio": "#/tierra?lab=planet",
+   "secciones": [
+    {
+     "titulo": "Servicios abiertos",
+     "texto": "NASA GIBS entrega imágenes listas para mapas por WMS/WMTS sin llave. Copernicus Data Space y NASA Earthdata ofrecen datos gratuitos con cuenta."
+    },
+    {
+     "titulo": "Servicios comerciales",
+     "texto": "Planet expone una **Data API** para buscar escenas (por área, fecha y nubosidad) y otras APIs para ordenar y descargar. Requieren una **llave API** de una cuenta."
+    },
+    {
+     "titulo": "Regla de oro",
+     "texto": "Una llave API es como una contraseña: **nunca** va en el código del navegador ni en GitHub. Se guarda como variable de entorno en el servidor (por ejemplo en Render o Vercel) y el servidor hace las peticiones por ti."
+    }
+   ],
+   "tecnico": "Planet Data API: POST https://api.planet.com/data/v1/quick-search con autenticación HTTP Basic (la llave va como usuario y la contraseña vacía) o el encabezado \"Authorization: api-key …\". Cuerpo: item_types (p. ej. \"PSScene\") y un filtro AND con GeometryFilter, DateRangeFilter y RangeFilter de cloud_cover.",
+   "quiz": [
+    {
+     "p": "¿Dónde debe vivir una llave API?",
+     "o": [
+      "En el JavaScript del navegador",
+      "En un repositorio público",
+      "En variables de entorno del servidor",
+      "En la URL"
+     ],
+     "c": 2,
+     "e": "Así no la ve nadie que abra la página."
+    },
+    {
+     "p": "¿Qué servicio de NASA da imágenes para mapas sin llave?",
+     "o": [
+      "GIBS",
+      "Ninguno",
+      "Solo Hubble",
+      "GPS"
+     ],
+     "c": 0,
+     "e": "Global Imagery Browse Services."
+    }
+   ],
+   "actividad": "Lee el código del servidor de ÓRBITA (server/core.mjs) y encuentra dónde se lee PLANET_API_KEY."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "rovers",
+   "titulo": "Rovers y autonomía",
+   "modulo": "exploracion",
+   "nivel": "basico",
+   "resumen": "Cómo se maneja un robot a millones de kilómetros.",
+   "laboratorio": "#/rovers",
+   "secciones": [
+    {
+     "titulo": "Ruedas y suspensión",
+     "texto": "Los rovers marcianos de NASA usan seis ruedas con suspensión \"rocker-bogie\", que les permite pasar rocas manteniendo el cuerpo estable."
+    },
+    {
+     "titulo": "Planear con retardo",
+     "texto": "Como las órdenes tardan minutos en llegar, el equipo planea el día completo y lo envía en bloque. El rover ejecuta y reporta."
+    },
+    {
+     "titulo": "Autonavegación",
+     "texto": "Con cámaras estéreo el rover crea mapas 3D y evita obstáculos solo. Así recorre más distancia por día."
+    }
+   ],
+   "tecnico": "Navegación visual: odometría visual (comparar imágenes sucesivas), mapas de transitabilidad (pendiente, rugosidad), planificación de rutas (A* o similares) con costos de energía y riesgo.",
+   "quiz": [
+    {
+     "p": "¿Por qué no se maneja un rover de Marte en tiempo real?",
+     "o": [
+      "Es ilegal",
+      "El retardo de la señal",
+      "No tiene ruedas",
+      "Por las tormentas"
+     ],
+     "c": 1,
+     "e": "Minutos de retardo en cada sentido."
+    },
+    {
+     "p": "La suspensión rocker-bogie sirve para…",
+     "o": [
+      "Volar",
+      "Mantener estabilidad sobre obstáculos",
+      "Cavar",
+      "Comunicar"
+     ],
+     "c": 1,
+     "e": "Distribuye la carga entre las seis ruedas."
+    }
+   ],
+   "actividad": "Juega la misión del rover en modo \"retardo marciano\" y llega al objetivo científico."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "exoplanetas",
+   "titulo": "¿Cómo se buscan exoplanetas?",
+   "modulo": "exploracion",
+   "nivel": "basico",
+   "resumen": "Casi nunca los vemos directamente: medimos cómo afectan a su estrella.",
+   "laboratorio": "#/explorar?ver=exoplanetas",
+   "secciones": [
+    {
+     "titulo": "Tránsito",
+     "texto": "Si un planeta pasa frente a su estrella, la luz baja un poquito. Kepler y TESS encontraron miles así."
+    },
+    {
+     "titulo": "Velocidad radial",
+     "texto": "El planeta hace \"bailar\" a la estrella; su luz se corre al azul y al rojo. Así se halló 51 Pegasi b en 1995."
+    },
+    {
+     "titulo": "Más de 6,000",
+     "texto": "NASA anunció en septiembre de 2025 que el conteo oficial superó **6,000 exoplanetas confirmados**, y miles de candidatos esperan confirmación."
+    }
+   ],
+   "tecnico": "Profundidad del tránsito ≈ (Rp/R*)². Un planeta como la Tierra frente a una estrella como el Sol produce una caída de ~0.008 % (84 ppm); Júpiter, ~1 %.",
+   "quiz": [
+    {
+     "p": "En el método de tránsito, ¿qué se mide?",
+     "o": [
+      "El sonido",
+      "Una pequeña caída del brillo de la estrella",
+      "El color del planeta",
+      "Su temperatura directa"
+     ],
+     "c": 1,
+     "e": "La curva de luz baja durante el paso."
+    },
+    {
+     "p": "¿Cuántos exoplanetas confirmados había según NASA en septiembre de 2025?",
+     "o": [
+      "Unos 60",
+      "Unos 600",
+      "Más de 6,000",
+      "Un millón"
+     ],
+     "c": 2,
+     "e": "El hito de 6,000."
+    }
+   ],
+   "actividad": "En el simulador de tránsito cambia el tamaño del planeta y mide la profundidad de la curva."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "habitabilidad",
+   "titulo": "Habitabilidad: qué significa y qué no",
+   "modulo": "exploracion",
+   "nivel": "intermedio",
+   "resumen": "Que un lugar pueda tener vida no significa que la tenga.",
+   "secciones": [
+    {
+     "titulo": "Ingredientes",
+     "texto": "Para la vida como la conocemos se buscan agua líquida, una fuente de energía y química adecuada (carbono, nitrógeno, fósforo, azufre…)."
+    },
+    {
+     "titulo": "Zona habitable",
+     "texto": "Es la región alrededor de una estrella donde un planeta *podría* tener agua líquida en su superficie. Depende también de su atmósfera."
+    },
+    {
+     "titulo": "Océanos ocultos",
+     "texto": "Europa y Encélado muestran que puede haber agua lejos de la zona habitable, calentada por mareas."
+    },
+    {
+     "titulo": "Biofirmas",
+     "texto": "Algunos gases podrían indicar vida, pero casi todos tienen también orígenes no biológicos. Por eso cada anuncio se revisa con cuidado."
+    }
+   ],
+   "tecnico": "Límites de la zona habitable dependen de la luminosidad: d ≈ √(L/L☉) UA × [0.95, 1.67] (aproximación conservadora).",
+   "quiz": [
+    {
+     "p": "Un planeta en la zona habitable…",
+     "o": [
+      "Tiene vida seguro",
+      "Podría tener agua líquida, si su atmósfera lo permite",
+      "No puede tener agua",
+      "Es igual a la Tierra"
+     ],
+     "c": 1,
+     "e": "Es una condición, no una garantía."
+    }
+   ],
+   "actividad": "Escribe tres preguntas que harías antes de creer un titular sobre \"vida en otro planeta\"."
+  },
+  {
+   "minutos": 10,
+   "recursos": [
+    {
+     "t": "ESA: Space environment statistics",
+     "u": "https://sdup.esoc.esa.int/discosweb/statistics/"
+    }
+   ],
+   "id": "basura-espacial",
+   "titulo": "Basura espacial y espacio sostenible",
+   "modulo": "exploracion",
+   "nivel": "basico",
+   "resumen": "La órbita baja se está llenando.",
+   "laboratorio": "#/misiones?capa=basura",
+   "secciones": [
+    {
+     "titulo": "Las cifras",
+     "texto": "Según la base de datos de ESA (actualizada el 17 de noviembre de 2026), las redes de vigilancia siguen unos **47,450 objetos**, y funcionan unos **15,800 satélites**. Los modelos estiman 1.5 millones de fragmentos de 1 a 10 cm."
+    },
+    {
+     "titulo": "Efecto cascada",
+     "texto": "Cada choque crea más fragmentos que pueden causar más choques (síndrome de Kessler). ESA advierte que, aun sin nuevos lanzamientos, la basura seguiría creciendo en algunas órbitas."
+    },
+    {
+     "titulo": "Soluciones",
+     "texto": "Desorbitar satélites al terminar su vida, evitar explosiones de tanques, coordinar maniobras y desarrollar misiones de remoción activa."
+    }
+   ],
+   "tecnico": "En EE. UU., la FCC adoptó en 2022 una regla de 5 años para desorbitar satélites en órbita baja tras su misión. La duración natural de una órbita depende de la altitud y la actividad solar: meses a 300 km, décadas o siglos sobre 700–800 km.",
+   "quiz": [
+    {
+     "p": "¿Qué es el síndrome de Kessler?",
+     "o": [
+      "Una enfermedad",
+      "Choques en cadena que multiplican la basura",
+      "Un tipo de cohete",
+      "Un eclipse"
+     ],
+     "c": 1,
+     "e": "Una cascada de colisiones."
+    },
+    {
+     "p": "¿Cuántos objetos rastrean las redes de vigilancia según ESA (nov 2026)?",
+     "o": [
+      "~470",
+      "~4,745",
+      "~47,450",
+      "~4.7 millones"
+     ],
+     "c": 2,
+     "e": "Unos 47,450 catalogados."
+    }
+   ],
+   "actividad": "Activa la capa \"Basura espacial\" en el Atlas y observa dónde se concentra."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "gnss",
+   "titulo": "GNSS: cómo funciona el GPS",
+   "modulo": "exploracion",
+   "nivel": "intermedio",
+   "resumen": "Tu celular calcula su posición midiendo tiempos.",
+   "secciones": [
+    {
+     "titulo": "Relojes en el cielo",
+     "texto": "Cada satélite transmite la hora exacta de su reloj atómico y su posición. Tu receptor mide cuánto tardó cada señal."
+    },
+    {
+     "titulo": "Trilateración",
+     "texto": "Con la distancia a 4 o más satélites se resuelven tres coordenadas y el error de tu propio reloj."
+    },
+    {
+     "titulo": "Varios sistemas",
+     "texto": "Existen GPS (EE. UU.), Galileo (Europa), GLONASS (Rusia) y BeiDou (China); los receptores modernos usan varios."
+    },
+    {
+     "titulo": "Relatividad",
+     "texto": "Los relojes en órbita se adelantan unos 38 microsegundos por día respecto a los de tierra por efectos relativistas; sin corregirlo, el error crecería kilómetros al día."
+    }
+   ],
+   "tecnico": "Pseudodistancia ρ = c·(t_rx − t_tx) = ‖r_sat − r_rx‖ + c·δt + errores. Se resuelve por mínimos cuadrados. Error de 1 µs en tiempo ≈ 300 m en distancia.",
+   "quiz": [
+    {
+     "p": "¿Por qué se necesitan al menos 4 satélites?",
+     "o": [
+      "Por costumbre",
+      "Para 3 coordenadas + el error del reloj del receptor",
+      "Para tener respaldo",
+      "Por el clima"
+     ],
+     "c": 1,
+     "e": "Cuatro incógnitas."
+    },
+    {
+     "p": "Un error de 1 microsegundo equivale a…",
+     "o": [
+      "3 cm",
+      "30 cm",
+      "300 m",
+      "3 km"
+     ],
+     "c": 2,
+     "e": "c × 1 µs ≈ 300 m."
+    }
+   ],
+   "actividad": "Abre una app de GNSS en tu celular y cuenta cuántos satélites de cada sistema ves."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "pid-kalman",
+   "titulo": "Control PID y filtro de Kalman, intuitivo",
+   "modulo": "avanzado",
+   "nivel": "avanzado",
+   "resumen": "Las dos herramientas que más usarás en GNC.",
+   "laboratorio": "#/ingenieria?lab=rueda",
+   "secciones": [
+    {
+     "titulo": "PID",
+     "texto": "**P** corrige en proporción al error. **I** elimina el error que se queda. **D** frena antes de pasarse. Ajustarlos es un arte con método."
+    },
+    {
+     "titulo": "Kalman",
+     "texto": "Combina una predicción (modelo) con una medición ruidosa, dando más peso a la que sea más confiable. Así un satélite estima su orientación mejor que con cualquier sensor solo."
+    },
+    {
+     "titulo": "Del laboratorio al vuelo",
+     "texto": "Se diseñan en simulación (MATLAB/Simulink, Python), se prueban en hardware en el lazo y en plataformas de baja fricción antes de volar."
+    }
+   ],
+   "tecnico": "PID discreto: u_k = Kp·e_k + Ki·Σe·Δt + Kd·(e_k − e_{k−1})/Δt. Kalman: predicción x̂⁻ = F·x̂, P⁻ = F·P·Fᵀ + Q; ganancia K = P⁻Hᵀ(HP⁻Hᵀ + R)⁻¹; actualización x̂ = x̂⁻ + K(z − Hx̂⁻), P = (I − KH)P⁻. Para actitud se usa la versión extendida (EKF) con cuaterniones.",
+   "quiz": [
+    {
+     "p": "¿Qué término del PID reduce el sobrepaso?",
+     "o": [
+      "P",
+      "I",
+      "D",
+      "Ninguno"
+     ],
+     "c": 2,
+     "e": "El derivativo amortigua."
+    },
+    {
+     "p": "Si el sensor es muy ruidoso (R grande), el filtro de Kalman…",
+     "o": [
+      "Confía más en la medición",
+      "Confía más en el modelo",
+      "Se detiene",
+      "Duplica el ruido"
+     ],
+     "c": 1,
+     "e": "La ganancia K se hace pequeña."
+    }
+   ],
+   "actividad": "En el laboratorio de rueda de reacción, ajusta Kp y Kd para llegar a 90° en menos de 20 s sin pasarte de 5°."
+  },
+  {
+   "minutos": 10,
+   "recursos": [],
+   "id": "elementos-orbitales",
+   "titulo": "Elementos orbitales y TLE",
+   "modulo": "avanzado",
+   "nivel": "avanzado",
+   "resumen": "Seis números describen cualquier órbita.",
+   "laboratorio": "#/misiones?capa=iss",
+   "secciones": [
+    {
+     "titulo": "Los seis elementos",
+     "texto": "Semieje mayor (tamaño), excentricidad (forma), inclinación, nodo ascendente, argumento del perigeo (orientación) y anomalía (dónde está el satélite)."
+    },
+    {
+     "titulo": "TLE",
+     "texto": "Un \"Two-Line Element set\" son dos líneas de texto con esos datos. Con el modelo SGP4 se predice dónde estará el satélite. ÓRBITA lo usa para la Estación Espacial."
+    },
+    {
+     "titulo": "Caducan",
+     "texto": "El arrastre atmosférico y otras perturbaciones cambian la órbita; un TLE de semanas atrás puede fallar por muchos kilómetros."
+    }
+   ],
+   "tecnico": "Órbita heliosíncrona: la precesión del nodo por J2 iguala ~0.9856°/día: cos(i) = −(2·ρ̇·a^{7/2}) / (3·J2·R²·√μ) (órbita circular). A 700 km, i ≈ 98.2°.",
+   "quiz": [
+    {
+     "p": "¿Qué elemento indica qué tan \"ovalada\" es la órbita?",
+     "o": [
+      "Inclinación",
+      "Excentricidad",
+      "Nodo",
+      "Anomalía"
+     ],
+     "c": 1,
+     "e": "e = 0 círculo; 0 < e < 1 elipse."
+    },
+    {
+     "p": "¿Por qué un TLE viejo da posiciones erróneas?",
+     "o": [
+      "Se borra",
+      "Las perturbaciones cambian la órbita con el tiempo",
+      "El satélite se apaga",
+      "Por la hora"
+     ],
+     "c": 1,
+     "e": "Sobre todo el arrastre en órbita baja."
+    }
+   ],
+   "actividad": "En el Atlas abre el rastreador de la ISS y revisa la fecha del TLE usado."
+  }
+ ],
+ "relampago": [
+  {
+   "id": "longitudes-onda",
+   "titulo": "¿Cómo se ve el cielo en otras longitudes de onda?",
+   "pregunta": "¿Qué ves si tus ojos detectaran radio, infrarrojo o rayos X?",
+   "minutos": 8,
+   "widget": "espectro",
+   "texto": "Cada longitud de onda revela algo distinto: el radio muestra gas frío y chorros de agujeros negros; el infrarrojo atraviesa el polvo; los rayos X muestran gas a millones de grados.",
+   "actividad": "Mueve el control y anota un objeto que se vea mejor en cada banda.",
+   "siguiente": "espectro"
+  },
+  {
+   "id": "comunicar-lejos",
+   "titulo": "¿Cómo se comunica una nave a millones de kilómetros?",
+   "pregunta": "¿Cuánto tarda un \"hola\" en llegar?",
+   "minutos": 6,
+   "widget": "retardo",
+   "texto": "La señal viaja a la velocidad de la luz, pero las distancias son enormes. Las agencias usan antenas gigantes (como la Red de Espacio Profundo de NASA) y comprimen y guardan datos.",
+   "actividad": "Envía un mensaje a la Luna, Marte y Voyager 1 y compara los tiempos.",
+   "siguiente": "comunicaciones"
+  },
+  {
+   "id": "donde-apunta",
+   "titulo": "¿Cómo sabe una nave dónde está y hacia dónde apunta?",
+   "pregunta": "¿Qué sensores usarías para orientarte en el espacio?",
+   "minutos": 8,
+   "widget": "orientacion",
+   "texto": "Cerca de la Tierra se usa GNSS para la posición; para la orientación, sensores solares, magnetómetros, giroscopios y rastreadores de estrellas. Lejos, navegación por radio desde la Tierra y cámaras.",
+   "actividad": "Gira el satélite hasta que el rastreador de estrellas reconozca un patrón.",
+   "siguiente": "control-actitud"
+  },
+  {
+   "id": "lanzamiento",
+   "titulo": "¿Qué pasa durante un lanzamiento?",
+   "pregunta": "¿En qué momento sufre más el cohete?",
+   "minutos": 7,
+   "widget": "lanzamiento",
+   "texto": "Despegue, Max-Q (máxima presión aerodinámica), separación de etapas, apertura de la cofia y llegada a órbita. La carga sufre vibración, ruido y aceleración.",
+   "actividad": "Observa la secuencia y marca cuándo ocurre Max-Q.",
+   "siguiente": "cohetes"
+  },
+  {
+   "id": "pixeles",
+   "titulo": "¿Cómo se construye un mapa con píxeles?",
+   "pregunta": "¿Cómo decide una computadora qué píxel es agua o bosque?",
+   "minutos": 12,
+   "widget": "clasificador",
+   "texto": "Se proyectan las imágenes sobre un mapa, se combinan bandas (color falso) y se clasifican píxeles con reglas o aprendizaje automático. Después se valida con puntos de referencia.",
+   "actividad": "Ajusta los umbrales de NDVI para clasificar agua, suelo y vegetación y revisa tu exactitud.",
+   "siguiente": "validacion"
+  },
+  {
+   "id": "solar-espacial",
+   "titulo": "¿Puede un satélite alimentar una ciudad?",
+   "pregunta": "¿Vale la pena la energía solar desde el espacio?",
+   "minutos": 10,
+   "widget": "solar",
+   "texto": "La idea: captar luz solar en órbita (sin noches ni nubes) y enviarla a la Tierra con microondas o láser. **A favor**: energía casi continua. **Retos**: tamaño de las estructuras (kilómetros), costo de lanzamiento, eficiencia de transmisión, regulación del espectro y aceptación social. Es una pregunta abierta: hay demostraciones pequeñas, no plantas en operación.",
+   "actividad": "Calcula cuántos m² de paneles en órbita equivaldrían a 1 MW y compáralo con un estadio.",
+   "siguiente": "energia-espacio"
+  },
+  {
+   "id": "sostenible",
+   "titulo": "¿Qué significa \"espacio sostenible\"?",
+   "pregunta": "¿Se puede acabar el espacio útil?",
+   "minutos": 8,
+   "widget": "basura",
+   "texto": "Órbitas saturadas, colisiones, espectro radioeléctrico compartido y coordinación internacional. La sostenibilidad espacial busca que las próximas generaciones puedan seguir usando el espacio.",
+   "actividad": "Observa la nube de objetos en 3D y responde: ¿qué altitudes están más llenas?",
+   "siguiente": "basura-espacial"
+  },
+  {
+   "id": "autonomia",
+   "titulo": "¿Cómo explora un robot sin ayuda humana inmediata?",
+   "pregunta": "¿Qué decisiones dejarías al robot?",
+   "minutos": 10,
+   "widget": "autonomia",
+   "texto": "Con retardo y comunicación limitada, el robot debe detectar fallas, evitar obstáculos y elegir qué hacer con incertidumbre. La inteligencia artificial ayuda, pero con límites y pruebas rigurosas.",
+   "actividad": "Juega el rover en modo retardo y escribe qué reglas de seguridad le pondrías.",
+   "siguiente": "rovers"
+  },
+  {
+   "id": "oportunidades-mx",
+   "titulo": "¿Qué oportunidades espaciales hay desde México?",
+   "pregunta": "¿Por dónde empezar hoy?",
+   "minutos": 10,
+   "widget": "oportunidades",
+   "texto": "Universidades, competencias, programas de datos abiertos y comunidades. Aquí solo listamos lo verificado; lo demás aparece como \"por documentar\".",
+   "actividad": "Elige una oportunidad y escribe en tu bitácora qué necesitas para aplicar.",
+   "siguiente": "carrera"
+  },
+  {
+   "id": "transito",
+   "titulo": "¿Cómo vemos un planeta que no podemos ver?",
+   "pregunta": "¿Qué tan grande es la sombra de un planeta en la luz de su estrella?",
+   "minutos": 6,
+   "widget": "transito",
+   "texto": "El método de tránsito mide cómo baja el brillo de una estrella cuando un planeta pasa enfrente.",
+   "actividad": "Haz un planeta del tamaño de Júpiter y otro como la Tierra. Compara.",
+   "siguiente": "exoplanetas"
+  },
+  {
+   "id": "peso",
+   "titulo": "¿Cuánto pesarías en otros mundos?",
+   "pregunta": "¿Dónde podrías saltar más alto?",
+   "minutos": 4,
+   "widget": "peso",
+   "texto": "Tu masa es la misma en todas partes; tu peso depende de la gravedad del lugar.",
+   "actividad": "Escribe tu masa (o una de ejemplo) y compara el salto en la Luna, Marte y Júpiter.",
+   "siguiente": "que-es-una-orbita"
+  },
+  {
+   "id": "agujero-negro",
+   "titulo": "¿Qué es un agujero negro?",
+   "pregunta": "¿Cómo se \"ve\" algo que no deja escapar la luz?",
+   "minutos": 10,
+   "widget": "agujero",
+   "texto": "Un agujero negro es una región donde la gravedad es tan intensa que ni la luz escapa. Lo que vemos es el gas brillante a su alrededor y cómo dobla la luz del fondo. En 2019 el Event Horizon Telescope mostró la primera imagen de la sombra de M87*, y en 2022 la de Sagitario A*, en el centro de nuestra galaxia.",
+   "actividad": "Abre el Telescopio, acércate al agujero negro y observa cómo se curvan las estrellas.",
+   "siguiente": "escalas"
+  }
+ ],
+ "glosario": [
+  {
+   "id": "aocs",
+   "termino": "AOCS",
+   "definicion": "Subsistema de control de actitud y órbita: decide hacia dónde apunta el satélite y corrige su trayectoria."
+  },
+  {
+   "id": "actitud",
+   "termino": "Actitud",
+   "definicion": "Orientación de una nave en el espacio (hacia dónde \"mira\")."
+  },
+  {
+   "id": "altimetro",
+   "termino": "Altímetro",
+   "definicion": "Instrumento que mide la altura midiendo el tiempo de ida y vuelta de un pulso (radar o láser)."
+  },
+  {
+   "id": "ano-luz",
+   "termino": "Año luz",
+   "definicion": "Distancia que recorre la luz en un año: unos 9.46 billones de km."
+  },
+  {
+   "id": "banda-espectral",
+   "termino": "Banda espectral",
+   "definicion": "Rango de longitudes de onda que mide un sensor."
+  },
+  {
+   "id": "cubesat",
+   "termino": "CubeSat",
+   "definicion": "Satélite pequeño hecho de unidades cúbicas de unos 10 cm (1U). Los hay de 1U, 3U, 6U, 12U…"
+  },
+  {
+   "id": "cots",
+   "termino": "COTS",
+   "definicion": "Componentes comerciales \"listos para usar\", más baratos pero menos probados para el espacio."
+  },
+  {
+   "id": "delta-v-v",
+   "termino": "Delta-v (Δv)",
+   "definicion": "Cambio de velocidad que una nave puede lograr con su propelente: la \"moneda\" de las maniobras."
+  },
+  {
+   "id": "eclipse-de-satelite",
+   "termino": "Eclipse (de satélite)",
+   "definicion": "Parte de la órbita en que el satélite pasa por la sombra de la Tierra y no recibe luz solar."
+  },
+  {
+   "id": "eps",
+   "termino": "EPS",
+   "definicion": "Subsistema eléctrico: paneles solares, baterías y distribución de energía."
+  },
+  {
+   "id": "excentricidad",
+   "termino": "Excentricidad",
+   "definicion": "Qué tan alargada es una órbita: 0 es un círculo."
+  },
+  {
+   "id": "exoplaneta",
+   "termino": "Exoplaneta",
+   "definicion": "Planeta que orbita una estrella distinta del Sol."
+  },
+  {
+   "id": "filtro-de-kalman",
+   "termino": "Filtro de Kalman",
+   "definicion": "Algoritmo que combina predicciones y mediciones ruidosas para estimar el estado de un sistema."
+  },
+  {
+   "id": "geo",
+   "termino": "GEO",
+   "definicion": "Órbita geoestacionaria, a unos 35,786 km sobre el ecuador: el satélite parece fijo en el cielo."
+  },
+  {
+   "id": "gnss",
+   "termino": "GNSS",
+   "definicion": "Sistemas globales de navegación por satélite: GPS, Galileo, GLONASS, BeiDou."
+  },
+  {
+   "id": "gsd",
+   "termino": "GSD",
+   "definicion": "Distancia de muestreo en tierra: tamaño del terreno que cubre un píxel."
+  },
+  {
+   "id": "heliosincrona",
+   "termino": "Heliosíncrona",
+   "definicion": "Órbita casi polar que pasa por cada lugar a la misma hora solar; ideal para comparar imágenes."
+  },
+  {
+   "id": "insar",
+   "termino": "InSAR",
+   "definicion": "Técnica que compara imágenes de radar para medir movimientos del terreno de centímetros."
+  },
+  {
+   "id": "isp",
+   "termino": "Isp",
+   "definicion": "Impulso específico: eficiencia de un motor cohete, en segundos."
+  },
+  {
+   "id": "l2-punto-de-lagrange",
+   "termino": "L2 (punto de Lagrange)",
+   "definicion": "Punto a ~1.5 millones de km de la Tierra, del lado opuesto al Sol, donde operan Webb y Roman."
+  },
+  {
+   "id": "leo",
+   "termino": "LEO",
+   "definicion": "Órbita baja terrestre, aproximadamente hasta 2,000 km de altura."
+  },
+  {
+   "id": "magnetorquer",
+   "termino": "Magnetorquer",
+   "definicion": "Bobina que crea un campo magnético para girar el satélite contra el campo terrestre."
+  },
+  {
+   "id": "max-q",
+   "termino": "Max-Q",
+   "definicion": "Momento del lanzamiento con la máxima presión aerodinámica sobre el cohete."
+  },
+  {
+   "id": "meo",
+   "termino": "MEO",
+   "definicion": "Órbita media, donde viven las constelaciones GNSS (~20,000 km)."
+  },
+  {
+   "id": "modis",
+   "termino": "MODIS",
+   "definicion": "Espectrorradiómetro de los satélites Terra y Aqua; ve casi toda la Tierra cada día en 36 bandas."
+  },
+  {
+   "id": "ndvi",
+   "termino": "NDVI",
+   "definicion": "Índice de vegetación: (NIR − Rojo)/(NIR + Rojo)."
+  },
+  {
+   "id": "obdh",
+   "termino": "OBDH",
+   "definicion": "Computadora a bordo y manejo de datos."
+  },
+  {
+   "id": "presupuesto-de-enlace",
+   "termino": "Presupuesto de enlace",
+   "definicion": "Cuenta de ganancias y pérdidas de una señal de radio para saber si llega con suficiente calidad."
+  },
+  {
+   "id": "reflectancia",
+   "termino": "Reflectancia",
+   "definicion": "Fracción de la luz que refleja una superficie en cada longitud de onda."
+  },
+  {
+   "id": "rueda-de-reaccion",
+   "termino": "Rueda de reacción",
+   "definicion": "Volante con motor que, al acelerar o frenar, hace girar al satélite en sentido contrario."
+  },
+  {
+   "id": "rastreador-de-estrellas",
+   "termino": "Rastreador de estrellas",
+   "definicion": "Cámara que identifica patrones de estrellas para conocer la orientación con gran precisión."
+  },
+  {
+   "id": "sar",
+   "termino": "SAR",
+   "definicion": "Radar de apertura sintética: crea imágenes con microondas, de día o de noche y a través de nubes."
+  },
+  {
+   "id": "segmento-terrestre",
+   "termino": "Segmento terrestre",
+   "definicion": "Estaciones, antenas, operadores y software en la Tierra que controlan una misión."
+  },
+  {
+   "id": "sgp4",
+   "termino": "SGP4",
+   "definicion": "Modelo matemático que predice la posición de un satélite a partir de un TLE."
+  },
+  {
+   "id": "sindrome-de-kessler",
+   "termino": "Síndrome de Kessler",
+   "definicion": "Escenario de choques en cadena que multiplican la basura espacial."
+  },
+  {
+   "id": "tle",
+   "termino": "TLE",
+   "definicion": "Conjunto de elementos orbitales en dos líneas de texto."
+  },
+  {
+   "id": "tt-c",
+   "termino": "TT&C",
+   "definicion": "Telemetría, seguimiento y telecomando: la comunicación básica con la nave."
+  },
+  {
+   "id": "teledeteccion",
+   "termino": "Teledetección",
+   "definicion": "Obtener información de algo sin tocarlo, por ejemplo con sensores en satélites."
+  },
+  {
+   "id": "transito",
+   "termino": "Tránsito",
+   "definicion": "Paso de un planeta frente a su estrella, visto desde la Tierra."
+  },
+  {
+   "id": "ua-unidad-astronomica",
+   "termino": "UA (unidad astronómica)",
+   "definicion": "Distancia media Tierra–Sol: ~149.6 millones de km."
+  },
+  {
+   "id": "velocidad-de-escape",
+   "termino": "Velocidad de escape",
+   "definicion": "Velocidad mínima para escapar de la gravedad de un cuerpo sin seguir impulsándose."
+  },
+  {
+   "id": "zona-habitable",
+   "termino": "Zona habitable",
+   "definicion": "Región alrededor de una estrella donde un planeta podría tener agua líquida en superficie."
+  },
+  {
+   "id": "agujero-negro",
+   "termino": "Agujero negro",
+   "definicion": "Región del espacio con gravedad tan intensa que nada, ni la luz, puede escapar de su horizonte de eventos."
+  },
+  {
+   "id": "horizonte-de-eventos",
+   "termino": "Horizonte de eventos",
+   "definicion": "Frontera de un agujero negro a partir de la cual no hay regreso."
+  },
+  {
+   "id": "nebulosa",
+   "termino": "Nebulosa",
+   "definicion": "Nube de gas y polvo; algunas son cunas de estrellas y otras restos de estrellas muertas."
+  }
+ ],
+ "proyectos": [
+  {
+   "fuentes": [
+    {
+     "t": "Stellarium",
+     "u": "https://stellarium.org"
+    }
+   ],
+   "id": "diario-cielo",
+   "titulo": "Diario de observación del cielo",
+   "nivel": "inicial",
+   "objetivo": "Registrar durante un mes la Luna y los planetas visibles y relacionarlo con las predicciones de ÓRBITA.",
+   "conceptos": "Fases lunares, elongación planetaria, contaminación lumínica",
+   "herramientas": "Ojos, binoculares opcionales, la sección \"Cielo de hoy\", Stellarium (gratis)",
+   "pasos": [
+    "Elige un lugar y hora fijos.",
+    "Anota fase lunar, planetas visibles y condiciones.",
+    "Compara con la predicción de ÓRBITA.",
+    "Dibuja o fotografía."
+   ],
+   "resultado": "Bitácora con 10+ observaciones fechadas.",
+   "criterios": [
+    "Cada entrada tiene fecha, hora y lugar",
+    "Comparé predicción vs. observación",
+    "Expliqué al menos una discrepancia"
+   ],
+   "dificultades": "Nubes y luz urbana. Busca sitios oscuros.",
+   "extension": "Mide la magnitud límite contando estrellas en una constelación."
+  },
+  {
+   "fuentes": [],
+   "id": "sistema-escala",
+   "titulo": "Modelo del Sistema Solar a escala real de distancias",
+   "nivel": "inicial",
+   "objetivo": "Entender por qué los diagramas del Sistema Solar no están a escala.",
+   "conceptos": "Unidad astronómica, escalas logarítmicas",
+   "herramientas": "Cinta métrica o mapa de tu ciudad",
+   "pasos": [
+    "Define una escala (p. ej. 1 UA = 10 m).",
+    "Calcula las distancias de cada planeta.",
+    "Colócalas en un pasillo o en un mapa.",
+    "Agrega el tamaño de cada planeta a la misma escala."
+   ],
+   "resultado": "Modelo físico o mapa con distancias y tamaños coherentes.",
+   "criterios": [
+    "Distancias correctas a la escala elegida",
+    "Tamaños en la misma escala",
+    "Reflexión escrita sobre el resultado"
+   ],
+   "dificultades": "A escala, los planetas son casi invisibles.",
+   "extension": "Agrega la estrella más cercana a la misma escala."
+  },
+  {
+   "fuentes": [],
+   "id": "clasificador-misiones",
+   "titulo": "Clasificador de tipos de misión",
+   "nivel": "inicial",
+   "objetivo": "Organizar 20 misiones reales por destino, tipo y agencia.",
+   "conceptos": "Orbitadores, aterrizadores, rovers, telescopios, retorno de muestras",
+   "herramientas": "Atlas espacial de ÓRBITA, hoja de cálculo",
+   "pasos": [
+    "Elige 20 misiones del Atlas.",
+    "Clasifícalas en una tabla.",
+    "Identifica qué agencias cooperaron.",
+    "Gráfica por tipo y década."
+   ],
+   "resultado": "Tabla y gráfica.",
+   "criterios": [
+    "20 misiones con fuente",
+    "Distingo agencia, empresa y universidad",
+    "Gráfica legible"
+   ],
+   "dificultades": "Misiones con varios socios.",
+   "extension": "Agrega costos públicos con fuente."
+  },
+  {
+   "fuentes": [
+    {
+     "t": "NASA Worldview",
+     "u": "https://worldview.earthdata.nasa.gov"
+    }
+   ],
+   "id": "comparar-escenas",
+   "titulo": "Análisis de cambio con escenas satelitales",
+   "nivel": "intermedio",
+   "objetivo": "Comparar dos fechas de un evento en México y documentar qué se puede y qué no se puede concluir.",
+   "conceptos": "Color verdadero vs. falso color, nubosidad, resolución",
+   "herramientas": "Laboratorio Tierra de ÓRBITA, NASA Worldview",
+   "pasos": [
+    "Elige un caso (inundación, huracán, sequía).",
+    "Selecciona fechas antes/después sin nubes.",
+    "Compara color verdadero y 7-2-1.",
+    "Llena la ficha de conclusiones y límites."
+   ],
+   "resultado": "Ficha con imágenes, conclusiones y límites.",
+   "criterios": [
+    "Incluye fuente, sensor, fecha y resolución",
+    "Separa observación de inferencia",
+    "Propone validación de campo"
+   ],
+   "dificultades": "Nubes en temporada de lluvias.",
+   "extension": "Repite con Sentinel-1 (radar) en Copernicus Browser."
+  },
+  {
+   "fuentes": [],
+   "id": "simular-orbitas",
+   "titulo": "Simulador de órbitas propio",
+   "nivel": "intermedio",
+   "objetivo": "Programar la propagación de una órbita con integración numérica y verificar contra la fórmula de Kepler.",
+   "conceptos": "Ley de gravitación, integradores (Euler vs. RK4), energía orbital",
+   "herramientas": "Python (numpy, matplotlib) o JavaScript",
+   "pasos": [
+    "Implementa Euler y RK4.",
+    "Propaga una órbita circular de 500 km.",
+    "Compara el periodo con T = 2π√(a³/μ).",
+    "Grafica la deriva de energía de cada método."
+   ],
+   "resultado": "Notebook con gráficas y conclusiones.",
+   "criterios": [
+    "Error de periodo < 0.1 % con RK4",
+    "Explico por qué Euler deriva",
+    "Código reproducible"
+   ],
+   "dificultades": "Paso de tiempo demasiado grande.",
+   "extension": "Agrega la perturbación J2 y observa la precesión del nodo."
+  },
+  {
+   "fuentes": [],
+   "id": "cubesat-papel",
+   "titulo": "CubeSat 1U de papel con presupuestos",
+   "nivel": "intermedio",
+   "objetivo": "Construir una maqueta 1U y acompañarla de presupuestos de masa, potencia y datos.",
+   "conceptos": "Subsistemas, márgenes, CubeSat Design Specification",
+   "herramientas": "Cartulina, plantilla de 10×10×10 cm, Diseñador de ÓRBITA",
+   "pasos": [
+    "Define la misión.",
+    "Usa el Diseñador para presupuestos.",
+    "Construye la maqueta con subsistemas etiquetados.",
+    "Presenta en 3 minutos."
+   ],
+   "resultado": "Maqueta + ficha exportada.",
+   "criterios": [
+    "Presupuestos con márgenes",
+    "Cada subsistema justificado",
+    "Riesgos identificados"
+   ],
+   "dificultades": "Balance de energía negativo.",
+   "extension": "Diseña la versión 3U."
+  },
+  {
+   "fuentes": [],
+   "id": "telemetria-demo",
+   "titulo": "Demostración de telemetría con microcontrolador",
+   "nivel": "intermedio",
+   "objetivo": "Transmitir datos de una IMU y graficarlos en tiempo real.",
+   "conceptos": "Muestreo, tramas de telemetría, checksums",
+   "herramientas": "ESP32 o Arduino, IMU (MPU-6050 o similar), Python",
+   "pasos": [
+    "Lee la IMU a 50 Hz.",
+    "Empaqueta en tramas con encabezado y CRC.",
+    "Envía por serial o Wi-Fi.",
+    "Grafica y detecta tramas corruptas."
+   ],
+   "resultado": "Consola de telemetría funcional.",
+   "criterios": [
+    "Tramas con CRC",
+    "Gráfica en vivo",
+    "Registro de pérdidas"
+   ],
+   "dificultades": "Sincronización de tiempo.",
+   "extension": "Agrega un filtro complementario para estimar inclinación."
+  },
+  {
+   "fuentes": [],
+   "id": "ndvi-python",
+   "titulo": "Análisis NDVI reproducible en Python",
+   "nivel": "avanzado",
+   "objetivo": "Calcular NDVI y dNBR para un área de México con datos abiertos y documentar la incertidumbre.",
+   "conceptos": "Reflectancia de superficie, máscaras de nubes, índices",
+   "herramientas": "Python, rasterio/xarray, Sentinel-2 o Landsat (Copernicus Data Space o USGS)",
+   "pasos": [
+    "Define un AOI y fechas.",
+    "Descarga escenas con máscara de nubes.",
+    "Calcula índices y diferencias.",
+    "Valida con puntos de referencia."
+   ],
+   "resultado": "Notebook con mapas y tabla de exactitud.",
+   "criterios": [
+    "Pipeline reproducible",
+    "Máscara de nubes aplicada",
+    "Matriz de confusión"
+   ],
+   "dificultades": "Diferencias de iluminación entre fechas.",
+   "extension": "Automatiza con la Data API de Planet para mayor frecuencia (requiere cuenta)."
+  },
+  {
+   "fuentes": [],
+   "id": "visor-tle",
+   "titulo": "Visualizador de trazas con TLE",
+   "nivel": "avanzado",
+   "objetivo": "Construir un visor de trazas terrestres y pases para una ciudad de México.",
+   "conceptos": "SGP4, marcos TEME/ECEF, ángulos de vista",
+   "herramientas": "satellite.js o sgp4 (Python), CelesTrak",
+   "pasos": [
+    "Descarga TLE.",
+    "Propaga 24 h.",
+    "Convierte a lat/lon y dibuja.",
+    "Calcula pases con elevación > 10°."
+   ],
+   "resultado": "Mapa y tabla de pases.",
+   "criterios": [
+    "Coincide con un servicio de referencia",
+    "Maneja TLE viejos",
+    "Explica errores"
+   ],
+   "dificultades": "Conversión de marcos.",
+   "extension": "Determina pases visibles (satélite iluminado y observador en penumbra)."
+  },
+  {
+   "fuentes": [],
+   "id": "control-actitud",
+   "titulo": "Modelo de control de actitud con rueda de reacción",
+   "nivel": "avanzado",
+   "objetivo": "Modelar un eje con rueda de reacción, diseñar PID/LQR y probar saturación y ruido de sensores.",
+   "conceptos": "Dinámica de cuerpo rígido, PID, LQR, filtro de Kalman",
+   "herramientas": "MATLAB/Simulink o Python (scipy, control)",
+   "pasos": [
+    "Modela I_b·θ̈ = −τ_w + τ_d.",
+    "Diseña PID y LQR.",
+    "Agrega límites de par y velocidad de rueda.",
+    "Estima θ con Kalman a partir de giroscopio ruidoso + rastreador de estrellas."
+   ],
+   "resultado": "Informe con respuesta al escalón, margen y efecto de saturación.",
+   "criterios": [
+    "Tiempo de asentamiento y sobrepaso reportados",
+    "Saturación modelada",
+    "Comparación PID vs. LQR"
+   ],
+   "dificultades": "Ajuste de Q y R.",
+   "extension": "Extiende a 3 ejes con cuaterniones."
+  },
+  {
+   "fuentes": [],
+   "id": "propuesta-mx",
+   "titulo": "Propuesta de misión para un reto de México",
+   "nivel": "avanzado",
+   "objetivo": "Escribir una propuesta de misión (pre-fase A) enfocada en inundaciones, incendios, agua o agricultura en México.",
+   "conceptos": "Requisitos, trazabilidad, arquitectura, análisis de alternativas, presupuestos, riesgos",
+   "herramientas": "Diseñador de ÓRBITA, plantilla de propuesta",
+   "pasos": [
+    "Define el problema y usuarios.",
+    "Deriva requisitos de misión.",
+    "Compara al menos 2 arquitecturas.",
+    "Presupuestos, riesgos (FMEA) y plan de verificación."
+   ],
+   "resultado": "Documento de 8–12 páginas.",
+   "criterios": [
+    "Requisitos verificables y trazables",
+    "Análisis de alternativas con criterios",
+    "Riesgos con mitigación"
+   ],
+   "dificultades": "Mezclar \"lo deseable\" con \"lo necesario\".",
+   "extension": "Inspírate en ideas en exploración como FloodWatch MX (no es un producto implementado)."
+  }
+ ],
+ "roles": [
+  {
+   "id": "sistemas",
+   "nombre": "Ingeniería de sistemas",
+   "que": "Define requisitos, interfaces y presupuestos; asegura que el todo funcione.",
+   "estudiar": "Ingeniería de sistemas (NASA SE Handbook), gestión de requisitos, análisis de trade-offs",
+   "mision": "Tienes 2 W menos de lo planeado. ¿Qué subsistema recortas y por qué?"
+  },
+  {
+   "id": "gnc",
+   "nombre": "GNC / AOCS",
+   "que": "Diseña cómo la nave sabe dónde está, hacia dónde apunta y cómo corregirlo.",
+   "estudiar": "Dinámica, control, estimación (Kalman), cuaterniones",
+   "mision": "Tu rueda de reacción se satura cada 3 órbitas. ¿Qué haces?"
+  },
+  {
+   "id": "operaciones",
+   "nombre": "Operaciones de misión",
+   "que": "Planea y ejecuta las actividades diarias de la nave.",
+   "estudiar": "Procedimientos, telemetría, anomalías, scripting",
+   "mision": "Pierdes contacto en un pase. Escribe los primeros 5 pasos."
+  },
+  {
+   "id": "instrumentacion",
+   "nombre": "Instrumentación",
+   "que": "Desarrolla sensores y cargas útiles.",
+   "estudiar": "Óptica, detectores, electrónica, calibración",
+   "mision": "¿Qué afecta más la calidad de una imagen: óptica, detector o apuntado?"
+  },
+  {
+   "id": "datos",
+   "nombre": "Análisis de datos y teledetección",
+   "que": "Convierte datos en información útil.",
+   "estudiar": "Python, SIG, estadística, aprendizaje automático, validación",
+   "mision": "Tu modelo detecta incendios en techos de lámina. ¿Cómo lo corriges?"
+  },
+  {
+   "id": "software",
+   "nombre": "Software de vuelo",
+   "que": "Programa la computadora a bordo con alta confiabilidad.",
+   "estudiar": "C/C++, Rust, sistemas en tiempo real, pruebas",
+   "mision": "¿Cómo detectarías un bit volteado en memoria?"
+  },
+  {
+   "id": "robotica",
+   "nombre": "Robótica",
+   "que": "Diseña rovers, brazos y sistemas autónomos.",
+   "estudiar": "Mecánica, percepción, planificación, ROS",
+   "mision": "Tu rover ve una pendiente de 25°. ¿Pasa o rodea?"
+  },
+  {
+   "id": "rf",
+   "nombre": "Comunicaciones / RF",
+   "que": "Diseña enlaces, antenas y protocolos.",
+   "estudiar": "Electromagnetismo, presupuestos de enlace, modulación, codificación",
+   "mision": "Tu margen de enlace es 1 dB. ¿Qué cambias primero?"
+  },
+  {
+   "id": "ciencia",
+   "nombre": "Ciencia planetaria",
+   "que": "Formula las preguntas científicas que justifican una misión.",
+   "estudiar": "Geología, física, química, estadística",
+   "mision": "Propón una pregunta sobre Europa y qué instrumento la respondería."
+  }
+ ],
+ "temas": [
+  {
+   "estado": "experiencia práctica",
+   "ya": "Formación en Ingeniería Mecatrónica y estructura CAD de la plataforma de flotación por aire.",
+   "falta": "",
+   "prereq": "",
+   "actividad": "",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "",
+   "avanzado": false,
+   "id": "mecatronica-cad",
+   "categoria": "practica",
+   "titulo": "Mecatrónica y diseño mecánico (CAD)",
+   "que": "Integración de mecánica, electrónica y control; modelado en SolidWorks.",
+   "importa": "Base para construir hardware de prueba y estructuras."
+  },
+  {
+   "estado": "experiencia práctica",
+   "ya": "Tesis de maestría con Surrey Space Centre. Es una plataforma terrestre, no un satélite, y el experimento no ocurrió en el espacio.",
+   "falta": "",
+   "prereq": "",
+   "actividad": "",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "",
+   "avanzado": false,
+   "id": "adcs-plataforma",
+   "categoria": "practica",
+   "titulo": "Control de actitud en plataforma terrestre de flotación por aire",
+   "que": "Rueda de reacción, motor BLDC, encoder, IMU, control en lazo cerrado (PID/FOC), MATLAB/Simulink y filtrado de Kalman.",
+   "importa": "Ensayar conceptos de dinámica y control antes de una misión."
+  },
+  {
+   "estado": "experiencia práctica",
+   "ya": "UKSEDS Satellite Design Competition 2023–24 con University of Surrey (diseño; el CubeSat no se lanzó).",
+   "falta": "",
+   "prereq": "",
+   "actividad": "",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "",
+   "avanzado": false,
+   "id": "cubesat-aocs",
+   "categoria": "practica",
+   "titulo": "Sistemas CubeSat / AOCS",
+   "que": "Liderazgo del subsistema AOCS en el diseño de un CubeSat 3U para detección de incendios.",
+   "importa": "Diseño de misión real en equipo bajo requisitos de competencia."
+  },
+  {
+   "estado": "experiencia práctica",
+   "ya": "HERC 2015, 2017 y 2018; MATE ROV 2016.",
+   "falta": "",
+   "prereq": "",
+   "actividad": "",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "",
+   "avanzado": false,
+   "id": "rover-telemetria",
+   "categoria": "practica",
+   "titulo": "Rover y telemetría",
+   "que": "Manufactura, pilotaje, telemetría y mentoría en NASA HERC; MATE ROV.",
+   "importa": "Integración, pruebas y trabajo en equipo bajo presión."
+  },
+  {
+   "estado": "experiencia práctica",
+   "ya": "Estancia de investigación con Heudiasyc/UTC.",
+   "falta": "",
+   "prereq": "",
+   "actividad": "",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "",
+   "avanzado": false,
+   "id": "vision-cpp",
+   "categoria": "practica",
+   "titulo": "Visión por computadora en C++",
+   "que": "Seguimiento de objetivos de drones y estimación de pose sobre Linux.",
+   "importa": "Base para navegación relativa y autonomía."
+  },
+  {
+   "estado": "explorado",
+   "ya": "Conceptos de espectro y resoluciones.",
+   "falta": "Calibración radiométrica, corrección atmosférica y validación cuantitativa.",
+   "prereq": "",
+   "actividad": "Lección \"Las cuatro resoluciones\" y laboratorio de resolución.",
+   "proyecto": "Análisis NDVI reproducible.",
+   "recursos": [],
+   "indicador": "Puedo explicar por qué dos escenas del mismo día dan NDVI distinto.",
+   "avanzado": false,
+   "id": "percepcion-remota",
+   "categoria": "explorado",
+   "titulo": "Fundamentos de percepción remota",
+   "que": "Qué mide un sensor, espectro, bandas y las cuatro resoluciones.",
+   "importa": "Para pasar de imágenes a decisiones."
+  },
+  {
+   "estado": "explorado",
+   "ya": "Nombres, objetivos y algunos sensores.",
+   "falta": "Detalles de procesamiento por nivel (L0–L3) y productos estándar.",
+   "prereq": "",
+   "actividad": "Filtra en el Atlas por \"Tierra\" y compara.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Puedo elegir sensor y producto para un caso dado y justificarlo.",
+   "avanzado": false,
+   "id": "misiones-eo",
+   "categoria": "explorado",
+   "titulo": "Misiones de observación: Landsat/ERTS, Nimbus, Seasat, Terra, Aqua, MODIS, SAR",
+   "que": "Historia y capacidades de las principales misiones de observación terrestre.",
+   "importa": "Elegir el dato correcto para cada problema."
+  },
+  {
+   "estado": "en aprendizaje",
+   "ya": "Casos y fuentes de datos abiertos.",
+   "falta": "Validación con datos de campo e indicadores de desempeño.",
+   "prereq": "",
+   "actividad": "Laboratorio Tierra con casos mexicanos.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Presento una ficha con conclusiones y límites explícitos.",
+   "avanzado": false,
+   "id": "aplicaciones-mx",
+   "categoria": "explorado",
+   "titulo": "Aplicaciones: incendios, inundaciones, bosques, agua, agricultura, sargazo y ciudades",
+   "que": "Casos de uso con énfasis en México.",
+   "importa": "Impacto social directo."
+  },
+  {
+   "estado": "explorado",
+   "ya": "Ideas en exploración, no productos implementados.",
+   "falta": "Usuarios definidos, requisitos y un prototipo mínimo.",
+   "prereq": "",
+   "actividad": "Prueba la búsqueda de escenas de Planet y GIBS en el Laboratorio Tierra.",
+   "proyecto": "Propuesta de misión para un reto de México.",
+   "recursos": [],
+   "indicador": "Tengo un prototipo que responde una pregunta concreta de un usuario real.",
+   "avanzado": false,
+   "id": "constelaciones-plataforma",
+   "categoria": "explorado",
+   "titulo": "Plataforma para combinar constelaciones (ideas FloodWatch MX y AgroGuard)",
+   "que": "Idea de reunir datos de varias constelaciones empezando con herramientas gratuitas y un caso útil en México.",
+   "importa": "Puente entre datos abiertos y usuarios."
+  },
+  {
+   "estado": "explorado",
+   "ya": "Conceptos y argumentos a favor y en contra.",
+   "falta": "Modelos de eficiencia de extremo a extremo y costos.",
+   "prereq": "",
+   "actividad": "Misión relámpago \"¿Puede un satélite alimentar una ciudad?\".",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Puedo estimar la eficiencia total de una arquitectura.",
+   "avanzado": false,
+   "id": "energia-solar-espacial",
+   "categoria": "explorado",
+   "titulo": "Energía solar basada en el espacio",
+   "que": "Captar energía en órbita y transmitirla a la Tierra.",
+   "importa": "Pregunta abierta con retos técnicos, económicos, regulatorios y ambientales."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Cálculo, vectores, física clásica.",
+   "actividad": "Simulador de órbitas y calculadora de Hohmann en Ingeniería.",
+   "proyecto": "Simulador de órbitas propio con J2.",
+   "recursos": [
+    {
+     "t": "Curtis, Orbital Mechanics for Engineering Students",
+     "u": "https://www.sciencedirect.com/book/9780323853453"
+    },
+    {
+     "t": "NASA Basics of Space Flight",
+     "u": "https://science.nasa.gov/learn/basics-of-space-flight/"
+    }
+   ],
+   "indicador": "Calculo una transferencia y una órbita heliosíncrona sin consultar.",
+   "avanzado": true,
+   "id": "mecanica-orbital",
+   "categoria": "por-investigar",
+   "titulo": "Mecánica orbital",
+   "que": "Kepler, elementos orbitales, marcos de referencia, LEO/MEO/GEO/heliocéntricas, eclipses, maniobras, transferencias, perturbaciones y reentrada.",
+   "importa": "Todo diseño de misión empieza por la órbita."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Conocer subsistemas.",
+   "actividad": "Diseñador de misión de incendios.",
+   "proyecto": "Propuesta de misión para un reto de México.",
+   "recursos": [
+    {
+     "t": "NASA Systems Engineering Handbook",
+     "u": "https://www.nasa.gov/reference/systems-engineering-handbook/"
+    }
+   ],
+   "indicador": "Escribo requisitos verificables con su método de verificación.",
+   "avanzado": false,
+   "id": "diseno-mision",
+   "categoria": "por-investigar",
+   "titulo": "Diseño de misión e ingeniería de sistemas",
+   "que": "Requisitos, trazabilidad, arquitectura, alternativas, presupuestos de masa/energía/datos, interfaces, FMEA, verificación, operación y fin de vida.",
+   "importa": "Convierte una idea en una misión realizable."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Física, electrónica básica.",
+   "actividad": "Lección \"El entorno espacial y las pruebas\".",
+   "proyecto": "CubeSat 1U con presupuestos.",
+   "recursos": [
+    {
+     "t": "NASA Small Spacecraft Technology State of the Art",
+     "u": "https://www.nasa.gov/smallsat-institute/sst-soa/"
+    }
+   ],
+   "indicador": "Hago un balance térmico de un nodo y justifico un plan de pruebas.",
+   "avanzado": false,
+   "id": "ingenieria-satelites",
+   "categoria": "por-investigar",
+   "titulo": "Ingeniería de satélites",
+   "que": "Balance térmico, radiación, COTS, blindaje, propulsión, paneles, baterías, antenas, estructura y pruebas ambientales.",
+   "importa": "Distinguir un CubeSat escolar de un satélite calificado para vuelo."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Decibeles, ondas.",
+   "actividad": "Calculadora de presupuesto de enlace.",
+   "proyecto": "Demostración de telemetría.",
+   "recursos": [
+    {
+     "t": "CCSDS (estándares)",
+     "u": "https://public.ccsds.org"
+    }
+   ],
+   "indicador": "Cierro un enlace UHF y uno banda X con margen positivo.",
+   "avanzado": true,
+   "id": "comunicaciones",
+   "categoria": "por-investigar",
+   "titulo": "Comunicaciones espaciales",
+   "que": "Bandas, antenas, presupuesto de enlace, modulación/codificación, estaciones, TT&C, protocolos y enlaces ópticos.",
+   "importa": "Sin enlace no hay misión."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Percepción remota básica, Python.",
+   "actividad": "Lecciones de índices y radar.",
+   "proyecto": "Análisis NDVI reproducible.",
+   "recursos": [],
+   "indicador": "Explico la cadena de procesamiento de un producto L2.",
+   "avanzado": true,
+   "id": "eo-avanzada",
+   "categoria": "por-investigar",
+   "titulo": "Observación de la Tierra avanzada",
+   "que": "Calibración, reflectancia, corrección atmosférica, índices, hiperespectral, SAR, InSAR, altimetría, fusión de datos.",
+   "importa": "Calidad y confianza de los productos."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Geometría, estadística.",
+   "actividad": "Lección GNSS.",
+   "proyecto": "",
+   "recursos": [
+    {
+     "t": "gps.gov",
+     "u": "https://www.gps.gov"
+    },
+    {
+     "t": "ESA Navipedia",
+     "u": "https://gssc.esa.int/navipedia/"
+    }
+   ],
+   "indicador": "Resuelvo una posición por mínimos cuadrados con 4+ pseudodistancias.",
+   "avanzado": false,
+   "id": "navegacion-tiempo",
+   "categoria": "por-investigar",
+   "titulo": "Navegación y tiempo (GNSS)",
+   "que": "GPS, Galileo y otros, sincronización, órbitas, errores, interferencia y resiliencia.",
+   "importa": "Infraestructura crítica para casi todo."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "Control, visión por computadora (ya tiene base).",
+   "actividad": "Rover en modo retardo.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Diseño un estimador de pose relativa y su prueba.",
+   "avanzado": false,
+   "id": "autonomia",
+   "categoria": "por-investigar",
+   "titulo": "Autonomía y navegación relativa",
+   "que": "Estimación de estado, visión espacial, navegación relativa, encuentro y acoplamiento, servicio en órbita, límites de la IA.",
+   "importa": "Clave en misiones lejanas y servicio en órbita."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "",
+   "actividad": "Explorar y lección de habitabilidad.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Relaciono una pregunta científica con un instrumento.",
+   "avanzado": false,
+   "id": "ciencias-planetarias",
+   "categoria": "por-investigar",
+   "titulo": "Ciencias planetarias",
+   "que": "Geología, atmósferas, magnetosferas, océanos subsuperficiales, lunas, exoplanetas y habitabilidad.",
+   "importa": "Define qué preguntas responde una misión."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "",
+   "actividad": "Fichas de Artemis II, Chang’e y MMX.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Explico la arquitectura de una misión de retorno de muestras.",
+   "avanzado": false,
+   "id": "exploracion",
+   "categoria": "por-investigar",
+   "titulo": "Exploración humana y robótica",
+   "que": "Luna, Marte, retorno de muestras, protección planetaria, ISRU, soporte de vida y riesgos de larga duración.",
+   "importa": "Contexto de Artemis y programas lunares."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "",
+   "actividad": "Capa de basura en el Atlas.",
+   "proyecto": "",
+   "recursos": [
+    {
+     "t": "ESA Space Debris",
+     "u": "https://www.esa.int/Space_Safety/Space_Debris"
+    }
+   ],
+   "indicador": "Estimo la vida orbital y el plan de desorbitación de un diseño.",
+   "avanzado": false,
+   "id": "sostenibilidad",
+   "categoria": "por-investigar",
+   "titulo": "Sostenibilidad espacial",
+   "que": "Basura, conciencia situacional, gestión de tráfico, mitigación y uso responsable de órbitas.",
+   "importa": "Afecta a cualquier misión en LEO."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "",
+   "actividad": "Lee la ficha de Mars Sample Return.",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Explico el ciclo de licencias de un satélite pequeño.",
+   "avanzado": false,
+   "id": "economia",
+   "categoria": "por-investigar",
+   "titulo": "Economía y sociedad",
+   "que": "Cadenas de suministro, costos, licencias, cooperación, tratados, privacidad, seguridad, beneficios e impactos.",
+   "importa": "Las misiones viven o mueren por presupuesto y política (por ejemplo, Mars Sample Return)."
+  },
+  {
+   "estado": "por investigar",
+   "ya": "",
+   "falta": "",
+   "prereq": "",
+   "actividad": "Directorio en Carrera (solo lo verificado).",
+   "proyecto": "",
+   "recursos": [],
+   "indicador": "Tengo una lista verificada de 10 contactos u oportunidades.",
+   "avanzado": false,
+   "id": "ecosistema-mx",
+   "categoria": "por-investigar",
+   "titulo": "Ecosistema espacial mexicano",
+   "que": "Universidades, centros, organizaciones, empresas, programas y oportunidades vigentes.",
+   "importa": "Dónde aportar desde México."
+  }
+ ],
+ "trayectoria": [
+  {
+   "id": "tec",
+   "orden": 1,
+   "periodo": "",
+   "titulo": "Ingeniería Mecatrónica",
+   "lugar": "Tecnológico de Monterrey",
+   "rol": "Formación",
+   "descripcion": "Base en mecánica, electrónica, control y programación."
+  },
+  {
+   "id": "herc-2015",
+   "orden": 2,
+   "periodo": "2015",
+   "titulo": "NASA Human Exploration Rover Challenge",
+   "lugar": "Equipo universitario",
+   "rol": "Manufactura y pilotaje",
+   "descripcion": "Construcción y conducción de un rover de propulsión humana."
+  },
+  {
+   "id": "mate-2016",
+   "orden": 3,
+   "periodo": "2016",
+   "titulo": "MATE ROV",
+   "lugar": "Competencia de robots submarinos",
+   "rol": "Participante",
+   "descripcion": "Vehículo operado a distancia para tareas bajo el agua."
+  },
+  {
+   "id": "herc-2017",
+   "orden": 4,
+   "periodo": "2017",
+   "titulo": "NASA Human Exploration Rover Challenge",
+   "lugar": "Equipo universitario",
+   "rol": "Telemetría",
+   "descripcion": "Sistema de telemetría del rover."
+  },
+  {
+   "id": "herc-2018",
+   "orden": 5,
+   "periodo": "2018",
+   "titulo": "NASA Human Exploration Rover Challenge",
+   "lugar": "Equipo universitario",
+   "rol": "Mentor del equipo de telemetría",
+   "descripcion": "Transmitió lo aprendido a la siguiente generación."
+  },
+  {
+   "id": "heudiasyc",
+   "orden": 6,
+   "periodo": "",
+   "titulo": "Estancia de investigación",
+   "lugar": "Heudiasyc / UTC",
+   "rol": "Visión por computadora",
+   "descripcion": "Algoritmos en C++ para seguimiento de objetivos de drones y estimación de pose sobre Linux."
+  },
+  {
+   "id": "surrey",
+   "orden": 7,
+   "periodo": "",
+   "titulo": "Maestría en Space Engineering",
+   "lugar": "University of Surrey",
+   "rol": "Formación",
+   "descripcion": "Ingeniería espacial con el Surrey Space Centre."
+  },
+  {
+   "id": "ukseds",
+   "orden": 8,
+   "periodo": "2023–24",
+   "titulo": "UKSEDS Satellite Design Competition",
+   "lugar": "Equipo de University of Surrey",
+   "rol": "Líder de AOCS",
+   "descripcion": "Diseño de un CubeSat 3U para detección y seguimiento de incendios. Proyecto de competencia: no se lanzó."
+  },
+  {
+   "id": "tesis",
+   "orden": 9,
+   "periodo": "",
+   "titulo": "Tesis: \"Reaction Wheel Control of an Air-Bearing Floating Robot\"",
+   "lugar": "Surrey Space Centre",
+   "rol": "Diseño, modelado y control",
+   "descripcion": "Plataforma terrestre de flotación por aire para estudiar control de actitud con muy baja fricción: rueda de reacción, BLDC, encoder, IMU, CAD, lazo cerrado, MATLAB/Simulink y Kalman. No es un satélite ni ocurrió en el espacio."
+  },
+  {
+   "id": "ideas",
+   "orden": 10,
+   "periodo": "Hoy",
+   "titulo": "Ideas en exploración",
+   "lugar": "Proyectos personales",
+   "rol": "Investigación",
+   "descripcion": "FloodWatch MX (inundaciones) y AgroGuard (agricultura): ideas, no productos implementados."
+  }
+ ],
+ "ecosistema": [
+  {
+   "id": "aem",
+   "nombre": "Agencia Espacial Mexicana",
+   "tipo": "gobierno",
+   "ciudad": "Ciudad de México",
+   "que": "Política espacial; sectorizada a la ATDT desde 2025, en reestructura.",
+   "web": "https://www.gob.mx/aem",
+   "estado": "verificado",
+   "nota": "Situación institucional cambiante en 2026."
+  },
+  {
+   "id": "unam-linx",
+   "nombre": "UNAM – LINX (Instituto de Ciencias Nucleares)",
+   "tipo": "universidad",
+   "ciudad": "Ciudad de México",
+   "que": "Instrumentación espacial; misión Colmena y Colmena 2.",
+   "web": "https://linx.nucleares.unam.mx",
+   "estado": "verificado"
+  },
+  {
+   "id": "upaep",
+   "nombre": "UPAEP",
+   "tipo": "universidad",
+   "ciudad": "Puebla",
+   "que": "Construyó AzTechSat-1.",
+   "web": "https://upaep.mx",
+   "estado": "verificado"
+  },
+  {
+   "id": "inaoe",
+   "nombre": "INAOE",
+   "tipo": "centro",
+   "ciudad": "Tonantzintla, Puebla",
+   "que": "Astrofísica, óptica y electrónica; opera el Gran Telescopio Milimétrico con UMass.",
+   "web": "https://www.inaoep.mx",
+   "estado": "por-documentar",
+   "nota": "Verifica programas vigentes."
+  },
+  {
+   "id": "ipn",
+   "nombre": "IPN – ESIME Ticomán",
+   "tipo": "universidad",
+   "ciudad": "Ciudad de México",
+   "que": "Ingeniería aeronáutica y sistemas automotrices/aeroespaciales.",
+   "web": "https://www.ipn.mx",
+   "estado": "por-documentar"
+  },
+  {
+   "id": "unaq",
+   "nombre": "Universidad Aeronáutica en Querétaro",
+   "tipo": "universidad",
+   "ciudad": "Querétaro",
+   "que": "Formación aeronáutica ligada al clúster industrial de Querétaro.",
+   "web": "https://www.unaq.edu.mx",
+   "estado": "por-documentar"
+  },
+  {
+   "id": "cicese",
+   "nombre": "CICESE",
+   "tipo": "centro",
+   "ciudad": "Ensenada",
+   "que": "Ciencias de la Tierra, oceanografía y telecomunicaciones.",
+   "web": "https://www.cicese.edu.mx",
+   "estado": "por-documentar"
+  },
+  {
+   "id": "smn",
+   "nombre": "Servicio Meteorológico Nacional",
+   "tipo": "gobierno",
+   "ciudad": "Ciudad de México",
+   "que": "Pronóstico; usa imágenes de satélites GOES.",
+   "web": "https://smn.conagua.gob.mx",
+   "estado": "por-documentar"
+  },
+  {
+   "id": "conabio",
+   "nombre": "CONABIO",
+   "tipo": "gobierno",
+   "ciudad": "Ciudad de México",
+   "que": "Biodiversidad y monitoreo con percepción remota.",
+   "web": "https://www.gob.mx/conabio",
+   "estado": "por-documentar"
+  },
+  {
+   "id": "inegi",
+   "nombre": "INEGI",
+   "tipo": "gobierno",
+   "ciudad": "Aguascalientes",
+   "que": "Información geográfica y estadística oficial.",
+   "web": "https://www.inegi.org.mx",
+   "estado": "por-documentar"
+  }
+ ],
+ "oportunidades": [
+  {
+   "id": "space-apps",
+   "nombre": "NASA International Space Apps Challenge",
+   "tipo": "Hackatón global",
+   "que": "Retos con datos abiertos de NASA y agencias socias; suele haber sedes locales en México.",
+   "web": "https://www.spaceappschallenge.org",
+   "estado": "por-documentar",
+   "nota": "Verifica fechas y sedes de la edición vigente."
+  },
+  {
+   "id": "herc",
+   "nombre": "NASA Human Exploration Rover Challenge",
+   "tipo": "Competencia universitaria",
+   "que": "Diseñar y conducir un rover; la experiencia de Jorge viene de aquí.",
+   "web": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+   "estado": "por-documentar",
+   "nota": "Verifica bases y elegibilidad internacional vigentes."
+  },
+  {
+   "id": "planet-er",
+   "nombre": "Planet Education & Research",
+   "tipo": "Acceso a datos",
+   "que": "Acceso no comercial a PlanetScope para estudiantes, docentes e investigadores con correo universitario.",
+   "web": "https://www.planet.com/industries/education-and-research/",
+   "estado": "verificado",
+   "nota": "El paquete gratuito tiene un solo nivel de acceso; hay ofertas de pago para más."
+  },
+  {
+   "id": "planet-university",
+   "nombre": "Planet University",
+   "tipo": "Capacitación",
+   "que": "Cursos sobre datos y APIs de Planet.",
+   "web": "https://university.planet.com",
+   "estado": "verificado"
+  },
+  {
+   "id": "earthdata",
+   "nombre": "NASA Earthdata",
+   "tipo": "Datos abiertos",
+   "que": "Cuenta gratuita para descargar datos de misiones de NASA.",
+   "web": "https://urs.earthdata.nasa.gov",
+   "estado": "verificado"
+  },
+  {
+   "id": "copernicus",
+   "nombre": "Copernicus Data Space Ecosystem",
+   "tipo": "Datos abiertos",
+   "que": "Acceso gratuito a Sentinel-1, Sentinel-2 y más.",
+   "web": "https://dataspace.copernicus.eu",
+   "estado": "verificado"
+  }
+ ],
+ "casosTierra": [
+  {
+   "id": "otis-acapulco",
+   "titulo": "Huracán Otis en Acapulco",
+   "tipo": "huracan",
+   "lugar": "Acapulco, Guerrero",
+   "bbox": [
+    -100.35,
+    16.55,
+    -99.45,
+    17.15
+   ],
+   "antes": "2023-10-19",
+   "despues": "2023-10-28",
+   "capa": "MODIS_Terra_CorrectedReflectance_Bands721",
+   "contexto": "Otis tocó tierra como huracán categoría 5 el 25 de octubre de 2023 tras intensificarse muy rápido.",
+   "preguntas": [
+    "¿Cambió el color de la vegetación en las laderas?",
+    "¿Ves sedimento en la bahía?",
+    "¿Qué no puedes saber con píxeles de 250 m?"
+   ],
+   "limitaciones": "A 250 m no se distinguen edificios dañados; las nubes posteriores pueden ocultar la zona."
+  },
+  {
+   "id": "tabasco-2020",
+   "titulo": "Inundaciones en Tabasco 2020",
+   "tipo": "inundacion",
+   "lugar": "Villahermosa y planicie de Tabasco",
+   "bbox": [
+    -93.9,
+    17.3,
+    -91.9,
+    18.7
+   ],
+   "antes": "2020-10-05",
+   "despues": "2020-11-12",
+   "capa": "MODIS_Terra_CorrectedReflectance_Bands721",
+   "contexto": "Lluvias extremas de octubre y noviembre de 2020 inundaron gran parte del estado.",
+   "preguntas": [
+    "En falso color 7-2-1 el agua se ve azul oscuro o negra: ¿cuánto creció?",
+    "¿Las nubes ocultan zonas?",
+    "¿Qué dato de campo confirmaría la extensión?"
+   ],
+   "limitaciones": "La vegetación inundada puede no verse como agua; el radar (Sentinel-1) ayuda."
+  },
+  {
+   "id": "valle-de-bravo",
+   "titulo": "Presa Valle de Bravo (Sistema Cutzamala)",
+   "tipo": "agua",
+   "lugar": "Estado de México",
+   "bbox": [
+    -100.32,
+    19.08,
+    -99.98,
+    19.32
+   ],
+   "antes": "2019-03-20",
+   "despues": "2024-04-20",
+   "capa": "MODIS_Terra_CorrectedReflectance_TrueColor",
+   "contexto": "El Sistema Cutzamala registró niveles muy bajos en 2024 durante la sequía.",
+   "preguntas": [
+    "¿Se redujo el espejo de agua?",
+    "¿Cuántos píxeles mide la presa a 250 m?",
+    "¿Qué otra misión tiene mejor resolución para esto?"
+   ],
+   "limitaciones": "Cuerpos de agua pequeños son pocos píxeles a 250 m; usa Landsat o Sentinel-2 para medir área."
+  },
+  {
+   "id": "cuitzeo",
+   "titulo": "Lago de Cuitzeo",
+   "tipo": "agua",
+   "lugar": "Michoacán y Guanajuato",
+   "bbox": [
+    -101.45,
+    19.8,
+    -100.75,
+    20.15
+   ],
+   "antes": "2019-01-20",
+   "despues": "2024-05-10",
+   "capa": "MODIS_Terra_CorrectedReflectance_TrueColor",
+   "contexto": "Lago somero sensible a sequías y a la extracción de agua. Explora y verifica con fuentes locales.",
+   "preguntas": [
+    "¿Cambió el área cubierta por agua?",
+    "¿Qué otros factores (estación del año) influyen?"
+   ],
+   "limitaciones": "Compara meses equivalentes para no confundir estacionalidad con tendencia."
+  },
+  {
+   "id": "incendios-sur",
+   "titulo": "Temporada de incendios en el sur de México",
+   "tipo": "incendio",
+   "lugar": "Guerrero, Oaxaca y Chiapas",
+   "bbox": [
+    -100.5,
+    15,
+    -91,
+    19.5
+   ],
+   "antes": "2024-02-01",
+   "despues": "2024-05-01",
+   "capa": "MODIS_Terra_CorrectedReflectance_TrueColor",
+   "overlay": "MODIS_Terra_Thermal_Anomalies_All",
+   "contexto": "La primavera es la temporada más intensa de incendios en México. La capa de anomalías térmicas marca detecciones de MODIS.",
+   "preguntas": [
+    "¿Dónde se concentran las anomalías?",
+    "¿Ves humo?",
+    "¿Toda anomalía térmica es un incendio forestal?"
+   ],
+   "limitaciones": "Las anomalías térmicas incluyen quemas agrícolas e industria; validar con reportes de CONAFOR."
+  },
+  {
+   "id": "popocatepetl",
+   "titulo": "Popocatépetl y la Ciudad de México",
+   "tipo": "volcan",
+   "lugar": "Puebla, Morelos, Estado de México y CDMX",
+   "bbox": [
+    -99.4,
+    18.8,
+    -98.3,
+    19.7
+   ],
+   "antes": "2023-04-10",
+   "despues": "2023-05-22",
+   "capa": "MODIS_Terra_CorrectedReflectance_TrueColor",
+   "contexto": "En mayo de 2023 aumentó la actividad del volcán. Explora si se ve ceniza o pluma.",
+   "preguntas": [
+    "¿Distingues pluma volcánica de nubes?",
+    "¿Qué sensor usarías para SO₂?"
+   ],
+   "limitaciones": "Ceniza y nubes se confunden en color verdadero."
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "nasa-artemis-ii-la-tripulacion-regresa-tras-un-vuelo-record",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA — Artemis II: la tripulación regresa tras un vuelo récord",
+   "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+   "nota": "Lanzamiento 1 abr 2026, amerizaje 10 abr 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-despegue-de-artemis-ii",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA — Despegue de Artemis II",
+   "url": "https://www.nasa.gov/news-release/liftoff-nasa-launches-astronauts-on-historic-artemis-moon-mission/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-ultimas-noticias-de-la-llegada-de-bepicolombo-a-mercurio",
+   "categoria": "Misiones y exploración",
+   "titulo": "ESA — Últimas noticias de la llegada de BepiColombo a Mercurio",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+   "nota": "Inserción orbital 21 nov 2026; separación de orbitadores 9–10 dic 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-hera-en-orbita-rectangular-alrededor-de-sus-asteroides",
+   "categoria": "Misiones y exploración",
+   "titulo": "ESA — Hera en \"órbita rectangular\" alrededor de sus asteroides",
+   "url": "https://www.esa.int/articles/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+   "nota": "Llegada a Didymos en noviembre de 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-voyager-1-llega-a-un-dia-luz-de-la-tierra",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA — Voyager 1 llega a un día luz de la Tierra",
+   "url": "https://science.nasa.gov/mission/voyager/",
+   "nota": "18 nov 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-svs-que-tan-lejos-esta-voyager-1-un-dia-luz-explicado",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA SVS — ¿Qué tan lejos está Voyager 1? Un día luz explicado",
+   "url": "https://svs.gsfc.nasa.gov/15120",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "jaxa-sitio-oficial-de-mmx-martian-moons-exploration",
+   "categoria": "Misiones y exploración",
+   "titulo": "JAXA — Sitio oficial de MMX (Martian Moons eXploration)",
+   "url": "https://www.mmx.jaxa.jp/en/",
+   "nota": "Despegue 20 oct 2026 (JST).",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "jaxa-calendario-de-lanzamiento-de-mmx-en-h3-f10",
+   "categoria": "Misiones y exploración",
+   "titulo": "JAXA — Calendario de lanzamiento de MMX en H3 F10",
+   "url": "https://global.jaxa.jp/press/2026/08/20260820-1_e.html",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-science-telescopio-nancy-grace-roman",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA Science — Telescopio Nancy Grace Roman",
+   "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+   "nota": "Lanzado el 30 ago 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "the-planetary-society-mars-sample-return",
+   "categoria": "Misiones y exploración",
+   "titulo": "The Planetary Society — Mars Sample Return",
+   "url": "https://www.planetary.org/space-missions/mars-sample-return",
+   "nota": "Oficina del programa cerrada por el presupuesto FY2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "the-planetary-society-chang-e-7",
+   "categoria": "Misiones y exploración",
+   "titulo": "The Planetary Society — Chang’e-7",
+   "url": "https://www.planetary.org/space-missions/change-7",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "space-com-el-mal-clima-retrasa-chang-e-7",
+   "categoria": "Misiones y exploración",
+   "titulo": "Space.com — El mal clima retrasa Chang’e-7",
+   "url": "https://space.com/space-exploration/launches-spacecraft/bad-weather-delays-launch-of-chinas-historic-change-7-mission-to-moons-south-pole",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "cnes-ficha-de-la-mision-juno",
+   "categoria": "Misiones y exploración",
+   "titulo": "CNES — Ficha de la misión Juno",
+   "url": "https://cnes.fr/projets/juno",
+   "nota": "Misión extendida terminó en septiembre de 2025.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-science-nisar",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA Science — NISAR",
+   "url": "https://science.nasa.gov/mission/nisar/",
+   "nota": "Lanzado el 30 jul 2025.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "jpl-nisar-entrega-datos-publicos",
+   "categoria": "Misiones y exploración",
+   "titulo": "JPL — NISAR entrega datos públicos",
+   "url": "https://www.jpl.nasa.gov/news/us-india-satellite-delivers-data-reveals-hummingbird-in-antarctica/",
+   "nota": "Datos de banda L desde el 20 jul 2026.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-que-es-aztechsat-1",
+   "categoria": "Misiones y exploración",
+   "titulo": "NASA — ¿Qué es AzTechSat-1?",
+   "url": "https://www.nasa.gov/centers-and-facilities/ames/what-is-aztechsat-1/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "unam-linx-mision-colmena",
+   "categoria": "Misiones y exploración",
+   "titulo": "UNAM LINX — Misión Colmena",
+   "url": "https://linx.nucleares.unam.mx",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-el-conteo-de-exoplanetas-llega-a-6-000",
+   "categoria": "Exoplanetas y universo",
+   "titulo": "NASA — El conteo de exoplanetas llega a 6,000",
+   "url": "https://nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/",
+   "nota": "Septiembre de 2025.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-panel-de-descubrimientos-de-exoplanetas",
+   "categoria": "Exoplanetas y universo",
+   "titulo": "NASA — Panel de descubrimientos de exoplanetas",
+   "url": "https://science.nasa.gov/exoplanets/discoveries-dashboard",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-planetary-fact-sheet",
+   "categoria": "Exoplanetas y universo",
+   "titulo": "NASA Planetary Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "nota": "Valores físicos de los planetas.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "expansion-la-politica-espacial-mexicana-se-estanca-mar-2026",
+   "categoria": "Agencias y política espacial",
+   "titulo": "Expansión — La política espacial mexicana se estanca (mar 2026)",
+   "url": "https://expansion.mx/empresas/2026/03/12/la-politica-espacial-mexicana-se-estanca-ante-una-agencia-espacial-sin-estructura-definida",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "eje-central-renuncia-el-director-de-la-aem-jul-2026",
+   "categoria": "Agencias y política espacial",
+   "titulo": "Eje Central — Renuncia el director de la AEM (jul 2026)",
+   "url": "https://www.ejecentral.com.mx/nuestro-eje/renuncia-salvador-landeros-director-de-la-agencia-espacial-mexicana-por-esta-razon-desaparecera-la-aem",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "dof-programa-espacial-mexicano-atdt-aem",
+   "categoria": "Agencias y política espacial",
+   "titulo": "DOF — Programa Espacial Mexicano (ATDT/AEM)",
+   "url": "https://sidof.segob.gob.mx/notas/docFuente/5789481",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "sre-convenio-constitutivo-de-la-alce",
+   "categoria": "Agencias y política espacial",
+   "titulo": "SRE — Convenio constitutivo de la ALCE",
+   "url": "https://cja.sre.gob.mx",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "csis-por-que-corea-del-sur-creo-kasa",
+   "categoria": "Agencias y política espacial",
+   "titulo": "CSIS — Por qué Corea del Sur creó KASA",
+   "url": "https://aerospace.csis.org/why-did-south-korea-create-a-new-space-agency/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-el-50-aniversario-de-esa-llega-a-africa-inauguracion-de-",
+   "categoria": "Agencias y política espacial",
+   "titulo": "ESA — El 50 aniversario de ESA llega a África (inauguración de AfSA)",
+   "url": "https://www.esa.int/About_Us/50_years_of_ESA/ESA_s_50th_anniversary_arrives_in_Africa",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-informe-del-entorno-espacial-2026",
+   "categoria": "Basura espacial",
+   "titulo": "ESA — Informe del Entorno Espacial 2026",
+   "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2026",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-discos-estadisticas-del-entorno-espacial",
+   "categoria": "Basura espacial",
+   "titulo": "ESA DISCOS — Estadísticas del entorno espacial",
+   "url": "https://sdup.esoc.esa.int/discosweb/statistics/",
+   "nota": "~47,450 objetos rastreados; ~15,800 satélites funcionando (17 nov 2026).",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-earthdata-gibs-servicios-de-imagenes",
+   "categoria": "Datos de observación de la Tierra",
+   "titulo": "NASA Earthdata — GIBS (servicios de imágenes)",
+   "url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-worldview",
+   "categoria": "Datos de observación de la Tierra",
+   "titulo": "NASA Worldview",
+   "url": "https://worldview.earthdata.nasa.gov",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "copernicus-data-space-ecosystem",
+   "categoria": "Datos de observación de la Tierra",
+   "titulo": "Copernicus Data Space Ecosystem",
+   "url": "https://dataspace.copernicus.eu",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "usgs-misiones-landsat",
+   "categoria": "Datos de observación de la Tierra",
+   "titulo": "USGS — Misiones Landsat",
+   "url": "https://www.usgs.gov/landsat-missions",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet-documentacion-para-desarrolladores",
+   "categoria": "Planet",
+   "titulo": "Planet — Documentación para desarrolladores",
+   "url": "https://docs.planet.com",
+   "nota": "Enlace compartido por Jorge.",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet-autenticacion-con-llave-api",
+   "categoria": "Planet",
+   "titulo": "Planet — Autenticación con llave API",
+   "url": "https://docs.planet.com/develop/authentication/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet-data-api-busqueda-de-escenas",
+   "categoria": "Planet",
+   "titulo": "Planet — Data API (búsqueda de escenas)",
+   "url": "https://docs.planet.com/develop/apis/data/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet-busqueda-de-items-quick-search",
+   "categoria": "Planet",
+   "titulo": "Planet — Búsqueda de ítems (quick-search)",
+   "url": "https://docs.planet.com/develop/apis/data/item-search/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "planet-programa-de-educacion-e-investigacion",
+   "categoria": "Planet",
+   "titulo": "Planet — Programa de Educación e Investigación",
+   "url": "https://www.planet.com/industries/education-and-research/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-systems-engineering-handbook",
+   "categoria": "Referencias técnicas",
+   "titulo": "NASA — Systems Engineering Handbook",
+   "url": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-small-spacecraft-technology-state-of-the-art",
+   "categoria": "Referencias técnicas",
+   "titulo": "NASA — Small Spacecraft Technology State of the Art",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "nasa-basics-of-space-flight",
+   "categoria": "Referencias técnicas",
+   "titulo": "NASA — Basics of Space Flight",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "ccsds-estandares-de-comunicaciones-espaciales",
+   "categoria": "Referencias técnicas",
+   "titulo": "CCSDS — Estándares de comunicaciones espaciales",
+   "url": "https://public.ccsds.org",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "esa-navipedia-gnss",
+   "categoria": "Referencias técnicas",
+   "titulo": "ESA Navipedia (GNSS)",
+   "url": "https://gssc.esa.int/navipedia/",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "natural-earth-via-world-atlas-costas-y-fronteras",
+   "categoria": "Datos del sitio",
+   "titulo": "Natural Earth vía world-atlas (costas y fronteras)",
+   "url": "https://github.com/topojson/world-atlas",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "cities-json-geonames-cc-by-4-0-luces-urbanas",
+   "categoria": "Datos del sitio",
+   "titulo": "cities.json (GeoNames, CC BY 4.0) — luces urbanas",
+   "url": "https://github.com/lutangar/cities.json",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "three-js-graficos-3d-mit",
+   "categoria": "Datos del sitio",
+   "titulo": "three.js (gráficos 3D, MIT)",
+   "url": "https://threejs.org",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "satellite-js-sgp4-mit",
+   "categoria": "Datos del sitio",
+   "titulo": "satellite.js (SGP4, MIT)",
+   "url": "https://github.com/shashwatak/satellite-js",
+   "nota": "",
+   "verificado": "2026-11-29"
+  },
+  {
+   "id": "celestrak-elementos-orbitales-tle",
+   "categoria": "Datos del sitio",
+   "titulo": "CelesTrak (elementos orbitales TLE)",
+   "url": "https://celestrak.org",
+   "nota": "",
+   "verificado": "2026-11-29"
+  }
+ ]
+}

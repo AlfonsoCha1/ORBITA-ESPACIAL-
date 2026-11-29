@@ -1,0 +1,28 @@
+# Blueprint de Render: crea el servicio web de ÓRBITA (plan gratuito).
+# Las llaves NUNCA van en este archivo: Render te pedirá sus valores al crear el servicio (sync: false).
+services:
+  - type: web
+    name: orbita-laboratorio-espacial
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Sin dependencias: no hay nada que instalar'"
+    startCommand: node server/server.mjs
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GITHUB_REPO
+        sync: false
+      - key: GITHUB_BRANCH
+        value: main
+      - key: GITHUB_CONTENT_PATH
+        value: data/content.json
+      - key: PLANET_API_KEY
+        sync: false

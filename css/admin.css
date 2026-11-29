@@ -1,0 +1,30 @@
+/* Panel de administración de ÓRBITA */
+.adm { display: grid; grid-template-columns: 270px minmax(0, 1fr); min-height: 100vh; }
+.adm-side { background: rgba(18, 11, 36, .92); border-right: 1px solid var(--border); padding: 18px 12px; position: sticky; top: 0; height: 100vh; overflow: auto; }
+.adm-side .brand { display: grid; padding: 4px 10px 16px; } .adm-side .brand b { font: 800 26px var(--display); } .adm-side .brand span { color: var(--text-muted); font-size: 13px; }
+.adm-side a, .adm-side button.lnk { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 40px; padding: 8px 12px; border-radius: 10px; color: var(--text); text-decoration: none; background: none; border: 0; font: 500 14.5px var(--font); cursor: pointer; text-align: left; }
+.adm-side a:hover, .adm-side button.lnk:hover { background: rgba(255, 255, 255, .05); }
+.adm-side a.on { background: rgba(183, 255, 60, .12); color: var(--neon-green); font-weight: 700; }
+.adm-side small { color: var(--text-muted); font-size: 12px; } .adm-side h4 { font: 700 12px var(--display); color: var(--text-muted); margin: 16px 12px 6px; text-transform: none; }
+.adm-main { padding: 22px clamp(14px, 3vw, 36px) 60px; }
+.adm-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.adm-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--border); }
+.adm-row:hover { background: rgba(255, 255, 255, .03); }
+.adm-row b { font-family: var(--display); } .adm-row small { color: var(--text-muted); display: block; }
+.adm-form fieldset { border: 1px solid var(--border); border-radius: 14px; padding: 14px; margin: 0 0 14px; }
+.adm-form legend { padding: 0 6px; font-size: 14px; }
+.rep-item { border: 1px dashed var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; background: rgba(9, 6, 21, .35); }
+.rep-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.refs { max-height: 220px; overflow: auto; border: 1px solid var(--border); border-radius: 12px; padding: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 4px; }
+.refs label { display: flex; gap: 8px; align-items: center; font-size: 14px; padding: 4px 6px; border-radius: 8px; cursor: pointer; } .refs label:hover { background: rgba(255, 255, 255, .05); }
+.refs input { accent-color: var(--neon-green); width: 18px; height: 18px; }
+.err-list { color: #ffb3c0; font-size: 14px; }
+.sticky-actions { position: sticky; bottom: 0; background: rgba(9, 6, 21, .92); backdrop-filter: blur(8px); border-top: 1px solid var(--border); padding: 12px 0; display: flex; gap: 10px; flex-wrap: wrap; z-index: 5; }
+.login { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
+.login .card { width: min(440px, 100%); }
+.adm-burger { display: none; }
+@media (max-width: 860px) { .adm { grid-template-columns: minmax(0, 1fr); } .adm-side { position: fixed; inset: 0 auto 0 0; width: 280px; z-index: 50; transform: translateX(-100%); transition: transform .25s; } .adm.open .adm-side { transform: none; } .adm-burger { display: inline-flex; } }
+@media (max-width: 600px) {
+  .adm-row { grid-template-columns: minmax(0, 1fr); }
+  .adm-row > .row { justify-content: flex-start; flex-wrap: wrap; }
+}
