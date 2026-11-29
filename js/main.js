@@ -7,6 +7,7 @@ import { initFX, afterRoute, warp, setFx, fxEnabled } from './core/fx.js';
 
 const ROUTES = {
   inicio: () => import('./pages/home.js'),
+  juegos: () => import('./pages/juegos.js'),
   explorar: () => import('./pages/explorar.js'),
   misiones: () => import('./pages/misiones.js'),
   tierra: () => import('./pages/tierra.js'),
@@ -23,6 +24,7 @@ const NAV = [
   { r: 'inicio', t: 'Inicio' },
   { t: 'Explorar', sub: [['explorar', 'Sistema Solar 3D', 'planet'], ['explorar?ver=exoplanetas', 'Exoplanetas', 'scope'], ['telescopio', 'Telescopio: más allá', 'scope'], ['misiones', 'Atlas espacial global', 'globe'], ['tierra', 'Tierra desde el espacio', 'layers']] },
   { t: 'Aprender', sub: [['aprender', 'Academia y ruta', 'cap'], ['aprender?ver=relampago', 'Misiones relámpago', 'rocket'], ['ingenieria', 'Laboratorio de ingeniería', 'gear'], ['rovers', 'Rovers', 'rover'], ['aprender?ver=glosario', 'Glosario', 'book']] },
+  { r: 'juegos', t: '🎮 Juegos' },
   { r: 'proyectos', t: 'Proyectos' },
   { r: 'carrera', t: 'Carrera' },
 ];
@@ -115,6 +117,8 @@ function buildIndex() {
   c.temas.forEach((t) => add('Mapa de conocimiento', t.titulo, t.que || '', `#/carrera?ver=mapa&t=${t.id}`));
   c.casosTierra.forEach((t) => add('Caso Tierra', t.titulo, t.lugar, `#/tierra?caso=${t.id}`, t.contexto));
   (c.fuentes || []).forEach((f) => add('Fuente', f.titulo, f.categoria, '#/fuentes', f.nota));
+  (c.juegos || []).filter((g) => !g.oculto).forEach((g) => add('Juego', g.titulo, g.descripcion || '', `#/juegos?j=${g.id}`, g.tipo + ' ' + (g.categoria || '')));
+  (c.examenes || []).filter((g) => !g.oculto).forEach((g) => add('Examen', g.titulo, g.descripcion || '', `#/juegos?examen=${g.id}`, (g.preguntas || []).map((q) => q.p).join(' ')));
   [['Telescopio y agujero negro', 'Viaje de escalas, galaxias, nebulosas', '#/telescopio'], ['Diseñador de misión CubeSat', 'Presupuestos de masa, energía y datos', '#/ingenieria?lab=disenador'], ['Rueda de reacción y PID', 'Control de actitud', '#/ingenieria?lab=rueda'], ['Presupuesto de enlace', 'Calculadora de comunicaciones', '#/ingenieria?lab=enlace'], ['Filtro de Kalman', 'Estimación de actitud', '#/ingenieria?lab=kalman'], ['Simulador de órbitas', 'Cañón de Newton y Hohmann', '#/ingenieria?lab=orbitas'], ['Rastreador de la ISS', 'Posición y pases', '#/misiones?capa=iss'], ['Cielo de hoy', 'Fase lunar y planetas visibles', '#/aprender?ver=cielo'], ['Bitácora', 'Qué intenté, qué falló, qué aprendí', '#/carrera?ver=bitacora'], ['Un regalo para Jorge', 'Dedicatoria', '#/regalo'], ['Planet API', 'Buscar escenas PlanetScope', '#/tierra?lab=planet'], ['Fuentes y referencias', 'Todos los enlaces consultados', '#/fuentes']]
     .forEach(([t, s, h]) => add('Herramienta', t, s, h));
   INDEX = I;

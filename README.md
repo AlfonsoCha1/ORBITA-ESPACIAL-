@@ -52,6 +52,7 @@ No es una demo: los laboratorios calculan física real (órbitas, Kepler, Hohman
 | **Rovers** | Diseñador de rover (ruedas, energía, sensores) y misión 2D con terreno, rocas, pendientes, batería, día/noche, telemetría y **retardo real de comunicación con Marte** (cola de comandos). |
 | **Telescopio** | Agujero negro interactivo (arrastra, acércate, recorrido automático), viaje de escalas de la Tierra al universo observable y objetos de cielo profundo en luz visible, infrarroja, rayos X y radio. |
 | **Academia** | Ruta de 6 etapas, lecciones, misiones relámpago, **Cielo de hoy** (fase lunar y planetas visibles calculados) y glosario. |
+| **🎮 Juegos** | Zona de juegos: *Cazador de respuestas* (arcade de asteroides con nave), *Contrarreloj espacial*, *¿Mito o realidad?* (tarjetas deslizables), *Línea del tiempo* y *Planetas por tamaño* (ordenar), *Memorama de misiones* y *¿Quién soy?* (pistas). Exámenes de planetas, historia, satélites y órbitas, astronomía y México, más el *Gran examen ÓRBITA* (20 preguntas al azar), con retroalimentación, revisión y **certificado descargable**. Récords, XP y sonidos sintetizados. |
 | **Proyectos** | 11 proyectos guiados con criterios de avance, notas, portafolio y exportación. |
 | **Carrera** | Mapa honesto de conocimientos (practicado / explorado / por investigar), un camino posible con la trayectoria real de Jorge, radar de habilidades, roles profesionales, bitácora y ecosistema espacial en México con oportunidades. |
 | **Regalo** | Página de dedicatoria con Júpiter y Saturno en 3D. |
@@ -61,6 +62,7 @@ No es una demo: los laboratorios calculan física real (órbitas, Kepler, Hohman
 
 Abre **`/admin.html`** (o `/admin`) en el sitio desplegado.
 
+- **Juegos y exámenes sin código**: en *Juegos* eliges el tipo (arcade, contrarreloj, verdadero-falso, ordenar, parejas o quién soy) y llenas sus elementos; en *Exámenes* agregas preguntas, opciones y la respuesta correcta. Aparecen al instante en la Zona de juegos (o se guardan como borrador).
 - **Colecciones editables**: ajustes del sitio (títulos de portada, dedicatoria, intro on/off, aviso), novedades, misiones, agencias, planetas, lunas, exoplanetas, hitos, lecciones (con secciones, capa técnica, quiz y recursos), módulos, misiones relámpago, glosario, proyectos, mapa de conocimientos, trayectoria, roles, ecosistema, oportunidades, casos de la Tierra y fuentes.
 - **Agregar, editar, duplicar, eliminar y reordenar** (arrastrando).
 - Formularios automáticos con validación: textos, números, fechas, enlaces, listas, etiquetas, colores, referencias entre colecciones, grupos y bloques repetibles.

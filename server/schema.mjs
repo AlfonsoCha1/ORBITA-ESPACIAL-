@@ -1,6 +1,8 @@
 // Esquema de colecciones: define los formularios del panel y la validación del servidor.
 // Tipos: id, text, textarea, number, date, url, select, bool, tags, list, numlist, group, repeater, ref, refs, color, image
 const T = (k, l, t = 'text', o = {}) => ({ k, l, t, ...o });
+const CATS = ['planetas', 'historia', 'misiones', 'ingenieria', 'astronomia', 'tierra', 'mexico', 'mixto'];
+const TIPOS_JUEGO = ['arcade', 'contrarreloj', 'verdadero-falso', 'ordenar', 'parejas', 'quien-soy'];
 const REGIONES = ['mexico', 'estados-unidos', 'europa', 'asia-pacifico', 'canada', 'latinoamerica', 'medio-oriente', 'africa'];
 
 export const SCHEMA = {
@@ -37,6 +39,18 @@ export const SCHEMA = {
   modulos: { titulo: 'Módulos de la academia', icono: '🧩', label: 'nombre', fields: [T('id', 'ID', 'id'), T('nombre', 'Nombre', 'text', { req: 1 }), T('color', 'Color', 'color')] },
   relampago: { titulo: 'Misiones relámpago', icono: '⚡', label: 'titulo', fields: [T('id', 'ID', 'id'), T('titulo', 'Título', 'text', { req: 1 }), T('pregunta', 'Pregunta'), T('minutos', 'Minutos', 'number'), T('widget', 'Visualización', 'select', { opts: ['espectro', 'retardo', 'orientacion', 'lanzamiento', 'clasificador', 'solar', 'basura', 'autonomia', 'oportunidades', 'transito', 'peso', 'agujero'] }), T('texto', 'Texto', 'textarea'), T('actividad', 'Actividad', 'textarea'), T('siguiente', 'Lección siguiente (ID)')] },
   glosario: { titulo: 'Glosario', icono: '📖', label: 'termino', fields: [T('id', 'ID', 'id'), T('termino', 'Término', 'text', { req: 1 }), T('definicion', 'Definición', 'textarea', { req: 1 })] },
+  examenes: { titulo: 'Exámenes', icono: '📝', label: 'titulo', fields: [T('id', 'ID', 'id'), T('titulo', 'Título', 'text', { req: 1 }), T('descripcion', 'Descripción corta', 'textarea'),
+    T('categoria', 'Categoría', 'select', { opts: CATS }), T('nivel', 'Nivel', 'select', { opts: ['basico', 'intermedio', 'avanzado'] }), T('minutos', 'Tiempo límite en minutos (0 = sin límite)', 'number'),
+    T('aprobar', 'Porcentaje para aprobar (ej. 70)', 'number'), T('mezclar', 'Mezclar el orden de preguntas y opciones', 'bool'), T('color', 'Color de la tarjeta', 'color'),
+    T('preguntas', 'Preguntas', 'repeater', { h: 'Escribe cada opción en una línea. En "Respuesta correcta" pon el número de la opción buena: 1 = la primera.', fields: [T('p', 'Pregunta'), T('o', 'Opciones (una por línea)', 'list'), T('c', 'Respuesta correcta (1 = primera opción)', 'number'), T('e', 'Explicación que se muestra al responder', 'textarea')] }),
+    T('oculto', 'Ocultar en el sitio (borrador)', 'bool')] },
+  juegos: { titulo: 'Juegos', icono: '🎮', label: 'titulo', fields: [T('id', 'ID', 'id'), T('titulo', 'Título', 'text', { req: 1 }), T('descripcion', 'Descripción corta', 'textarea'),
+    T('tipo', 'Tipo de juego', 'select', { req: 1, opts: TIPOS_JUEGO, h: 'arcade y contrarreloj usan las preguntas de los exámenes elegidos (o las de "Elementos" con Texto = pregunta, Opciones y Respuesta). verdadero-falso: Texto + Verdadero + Explicación. ordenar: Texto + Valor. parejas: Texto + Respuesta. quien-soy: Respuesta + Pistas (una por línea).' }),
+    T('categoria', 'Categoría', 'select', { opts: CATS }), T('nivel', 'Nivel', 'select', { opts: ['basico', 'intermedio', 'avanzado'] }), T('color', 'Color de la tarjeta', 'color'),
+    T('duracion', 'Duración en segundos (contrarreloj; 0 = la predeterminada)', 'number'), T('examenes', 'Preguntas de estos exámenes (arcade y contrarreloj)', 'refs', { ref: 'examenes' }),
+    T('orden', 'Orden correcto (solo "ordenar")', 'select', { opts: ['ascendente', 'descendente'] }), T('unidad', 'Unidad del valor (solo "ordenar", ej. km)'),
+    T('items', 'Elementos del juego', 'repeater', { fields: [T('texto', 'Texto / afirmación / pregunta'), T('respuesta', 'Respuesta / pareja'), T('opciones', 'Opciones incorrectas (una por línea; arcade/contrarreloj)', 'list'), T('valor', 'Valor numérico (ordenar)', 'number'), T('verdadero', 'Es verdadero (verdadero-falso)', 'bool'), T('pistas', 'Pistas (una por línea, de la más difícil a la más fácil)', 'list'), T('explicacion', 'Explicación', 'textarea')] }),
+    T('oculto', 'Ocultar en el sitio (borrador)', 'bool')] },
   proyectos: { titulo: 'Proyectos guiados', icono: '🛠', label: 'titulo', fields: [
     T('id', 'ID', 'id'), T('titulo', 'Título', 'text', { req: 1 }), T('nivel', 'Nivel', 'select', { opts: ['inicial', 'intermedio', 'avanzado'] }), T('objetivo', 'Objetivo', 'textarea'), T('conceptos', 'Conceptos', 'textarea'), T('herramientas', 'Herramientas gratuitas', 'textarea'),
     T('pasos', 'Pasos (uno por línea)', 'list'), T('resultado', 'Resultado esperado', 'textarea'), T('criterios', 'Criterios de autoevaluación (uno por línea)', 'list'), T('dificultades', 'Dificultades comunes', 'textarea'), T('extension', 'Extensión opcional', 'textarea'),

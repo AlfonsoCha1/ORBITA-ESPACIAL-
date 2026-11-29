@@ -77,7 +77,7 @@ function resumen(v) {
 }
 
 const label = (col, it) => it?.[SCHEMA[col].label] || it?.nombre || it?.titulo || it?.id;
-const PREVIEW = { misiones: (id) => `#/misiones?m=${id}`, agencias: (id) => `#/misiones?a=${id}`, planetas: (id) => `#/explorar?mundo=${id}`, lecciones: (id) => `#/aprender?leccion=${id}`, relampago: (id) => `#/aprender?relampago=${id}`, proyectos: (id) => `#/proyectos?p=${id}`, casosTierra: (id) => `#/tierra?caso=${id}`, temas: (id) => `#/carrera?ver=mapa&t=${id}`, glosario: (id) => `#/aprender?ver=glosario&t=${id}`, fuentes: () => '#/fuentes', novedades: () => '#/inicio', sitio: () => '#/regalo', trayectoria: () => '#/carrera?ver=camino', ecosistema: () => '#/carrera?ver=ecosistema', oportunidades: () => '#/carrera?ver=ecosistema', roles: () => '#/carrera?ver=roles', exoplanetas: () => '#/explorar?ver=exoplanetas', lunas: () => '#/explorar', hitos: () => '#/misiones', modulos: () => '#/aprender' };
+const PREVIEW = { juegos: (id) => `#/juegos?j=${id}`, examenes: (id) => `#/juegos?examen=${id}`, misiones: (id) => `#/misiones?m=${id}`, agencias: (id) => `#/misiones?a=${id}`, planetas: (id) => `#/explorar?mundo=${id}`, lecciones: (id) => `#/aprender?leccion=${id}`, relampago: (id) => `#/aprender?relampago=${id}`, proyectos: (id) => `#/proyectos?p=${id}`, casosTierra: (id) => `#/tierra?caso=${id}`, temas: (id) => `#/carrera?ver=mapa&t=${id}`, glosario: (id) => `#/aprender?ver=glosario&t=${id}`, fuentes: () => '#/fuentes', novedades: () => '#/inicio', sitio: () => '#/regalo', trayectoria: () => '#/carrera?ver=camino', ecosistema: () => '#/carrera?ver=ecosistema', oportunidades: () => '#/carrera?ver=ecosistema', roles: () => '#/carrera?ver=roles', exoplanetas: () => '#/explorar?ver=exoplanetas', lunas: () => '#/explorar', hitos: () => '#/misiones', modulos: () => '#/aprender' };
 
 function list(v, col) {
   const S = SCHEMA[col]; let items = (DATA[col] || []).slice();
@@ -101,7 +101,7 @@ function updateCounts() { $$('.adm-side a[data-nav^="c/"]').forEach((a) => { con
 
 // ---------- Formularios ----------
 function fieldHTML(f, val, name) {
-  const id = 'f_' + name.replace(/[^\w]/g, '_'); const lab = `<span>${esc(f.l)}${f.req ? ' *' : ''}</span>`; const v = val ?? '';
+  const lab = `<span>${esc(f.l)}${f.req ? ' *' : ''}</span>${f.h && f.t !== 'repeater' ? `<small class="help">${esc(f.h)}</small>` : ''}`; const v = val ?? '';
   switch (f.t) {
     case 'id': return v ? `<label class="field">${lab}<input class="input mono" value="${esc(v)}" disabled></label>` : `<label class="field"><span>ID (opcional; se genera del nombre)</span><input class="input mono" data-n="${name}" data-t="text" pattern="[a-z0-9-]*" placeholder="ej. mi-mision"></label>`;
     case 'textarea': return `<label class="field">${lab}<textarea class="input" data-n="${name}" data-t="text" rows="${String(v).length > 300 ? 7 : 3}">${esc(v)}</textarea></label>`;
@@ -117,7 +117,7 @@ function fieldHTML(f, val, name) {
     case 'ref': { const opts = DATA[f.ref] || []; return `<label class="field">${lab}<select class="input" data-n="${name}" data-t="text"><option value="">—</option>${opts.map((o) => `<option value="${esc(o.id)}" ${o.id === v ? 'selected' : ''}>${esc(label(f.ref, o))}</option>`).join('')}</select></label>`; }
     case 'refs': { const opts = DATA[f.ref] || []; const sel = new Set(v || []); return `<div class="field">${lab}<div class="refs" data-n="${name}" data-t="refs">${opts.map((o) => `<label><input type="checkbox" value="${esc(o.id)}" ${sel.has(o.id) ? 'checked' : ''}> ${esc(label(f.ref, o))}</label>`).join('')}</div></div>`; }
     case 'group': return `<fieldset data-group="${name}"><legend>${esc(f.l)}</legend><div class="grid2">${f.fields.map((sf) => fieldHTML(sf, v?.[sf.k], `${name}.${sf.k}`)).join('')}</div></fieldset>`;
-    case 'repeater': return `<fieldset data-rep="${name}"><legend>${esc(f.l)} <span class="muted small">(${(v || []).length})</span></legend><div class="rep-list">${(v || []).map((it, i) => repItem(f, it, name, i)).join('')}</div><button type="button" class="btn sm" data-add="${name}">+ Agregar</button></fieldset>`;
+    case 'repeater': return `<fieldset data-rep="${name}"><legend>${esc(f.l)} <span class="muted small">(${(v || []).length})</span></legend>${f.h ? `<p class="help">${esc(f.h)}</p>` : ''}<div class="rep-list">${(v || []).map((it, i) => repItem(f, it, name, i)).join('')}</div><button type="button" class="btn sm" data-add="${name}">+ Agregar</button></fieldset>`;
     default: return `<label class="field">${lab}<input class="input" data-n="${name}" data-t="text" value="${esc(v)}"></label>`;
   }
 }

@@ -75,7 +75,7 @@ function particles() {
     const d = Math.hypot(e.clientX - lx, e.clientY - ly); lx = e.clientX; ly = e.clientY; if (d < 2) return;
     const n = Math.min(3, 1 + (d / 18) | 0); for (let i = 0; i < n; i++) emit(e.clientX, e.clientY, { speed: 30, life: 0.55 + Math.random() * 0.5, size: 0.8 + Math.random() * 1.8 });
   }, { passive: true });
-  addEventListener('pointerdown', (e) => { if (!enabled || RM()) return; if (e.target.closest('canvas.gl, .viz, input, textarea, select')) return; burst(e.clientX, e.clientY, 14, 160); }, { passive: true });
+  addEventListener('pointerdown', (e) => { if (!enabled || RM()) return; if (e.target.closest('canvas.gl, .viz, .gp-box, input, textarea, select')) return; burst(e.clientX, e.clientY, 14, 160); }, { passive: true });
 }
 function emit(x, y, { speed = 60, life = 0.8, size = 2, col, vx = 0, vy = 0, g = 0, star = false } = {}) {
   if (parts.length > (LOW ? 220 : 600)) return;

@@ -60,6 +60,13 @@ export async function mount(el) {
     </div>
   </section>
   <section class="wrap band">
+    <a class="card link play-banner" href="#/juegos">
+      <div class="pb-art" aria-hidden="true"><span>🚀</span><span>🪐</span><span>☄️</span><span>🛰</span><span>🏆</span></div>
+      <div class="pb-txt"><span class="chip green">Nuevo · Zona de juegos</span><h2>¿Cuánto sabes del espacio?</h2><p class="muted">Arcade de asteroides, contrarreloj, memorama, ¿mito o realidad? y exámenes de planetas, historia, satélites y México con certificado.</p></div>
+      <span class="btn primary lg">Jugar ahora ${icons.arrow}</span>
+    </a>
+  </section>
+  <section class="wrap band">
     <div class="grid2">
       <div class="card">
         <span class="chip green">Misión destacada · noviembre de 2026</span>

@@ -6,6 +6,7 @@ import * as mis from './seed/misiones.mjs';
 import * as aca from './seed/academia.mjs';
 import * as pro from './seed/proyectos.mjs';
 import { fuentes } from './seed/fuentes.mjs';
+import * as jue from './seed/juegos.mjs';
 
 const content = {
   meta: { nombre: 'ÓRBITA — Laboratorio espacial', version: 1, actualizado: new Date().toISOString(), verificado: '2026-11-29' },
@@ -21,6 +22,8 @@ const content = {
   lecciones: aca.lecciones,
   relampago: aca.relampago,
   glosario: aca.glosario,
+  examenes: jue.examenes,
+  juegos: jue.juegos,
   proyectos: pro.proyectos,
   roles: pro.roles,
   temas: pro.temas,

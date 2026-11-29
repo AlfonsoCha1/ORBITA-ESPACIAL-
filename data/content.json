@@ -2,7 +2,7 @@
  "meta": {
   "nombre": "ÓRBITA — Laboratorio espacial",
   "version": 1,
-  "actualizado": "2026-11-29T08:30:34.460Z",
+  "actualizado": "2026-11-29T18:58:59.064Z",
   "verificado": "2026-11-29"
  },
  "sitio": [
@@ -4063,6 +4063,1234 @@
    "id": "nebulosa",
    "termino": "Nebulosa",
    "definicion": "Nube de gas y polvo; algunas son cunas de estrellas y otras restos de estrellas muertas."
+  }
+ ],
+ "examenes": [
+  {
+   "id": "planetas",
+   "titulo": "Planetas del Sistema Solar",
+   "categoria": "planetas",
+   "nivel": "basico",
+   "minutos": 8,
+   "aprobar": 70,
+   "mezclar": true,
+   "color": "#B7FF3C",
+   "descripcion": "Tamaños, atmósferas, lunas y récords de los ocho planetas.",
+   "preguntas": [
+    {
+     "p": "¿Cuál es el planeta más grande del Sistema Solar?",
+     "o": [
+      "Saturno",
+      "Júpiter",
+      "Neptuno",
+      "Urano"
+     ],
+     "c": 2,
+     "e": "Júpiter tiene un diámetro de unos 140,000 km: le cabrían más de 1,300 Tierras en volumen."
+    },
+    {
+     "p": "¿Cuál es el planeta más caliente en su superficie?",
+     "o": [
+      "Mercurio",
+      "Venus",
+      "Marte",
+      "Júpiter"
+     ],
+     "c": 2,
+     "e": "Venus supera los 460 °C por el efecto invernadero de su atmósfera de CO₂, aunque Mercurio está más cerca del Sol."
+    },
+    {
+     "p": "¿Por qué Marte se ve rojo?",
+     "o": [
+      "Por lava activa",
+      "Por óxido de hierro en su superficie",
+      "Por su atmósfera de neón",
+      "Por reflejar la luz de Júpiter"
+     ],
+     "c": 2,
+     "e": "El polvo y las rocas marcianas tienen mucho óxido de hierro, la misma química que el óxido."
+    },
+    {
+     "p": "¿Qué planeta gira “acostado”, con su eje inclinado unos 98°?",
+     "o": [
+      "Neptuno",
+      "Saturno",
+      "Urano",
+      "Venus"
+     ],
+     "c": 3,
+     "e": "Urano rueda sobre su órbita; una hipótesis es un gran impacto en su pasado."
+    },
+    {
+     "p": "¿Cuál es el volcán más alto conocido del Sistema Solar?",
+     "o": [
+      "Mauna Kea",
+      "Olympus Mons",
+      "Maxwell Montes",
+      "Popocatépetl"
+     ],
+     "c": 2,
+     "e": "Olympus Mons, en Marte, se eleva unos 22 km sobre las planicies que lo rodean."
+    },
+    {
+     "p": "¿Qué es la Gran Mancha Roja?",
+     "o": [
+      "Un cráter de Marte",
+      "Una tormenta gigante de Júpiter",
+      "Un océano de Venus",
+      "Una región de Saturno sin nubes"
+     ],
+     "c": 2,
+     "e": "Es un anticiclón más grande que la Tierra, observado desde hace siglos."
+    },
+    {
+     "p": "¿Cuál es la luna más grande del Sistema Solar?",
+     "o": [
+      "Titán",
+      "La Luna",
+      "Ganímedes",
+      "Europa"
+     ],
+     "c": 3,
+     "e": "Ganímedes, de Júpiter, es incluso más grande que el planeta Mercurio."
+    },
+    {
+     "p": "¿Qué luna tiene una atmósfera densa y lagos de metano?",
+     "o": [
+      "Titán",
+      "Ío",
+      "Fobos",
+      "Tritón"
+     ],
+     "c": 1,
+     "e": "Titán, la luna mayor de Saturno, tiene ríos y lagos de metano y etano líquidos."
+    },
+    {
+     "p": "¿Qué planetas no tienen lunas?",
+     "o": [
+      "Mercurio y Venus",
+      "Marte y Venus",
+      "Mercurio y Marte",
+      "Urano y Neptuno"
+     ],
+     "c": 1,
+     "e": "Mercurio y Venus son los únicos planetas sin satélites naturales."
+    },
+    {
+     "p": "¿Cuáles son las lunas de Marte?",
+     "o": [
+      "Ío y Europa",
+      "Fobos y Deimos",
+      "Tritón y Nereida",
+      "Caronte y Nix"
+     ],
+     "c": 2,
+     "e": "Fobos y Deimos son pequeñas e irregulares, posiblemente asteroides capturados."
+    },
+    {
+     "p": "¿En qué planeta un día dura más que su año?",
+     "o": [
+      "Mercurio",
+      "Venus",
+      "Marte",
+      "Neptuno"
+     ],
+     "c": 2,
+     "e": "Venus tarda unos 243 días terrestres en girar sobre sí mismo y unos 225 en dar la vuelta al Sol."
+    },
+    {
+     "p": "¿Qué planeta tiene los vientos más rápidos medidos?",
+     "o": [
+      "Júpiter",
+      "Tierra",
+      "Neptuno",
+      "Mercurio"
+     ],
+     "c": 3,
+     "e": "En Neptuno se han medido vientos de unos 2,000 km/h."
+    },
+    {
+     "p": "¿De qué están hechos principalmente los anillos de Saturno?",
+     "o": [
+      "Roca volcánica",
+      "Hielo de agua",
+      "Hierro",
+      "Gas hidrógeno"
+     ],
+     "c": 2,
+     "e": "Son miles de millones de partículas, en su mayoría hielo de agua, del tamaño de granos a casas."
+    },
+    {
+     "p": "¿Desde 2006, qué categoría tiene Plutón según la UAI?",
+     "o": [
+      "Planeta",
+      "Planeta enano",
+      "Asteroide",
+      "Cometa"
+     ],
+     "c": 2,
+     "e": "La Unión Astronómica Internacional lo reclasificó como planeta enano en 2006."
+    }
+   ]
+  },
+  {
+   "id": "historia",
+   "titulo": "Historia de la exploración espacial",
+   "categoria": "historia",
+   "nivel": "intermedio",
+   "minutos": 10,
+   "aprobar": 70,
+   "mezclar": true,
+   "color": "#FFB454",
+   "descripcion": "De Sputnik a Artemis: los momentos que cambiaron todo.",
+   "preguntas": [
+    {
+     "p": "¿Cuál fue el primer satélite artificial?",
+     "o": [
+      "Explorer 1",
+      "Sputnik 1",
+      "Vanguard 1",
+      "Telstar"
+     ],
+     "c": 2,
+     "e": "La URSS lanzó Sputnik 1 el 4 de octubre de 1957."
+    },
+    {
+     "p": "¿Quién fue el primer ser humano en el espacio?",
+     "o": [
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Alan Shepard",
+      "John Glenn"
+     ],
+     "c": 2,
+     "e": "Yuri Gagarin orbitó la Tierra en la Vostok 1 el 12 de abril de 1961."
+    },
+    {
+     "p": "¿Quién fue la primera mujer en el espacio?",
+     "o": [
+      "Sally Ride",
+      "Valentina Tereshkova",
+      "Mae Jemison",
+      "Svetlana Savitskaya"
+     ],
+     "c": 2,
+     "e": "Valentina Tereshkova voló en la Vostok 6 en 1963."
+    },
+    {
+     "p": "¿En qué año alunizó el Apolo 11?",
+     "o": [
+      "1965",
+      "1969",
+      "1972",
+      "1975"
+     ],
+     "c": 2,
+     "e": "El 20 de julio de 1969 Neil Armstrong y Buzz Aldrin caminaron en la Luna."
+    },
+    {
+     "p": "¿Qué misión Apolo sufrió una explosión y regresó sin alunizar?",
+     "o": [
+      "Apolo 8",
+      "Apolo 11",
+      "Apolo 13",
+      "Apolo 17"
+     ],
+     "c": 3,
+     "e": "En 1970 el Apolo 13 tuvo una explosión en un tanque de oxígeno; la tripulación regresó a salvo."
+    },
+    {
+     "p": "¿En qué año se lanzó el telescopio espacial Hubble?",
+     "o": [
+      "1983",
+      "1990",
+      "1998",
+      "2003"
+     ],
+     "c": 2,
+     "e": "Hubble despegó en 1990 a bordo del transbordador Discovery."
+    },
+    {
+     "p": "¿Cuándo voló por primera vez un transbordador espacial?",
+     "o": [
+      "1977",
+      "1981",
+      "1986",
+      "1990"
+     ],
+     "c": 2,
+     "e": "El Columbia despegó en la misión STS-1 el 12 de abril de 1981."
+    },
+    {
+     "p": "¿En qué año empezó a vivir tripulación de forma permanente en la ISS?",
+     "o": [
+      "1998",
+      "2000",
+      "2004",
+      "2011"
+     ],
+     "c": 2,
+     "e": "La Expedición 1 llegó en noviembre de 2000; desde entonces siempre hay personas a bordo."
+    },
+    {
+     "p": "¿Qué sonda sobrevoló Plutón en 2015?",
+     "o": [
+      "Voyager 2",
+      "New Horizons",
+      "Cassini",
+      "Juno"
+     ],
+     "c": 2,
+     "e": "New Horizons pasó junto a Plutón el 14 de julio de 2015."
+    },
+    {
+     "p": "¿Qué país logró el primer alunizaje en la cara oculta de la Luna (2019)?",
+     "o": [
+      "Estados Unidos",
+      "India",
+      "China",
+      "Japón"
+     ],
+     "c": 3,
+     "e": "La misión china Chang’e 4 alunizó en la cara oculta en enero de 2019."
+    },
+    {
+     "p": "¿Qué hizo Ingenuity en 2021?",
+     "o": [
+      "Trajo muestras de Marte",
+      "Fue el primer vuelo propulsado en otro planeta",
+      "Aterrizó en Europa",
+      "Fotografió un agujero negro"
+     ],
+     "c": 2,
+     "e": "El helicóptero Ingenuity voló en Marte el 19 de abril de 2021."
+    },
+    {
+     "p": "¿Cuándo se lanzó el telescopio James Webb?",
+     "o": [
+      "25 de diciembre de 2021",
+      "1 de enero de 2019",
+      "4 de julio de 2023",
+      "12 de abril de 2018"
+     ],
+     "c": 1,
+     "e": "Despegó en un Ariane 5 el 25 de diciembre de 2021 y observa desde el punto L2."
+    },
+    {
+     "p": "¿Qué misión llevó astronautas alrededor de la Luna en 2026, por primera vez desde 1972?",
+     "o": [
+      "Artemis I",
+      "Artemis II",
+      "Gateway",
+      "Apolo 18"
+     ],
+     "c": 2,
+     "e": "Artemis II regresó a la Tierra en abril de 2026 tras rodear la Luna con cuatro astronautas."
+    },
+    {
+     "p": "¿Qué hito alcanzó Voyager 1 en noviembre de 2026?",
+     "o": [
+      "Llegar a Plutón",
+      "Estar a un día luz de la Tierra",
+      "Apagarse por completo",
+      "Entrar en la Nube de Oort"
+     ],
+     "c": 2,
+     "e": "El 18 de noviembre de 2026 se convirtió en el primer objeto humano a un día luz de la Tierra."
+    }
+   ]
+  },
+  {
+   "id": "orbitas",
+   "titulo": "Satélites y órbitas",
+   "categoria": "ingenieria",
+   "nivel": "avanzado",
+   "minutos": 8,
+   "aprobar": 70,
+   "mezclar": true,
+   "color": "#49DDF2",
+   "descripcion": "LEO, GEO, Kepler, Hohmann, CubeSats y control de actitud.",
+   "preguntas": [
+    {
+     "p": "¿A qué altitud aproximada está la órbita geoestacionaria?",
+     "o": [
+      "400 km",
+      "2,000 km",
+      "20,200 km",
+      "35,786 km"
+     ],
+     "c": 4,
+     "e": "A 35,786 km sobre el ecuador, el periodo coincide con la rotación terrestre (un día sideral)."
+    },
+    {
+     "p": "¿A qué altitud aproximada orbita la ISS?",
+     "o": [
+      "~400 km",
+      "~1,500 km",
+      "~20,000 km",
+      "~36,000 km"
+     ],
+     "c": 1,
+     "e": "La ISS vuela en órbita baja, alrededor de 400 km, y da una vuelta cada ~92 minutos."
+    },
+    {
+     "p": "¿Qué velocidad orbital se necesita aproximadamente en órbita baja?",
+     "o": [
+      "1.6 km/s",
+      "7.8 km/s",
+      "11.2 km/s",
+      "30 km/s"
+     ],
+     "c": 2,
+     "e": "Unos 7.8 km/s; 11.2 km/s es la velocidad de escape desde la superficie terrestre."
+    },
+    {
+     "p": "La tercera ley de Kepler relaciona…",
+     "o": [
+      "La masa con el radio",
+      "El periodo al cuadrado con el semieje mayor al cubo",
+      "La velocidad con la temperatura",
+      "La excentricidad con el brillo"
+     ],
+     "c": 2,
+     "e": "T² ∝ a³: órbitas más grandes tienen periodos más largos."
+    },
+    {
+     "p": "¿Qué tamaño tiene un CubeSat de 1U?",
+     "o": [
+      "5 × 5 × 5 cm",
+      "10 × 10 × 10 cm",
+      "30 × 30 × 30 cm",
+      "1 × 1 × 1 m"
+     ],
+     "c": 2,
+     "e": "La unidad estándar es un cubo de 10 cm; un 3U mide 10 × 10 × 30 cm."
+    },
+    {
+     "p": "¿Para qué sirve una rueda de reacción?",
+     "o": [
+      "Para generar electricidad",
+      "Para orientar el satélite intercambiando momento angular",
+      "Para frenar al reingresar",
+      "Para enfriar la electrónica"
+     ],
+     "c": 2,
+     "e": "Al acelerar o frenar la rueda, el satélite gira en sentido contrario (conservación del momento angular)."
+    },
+    {
+     "p": "¿Qué ventaja tiene una órbita heliosíncrona para observar la Tierra?",
+     "o": [
+      "Está más cerca de la Luna",
+      "Pasa siempre a la misma hora solar local",
+      "No necesita energía",
+      "Evita la basura espacial"
+     ],
+     "c": 2,
+     "e": "La iluminación es comparable entre fechas, ideal para detectar cambios."
+    },
+    {
+     "p": "Una transferencia de Hohmann usa…",
+     "o": [
+      "Un solo encendido continuo",
+      "Dos encendidos impulsivos entre órbitas circulares",
+      "La gravedad de Júpiter",
+      "Velas solares"
+     ],
+     "c": 2,
+     "e": "Es la transferencia de dos impulsos más eficiente entre órbitas circulares coplanares."
+    },
+    {
+     "p": "¿En qué tipo de órbita están los satélites GPS?",
+     "o": [
+      "Baja (LEO)",
+      "Media (MEO), ~20,200 km",
+      "Geoestacionaria",
+      "Heliocéntrica"
+     ],
+     "c": 2,
+     "e": "GPS usa órbita media a ~20,200 km con periodo de unas 12 horas."
+    },
+    {
+     "p": "¿Dónde observa el telescopio James Webb?",
+     "o": [
+      "En órbita baja",
+      "Cerca del punto de Lagrange L2, a ~1.5 millones de km",
+      "En la superficie lunar",
+      "En órbita geoestacionaria"
+     ],
+     "c": 2,
+     "e": "En L2 puede mantener su escudo entre él y el Sol, la Tierra y la Luna."
+    },
+    {
+     "p": "¿Qué describe la ecuación de Tsiolkovsky?",
+     "o": [
+      "El brillo de las estrellas",
+      "El cambio de velocidad de un cohete según su masa y el impulso específico",
+      "La órbita de la Luna",
+      "La presión del viento solar"
+     ],
+     "c": 2,
+     "e": "Δv = Isp · g₀ · ln(m₀/m_f)."
+    }
+   ]
+  },
+  {
+   "id": "universo",
+   "titulo": "Astronomía y universo profundo",
+   "categoria": "astronomia",
+   "nivel": "intermedio",
+   "minutos": 8,
+   "aprobar": 70,
+   "mezclar": true,
+   "color": "#B79BFF",
+   "descripcion": "Estrellas, galaxias, exoplanetas y agujeros negros.",
+   "preguntas": [
+    {
+     "p": "Un año luz mide…",
+     "o": [
+      "Tiempo",
+      "Distancia",
+      "Brillo",
+      "Masa"
+     ],
+     "c": 2,
+     "e": "Es la distancia que recorre la luz en un año: unos 9.46 billones de km."
+    },
+    {
+     "p": "¿Cuál es el sistema estelar más cercano al Sol?",
+     "o": [
+      "Sirio",
+      "Alfa Centauri",
+      "Betelgeuse",
+      "Vega"
+     ],
+     "c": 2,
+     "e": "Próxima Centauri, parte de ese sistema, está a unos 4.2 años luz."
+    },
+    {
+     "p": "¿Qué edad se estima para el universo?",
+     "o": [
+      "~4,600 millones de años",
+      "~13,800 millones de años",
+      "~100,000 millones de años",
+      "~6,000 años"
+     ],
+     "c": 2,
+     "e": "Unos 13,800 millones de años según el fondo cósmico de microondas."
+    },
+    {
+     "p": "¿Qué hay en el centro de la Vía Láctea?",
+     "o": [
+      "Una estrella gigante",
+      "El agujero negro supermasivo Sagitario A*",
+      "Un cúmulo de cometas",
+      "Nada"
+     ],
+     "c": 2,
+     "e": "Sagitario A* tiene unos 4 millones de masas solares."
+    },
+    {
+     "p": "¿Qué fotografió por primera vez el Event Horizon Telescope en 2019?",
+     "o": [
+      "Un exoplaneta",
+      "La sombra del agujero negro de M87",
+      "El Big Bang",
+      "Una supernova"
+     ],
+     "c": 2,
+     "e": "La imagen de M87* se publicó en abril de 2019."
+    },
+    {
+     "p": "¿Cuál es la galaxia grande más cercana a la Vía Láctea?",
+     "o": [
+      "Andrómeda",
+      "El Sombrero",
+      "Remolino",
+      "Centaurus A"
+     ],
+     "c": 1,
+     "e": "Andrómeda está a unos 2.5 millones de años luz."
+    },
+    {
+     "p": "¿Qué tipo de estrella es el Sol?",
+     "o": [
+      "Gigante roja",
+      "Enana amarilla de tipo G",
+      "Enana blanca",
+      "Estrella de neutrones"
+     ],
+     "c": 2,
+     "e": "Es una estrella de secuencia principal de tipo espectral G2."
+    },
+    {
+     "p": "¿Qué exoplaneta fue el primero hallado alrededor de una estrella parecida al Sol (1995)?",
+     "o": [
+      "Kepler-22b",
+      "51 Pegasi b",
+      "TRAPPIST-1e",
+      "Próxima b"
+     ],
+     "c": 2,
+     "e": "Lo descubrieron Michel Mayor y Didier Queloz; recibieron el Nobel de Física 2019."
+    },
+    {
+     "p": "El método de tránsito detecta exoplanetas porque…",
+     "o": [
+      "Emiten radio",
+      "Bajan un poco el brillo de su estrella al pasar delante",
+      "Reflejan rayos X",
+      "Cambian el color del cielo"
+     ],
+     "c": 2,
+     "e": "La caída de brillo revela el tamaño del planeta y su periodo."
+    },
+    {
+     "p": "El corrimiento al rojo de las galaxias lejanas indica que…",
+     "o": [
+      "Se están enfriando",
+      "El universo se expande",
+      "Son más jóvenes",
+      "Giran más rápido"
+     ],
+     "c": 2,
+     "e": "Edwin Hubble mostró en 1929 que las galaxias se alejan más rápido cuanto más lejos están."
+    }
+   ]
+  },
+  {
+   "id": "mexico",
+   "titulo": "México en el espacio",
+   "categoria": "mexico",
+   "nivel": "basico",
+   "minutos": 6,
+   "aprobar": 70,
+   "mezclar": true,
+   "color": "#FF61C7",
+   "descripcion": "Astronautas, satélites, observatorios y la AEM.",
+   "preguntas": [
+    {
+     "p": "¿Quién fue el primer astronauta mexicano?",
+     "o": [
+      "José Hernández",
+      "Rodolfo Neri Vela",
+      "Katya Echazarreta",
+      "Mario Molina"
+     ],
+     "c": 2,
+     "e": "Rodolfo Neri Vela voló en el transbordador Atlantis (STS-61-B) en 1985."
+    },
+    {
+     "p": "¿Qué satélites mexicanos se lanzaron en 1985?",
+     "o": [
+      "Mexsat",
+      "Morelos I y II",
+      "Solidaridad",
+      "Satmex 5"
+     ],
+     "c": 2,
+     "e": "El Morelos II viajó en la misma misión que Rodolfo Neri Vela."
+    },
+    {
+     "p": "¿En qué año se creó la Agencia Espacial Mexicana?",
+     "o": [
+      "1985",
+      "2000",
+      "2010",
+      "2020"
+     ],
+     "c": 3,
+     "e": "La ley que la crea se publicó en 2010."
+    },
+    {
+     "p": "¿Qué fue AztechSat-1?",
+     "o": [
+      "Un cohete mexicano",
+      "El primer CubeSat mexicano desplegado desde la ISS",
+      "Un telescopio en Puebla",
+      "Una sonda a Marte"
+     ],
+     "c": 2,
+     "e": "Desarrollado por la UPAEP con apoyo de la AEM y la NASA, se desplegó desde la ISS en 2020."
+    },
+    {
+     "p": "¿Dónde está el Gran Telescopio Milimétrico Alfonso Serrano?",
+     "o": [
+      "Baja California",
+      "Puebla (volcán Sierra Negra)",
+      "Yucatán",
+      "Chihuahua"
+     ],
+     "c": 2,
+     "e": "Está a más de 4,500 m de altitud en Sierra Negra, Puebla."
+    },
+    {
+     "p": "¿Quién fue la primera mujer nacida en México en viajar al espacio (2022)?",
+     "o": [
+      "Katya Echazarreta",
+      "Ellen Ochoa",
+      "Frida Kahlo",
+      "Sally Ride"
+     ],
+     "c": 1,
+     "e": "Katya Echazarreta, nacida en Guadalajara, voló en junio de 2022."
+    },
+    {
+     "p": "¿Qué cráter de impacto en Yucatán se asocia a la extinción de los dinosaurios?",
+     "o": [
+      "Barringer",
+      "Chicxulub",
+      "Vredefort",
+      "Tycho"
+     ],
+     "c": 2,
+     "e": "El impacto ocurrió hace unos 66 millones de años."
+    },
+    {
+     "p": "¿Dónde está el Observatorio Astronómico Nacional de San Pedro Mártir?",
+     "o": [
+      "Baja California",
+      "Sonora",
+      "Jalisco",
+      "Oaxaca"
+     ],
+     "c": 1,
+     "e": "Se ubica en la sierra de San Pedro Mártir, Baja California, operado por la UNAM."
+    }
+   ]
+  }
+ ],
+ "juegos": [
+  {
+   "id": "cazador",
+   "titulo": "Cazador de respuestas",
+   "tipo": "arcade",
+   "categoria": "mixto",
+   "nivel": "intermedio",
+   "duracion": 0,
+   "color": "#B7FF3C",
+   "descripcion": "Pilota tu nave y destruye el asteroide con la respuesta correcta. Tres vidas, velocidad creciente y combos.",
+   "examenes": [
+    "planetas",
+    "historia",
+    "universo",
+    "mexico"
+   ],
+   "items": []
+  },
+  {
+   "id": "contrarreloj",
+   "titulo": "Contrarreloj espacial",
+   "tipo": "contrarreloj",
+   "categoria": "mixto",
+   "nivel": "intermedio",
+   "duracion": 60,
+   "color": "#49DDF2",
+   "descripcion": "Responde todas las que puedas en 60 segundos. Cada racha multiplica tus puntos.",
+   "examenes": [
+    "planetas",
+    "historia",
+    "orbitas",
+    "universo",
+    "mexico"
+   ],
+   "items": []
+  },
+  {
+   "id": "mito-realidad",
+   "titulo": "¿Mito o realidad?",
+   "tipo": "verdadero-falso",
+   "categoria": "mixto",
+   "nivel": "basico",
+   "duracion": 0,
+   "color": "#FF61C7",
+   "descripcion": "Desliza o toca: ¿la afirmación es verdadera o falsa?",
+   "examenes": [],
+   "items": [
+    {
+     "texto": "En el espacio no hay gravedad; por eso los astronautas flotan.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "En la ISS la gravedad es ~90 % de la de la superficie: flotan porque están en caída libre constante alrededor de la Tierra."
+    },
+    {
+     "texto": "La Gran Muralla China se ve a simple vista desde la Luna.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "Es muy angosta; desde la Luna no se distingue ninguna obra humana a simple vista."
+    },
+    {
+     "texto": "Un día en Venus dura más que un año en Venus.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Rotación de ~243 días contra una órbita de ~225 días."
+    },
+    {
+     "texto": "El Sol es una estrella de tamaño mediano.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Hay estrellas cientos de veces más grandes y muchas más pequeñas."
+    },
+    {
+     "texto": "La Luna tiene una cara oculta que nunca recibe luz del Sol.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "La cara oculta recibe tanta luz como la visible; solo nunca mira hacia la Tierra."
+    },
+    {
+     "texto": "Saturno flotaría en una bañera gigante de agua.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Su densidad media (~0.69 g/cm³) es menor que la del agua."
+    },
+    {
+     "texto": "Las estaciones del año se deben a que la Tierra se acerca y aleja del Sol.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "Se deben a la inclinación del eje terrestre (~23.4°)."
+    },
+    {
+     "texto": "La luz del Sol tarda unos 8 minutos en llegar a la Tierra.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Unos 8 minutos y 20 segundos en promedio."
+    },
+    {
+     "texto": "Mercurio es el planeta más caliente porque es el más cercano al Sol.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "El más caliente es Venus por su efecto invernadero."
+    },
+    {
+     "texto": "En Marte hay montañas más altas que el Everest.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Olympus Mons mide unos 22 km sobre su base."
+    },
+    {
+     "texto": "Los satélites geoestacionarios están quietos en el espacio.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "Se mueven a ~3 km/s; parecen fijos porque giran al mismo ritmo que la Tierra."
+    },
+    {
+     "texto": "Neptuno se descubrió con matemáticas antes de verlo con telescopio.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Le Verrier predijo su posición por las perturbaciones en la órbita de Urano (1846)."
+    },
+    {
+     "texto": "Un CubeSat 3U mide aproximadamente 10 × 10 × 30 cm.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": true,
+     "pistas": [],
+     "explicacion": "Tres unidades de 10 cm apiladas."
+    },
+    {
+     "texto": "Los agujeros negros “succionan” todo lo que hay en la galaxia.",
+     "respuesta": "",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": "Lejos de ellos, su gravedad es como la de cualquier objeto de la misma masa."
+    }
+   ]
+  },
+  {
+   "id": "linea-tiempo",
+   "titulo": "Línea del tiempo espacial",
+   "tipo": "ordenar",
+   "categoria": "historia",
+   "nivel": "intermedio",
+   "duracion": 0,
+   "color": "#FFB454",
+   "descripcion": "Ordena los hitos del más antiguo al más reciente.",
+   "orden": "ascendente",
+   "unidad": "",
+   "examenes": [],
+   "items": [
+    {
+     "texto": "Sputnik 1, primer satélite",
+     "respuesta": "",
+     "valor": 1957,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Gagarin, primer humano en órbita",
+     "respuesta": "",
+     "valor": 1961,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Apolo 11 llega a la Luna",
+     "respuesta": "",
+     "valor": 1969,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Lanzamiento de las Voyager",
+     "respuesta": "",
+     "valor": 1977,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Rodolfo Neri Vela vuela al espacio",
+     "respuesta": "",
+     "valor": 1985,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Lanzamiento del Hubble",
+     "respuesta": "",
+     "valor": 1990,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Tripulación permanente en la ISS",
+     "respuesta": "",
+     "valor": 2000,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "New Horizons sobrevuela Plutón",
+     "respuesta": "",
+     "valor": 2015,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Lanzamiento del James Webb",
+     "respuesta": "",
+     "valor": 2021,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Artemis II rodea la Luna",
+     "respuesta": "",
+     "valor": 2026,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    }
+   ]
+  },
+  {
+   "id": "tamanos",
+   "titulo": "Planetas por tamaño",
+   "tipo": "ordenar",
+   "categoria": "planetas",
+   "nivel": "basico",
+   "duracion": 0,
+   "color": "#B7FF3C",
+   "descripcion": "Ordena los planetas del más grande al más pequeño (diámetro ecuatorial).",
+   "orden": "descendente",
+   "unidad": "km",
+   "examenes": [],
+   "items": [
+    {
+     "texto": "Júpiter",
+     "respuesta": "",
+     "valor": 142984,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Saturno",
+     "respuesta": "",
+     "valor": 120536,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Urano",
+     "respuesta": "",
+     "valor": 51118,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Neptuno",
+     "respuesta": "",
+     "valor": 49528,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Tierra",
+     "respuesta": "",
+     "valor": 12756,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Venus",
+     "respuesta": "",
+     "valor": 12104,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Marte",
+     "respuesta": "",
+     "valor": 6792,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Mercurio",
+     "respuesta": "",
+     "valor": 4879,
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    }
+   ]
+  },
+  {
+   "id": "memorama",
+   "titulo": "Memorama de misiones",
+   "tipo": "parejas",
+   "categoria": "misiones",
+   "nivel": "basico",
+   "duracion": 0,
+   "color": "#B79BFF",
+   "descripcion": "Encuentra cada misión con su destino. Menos movimientos = más puntos.",
+   "examenes": [],
+   "items": [
+    {
+     "texto": "Perseverance",
+     "respuesta": "Marte",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Juno",
+     "respuesta": "Júpiter",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "New Horizons",
+     "respuesta": "Plutón",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "BepiColombo",
+     "respuesta": "Mercurio",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Cassini",
+     "respuesta": "Saturno",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Apolo 11",
+     "respuesta": "La Luna",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "Hera",
+     "respuesta": "Asteroide Didymos",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    },
+    {
+     "texto": "James Webb",
+     "respuesta": "Punto L2",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [],
+     "explicacion": ""
+    }
+   ]
+  },
+  {
+   "id": "quien-soy",
+   "titulo": "¿Quién soy? Mundos del Sistema Solar",
+   "tipo": "quien-soy",
+   "categoria": "planetas",
+   "nivel": "intermedio",
+   "duracion": 0,
+   "color": "#49DDF2",
+   "descripcion": "Adivina el mundo con la menor cantidad de pistas posible.",
+   "examenes": [],
+   "items": [
+    {
+     "texto": "",
+     "respuesta": "Júpiter",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Tengo una tormenta más grande que la Tierra.",
+      "Mi luna Ganímedes es la mayor del Sistema Solar.",
+      "Soy el planeta más grande."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Saturno",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Flotaría en el agua.",
+      "Cassini me estudió 13 años.",
+      "Mis anillos son de hielo."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Marte",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Tengo el volcán más alto conocido.",
+      "Mis lunas son Fobos y Deimos.",
+      "Me llaman el planeta rojo."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Venus",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Mi día es más largo que mi año.",
+      "Giro al revés que la mayoría.",
+      "Soy el planeta más caliente."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Urano",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Me descubrió William Herschel en 1781.",
+      "Giro casi acostado.",
+      "Soy un gigante de hielo verde azulado."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Neptuno",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Me predijeron con matemáticas.",
+      "Tengo los vientos más rápidos medidos.",
+      "Soy el planeta más lejano del Sol."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Mercurio",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Casi no tengo atmósfera.",
+      "BepiColombo viene a estudiarme.",
+      "Soy el planeta más pequeño y cercano al Sol."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Titán",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Tengo lagos, pero no de agua.",
+      "Huygens aterrizó en mí en 2005.",
+      "Soy la luna más grande de Saturno."
+     ],
+     "explicacion": ""
+    },
+    {
+     "texto": "",
+     "respuesta": "Europa",
+     "valor": "",
+     "verdadero": false,
+     "pistas": [
+      "Bajo mi hielo habría un océano.",
+      "Europa Clipper viene en camino.",
+      "Soy una luna de Júpiter con nombre de continente."
+     ],
+     "explicacion": ""
+    }
+   ]
   }
  ],
  "proyectos": [
