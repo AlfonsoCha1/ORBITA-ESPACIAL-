@@ -59,6 +59,10 @@ export function createApi(root, env = process.env) {
   };
   const setCookie = (req, val, maxAge) => `orbita_admin=${val}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${maxAge}${isHttps(req) ? '; Secure' : ''}`;
 
+  // ---------- CORS solo para el frontend propio y solo en rutas públicas ----------
+  const FRONT = String(env.FRONTEND_ORIGIN || '').split(',').map((s) => s.trim().replace(/\/+$/, '')).filter(Boolean);
+  const isPublicRoute = (a, b) => a === 'health' || a === 'tle' || a === 'planet' || (a === 'content' && !b);
+
   // ---------- Caches externas ----------
   const tleCache = new Map();
 
@@ -66,6 +70,12 @@ export function createApi(root, env = process.env) {
     const url = new URL(req.url, 'http://x'); const parts = url.pathname.replace(/^\/+/, '').split('/').filter(Boolean); // ['api', ...]
     if (parts[0] !== 'api') return send(res, 404, { error: 'No encontrado' });
     const [, a, b, c] = parts.map(decodeURIComponent);
+    const origin = req.headers.origin;
+    if (origin && FRONT.includes(origin) && isPublicRoute(a, b)) { res.setHeader('Access-Control-Allow-Origin', origin); res.setHeader('Vary', 'Origin'); }
+    if (req.method === 'OPTIONS') {
+      if (!(origin && FRONT.includes(origin) && isPublicRoute(a, b))) return send(res, 403, { error: 'Origen no permitido' });
+      res.writeHead(204, { 'Access-Control-Allow-Methods': 'GET, POST', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '600', Vary: 'Origin' }); return res.end();
+    }
     try {
       if (a === 'health') return send(res, 200, { ok: true, modo: storage.modo });
       // ----- Contenido público -----
@@ -75,7 +85,7 @@ export function createApi(root, env = process.env) {
       // ----- Autenticación -----
       if (a === 'auth' && b === 'me') {
         const s = session(req); const local = !hosted;
-        return send(res, 200, { autenticado: !!s, configurado: pwConfigured(), puedeConfigurar: !pwConfigured() && local && ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(ip(req)), almacenamiento: { modo: storage.modo, efimero: storage.efimero, readonly: storage.readonly, repo: storage.repo }, planet: !!env.PLANET_API_KEY });
+        return send(res, 200, { autenticado: !!s, configurado: pwConfigured(), puedeConfigurar: !pwConfigured() && local && ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(ip(req)), almacenamiento: { modo: storage.modo, efimero: storage.efimero, readonly: storage.readonly, repo: storage.repo }, planet: !!env.PLANET_API_KEY, sitioPublico: FRONT[0] || '' });
       }
       if (a === 'auth' && b === 'setup' && req.method === 'POST') {
         if (pwConfigured()) return send(res, 409, { error: 'La contraseña ya está configurada' });

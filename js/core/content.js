@@ -1,5 +1,10 @@
 // Carga el contenido: primero desde el backend (api/content), si no existe, desde data/content.json.
+// En el frontend estático (Render Static Site) la API vive en otro dominio: <meta name="orbita-api" content="https://…/">.
 let DATA = null;
+const META_API = (typeof document !== 'undefined' && document.querySelector('meta[name="orbita-api"]')?.content) || '';
+export const API_BASE = META_API ? META_API.replace(/\/?$/, '/') : '';
+export const remoteApi = !!API_BASE;
+export const apiUrl = (p) => API_BASE + 'api/' + p;
 let SOURCE = 'estático';
 
 async function tryFetch(url, ms) {
@@ -10,6 +15,13 @@ async function tryFetch(url, ms) {
 
 export async function loadContent() {
   if (DATA) return DATA;
+  if (remoteApi) {
+    // Frontend siempre encendido: contenido publicado (se actualiza con cada guardado del panel vía GitHub)
+    // y, en segundo plano, se "despierta" el backend para que ISS en vivo y Planet respondan rápido.
+    fetch(apiUrl('health'), { cache: 'no-store', mode: 'cors' }).catch(() => {});
+    DATA = await tryFetch('data/content.json', 15000); SOURCE = 'publicado';
+    return DATA;
+  }
   try { DATA = await tryFetch('api/content', 2500); SOURCE = 'servidor'; }
   catch { DATA = await tryFetch('data/content.json', 15000); SOURCE = 'estático'; }
   return DATA;

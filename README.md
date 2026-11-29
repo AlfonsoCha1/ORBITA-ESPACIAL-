@@ -98,7 +98,18 @@ npm run reset:content  # regenera el contenido inicial desde scripts/seed (¡sob
 
 ## Publicarlo en internet
 
-### Opción A — Render (recomendada: sitio + panel)
+### Arquitectura recomendada en Render (gratis y sin esperas)
+
+| Parte | Tipo en Render | ¿Se duerme? | Para qué |
+|---|---|---|---|
+| **Frontend** | Static Site (CDN) | **Nunca** | El sitio que ven todos. Se construye con `node scripts/build-static.mjs`. |
+| **Backend** | Web Service (Node) | Sí, tras 15 min sin uso (plan gratis) | Panel de administración y API (ISS en vivo, Planet). El frontend lo "despierta" en segundo plano al abrirse. |
+
+Variables: el Static Site usa `ORBITA_API_URL` (URL del backend) y el backend usa `FRONTEND_ORIGIN` (URL del frontend, para permitir CORS solo en rutas públicas). Con `GITHUB_TOKEN` en el backend, cada guardado del panel es un commit y el frontend se vuelve a publicar solo en 1–2 minutos.
+
+> ¿Por qué no mantener despierto el backend gratis con "pings"? Render da **750 horas gratis al mes por workspace, compartidas** entre todos tus servicios gratuitos; un servicio despierto 24/7 consume ~744 h y, al agotarse, Render suspende **todos** los servicios gratis hasta el mes siguiente. Si quieres el backend siempre encendido, cambia su instancia a *Starter* (de pago).
+
+### Opción A — Render (sitio + panel)
 
 1. En <https://render.com> elige **New → Blueprint** y conecta este repositorio (usa `render.yaml`).
 2. Cuando te lo pida, define las variables de entorno:

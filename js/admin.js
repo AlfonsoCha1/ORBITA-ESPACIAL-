@@ -3,6 +3,7 @@ import { $, $$, esc, toast, modal, download } from './core/util.js';
 
 const root = $('#adm');
 let ME = null, SCHEMA = null, DATA = null, VERSION = null, dirty = false;
+const site = () => (ME?.sitioPublico ? ME.sitioPublico.replace(/\/?$/, '/') : './');
 
 async function api(path, opt = {}) {
   const r = await fetch('api/' + path, { credentials: 'same-origin', ...opt, headers: { 'X-Orbita-Admin': '1', ...(opt.body ? { 'Content-Type': 'application/json' } : {}), ...(opt.headers || {}) } });
@@ -44,7 +45,7 @@ function shell() {
   const st = ME.almacenamiento;
   root.innerHTML = `<div class="adm" id="admw"><aside class="adm-side"><div class="brand"><b>ÓRBITA</b><span>Panel de administración</span></div>
     <a href="#/" data-nav="">Resumen</a><h4>Contenido</h4>${Object.entries(SCHEMA).map(([k, s]) => `<a href="#/c/${k}" data-nav="c/${k}"><span>${s.icono || ''} ${esc(s.titulo)}</span><small>${(DATA[k] || []).length}</small></a>`).join('')}
-    <h4>Herramientas</h4><a href="#/historial" data-nav="historial">Historial y restauración</a><a href="#/respaldo" data-nav="respaldo">Respaldo e importación</a><a href="#/cuenta" data-nav="cuenta">Cuenta y seguridad</a><a href="./" target="_blank">Ver el sitio ↗</a><button class="lnk" id="out">Cerrar sesión</button></aside>
+    <h4>Herramientas</h4><a href="#/historial" data-nav="historial">Historial y restauración</a><a href="#/respaldo" data-nav="respaldo">Respaldo e importación</a><a href="#/cuenta" data-nav="cuenta">Cuenta y seguridad</a><a href="${esc(site())}" target="_blank" rel="noopener">Ver el sitio ↗</a><button class="lnk" id="out">Cerrar sesión</button></aside>
     <main class="adm-main"><div class="adm-top"><button class="btn sm adm-burger" id="bg">☰ Menú</button><span class="chip ${st.modo === 'github' ? 'green' : st.readonly ? 'pink' : st.efimero ? 'orange' : 'green'}">Almacenamiento: ${st.modo === 'github' ? 'GitHub (' + esc(st.repo) + ')' : st.readonly ? 'solo lectura' : st.efimero ? 'archivo temporal' : 'archivo local'}</span></div><div id="view"></div></main></div>`;
   $('#out').addEventListener('click', async () => { await api('auth/logout', { method: 'POST' }); location.reload(); });
   $('#bg').addEventListener('click', () => $('#admw').classList.toggle('open'));
@@ -67,10 +68,11 @@ const confirmLeave = () => { if (window.__leaveOK) { window.__leaveOK = false; d
 function resumen(v) {
   const st = ME.almacenamiento;
   v.innerHTML = `<h1>Resumen</h1>
+    ${ME.sitioPublico && st.modo !== 'github' ? `<div class="note" style="margin-bottom:14px"><b>Importante:</b> el sitio público (${esc(ME.sitioPublico)}) se publica desde GitHub. Para que lo que guardes aquí aparezca allá, agrega <code>GITHUB_TOKEN</code> en las variables de entorno de este servidor en Render.</div>` : ''}
     ${st.modo !== 'github' && st.efimero ? `<div class="note" style="margin-bottom:14px"><b>Atención:</b> este servidor guarda en un disco temporal. Los cambios se perderán al reiniciar. Configura <code>GITHUB_TOKEN</code> y <code>GITHUB_REPO</code> para que cada cambio se guarde como commit en tu repositorio.</div>` : ''}
     ${st.readonly ? '<div class="note" style="margin-bottom:14px">Modo solo lectura: configura GITHUB_TOKEN y GITHUB_REPO en Vercel para poder guardar.</div>' : ''}
     <div class="cards">${Object.entries(SCHEMA).map(([k, s]) => `<a class="card link" href="#/c/${k}"><div class="row between"><h3 style="margin:0">${s.icono || ''} ${esc(s.titulo)}</h3><b style="font:800 1.6rem var(--display);color:var(--neon-green)">${(DATA[k] || []).length}</b></div></a>`).join('')}</div>
-    <div class="grid2" style="margin-top:16px"><div class="card"><h3>Cómo funciona</h3><ul class="small"><li>Elige una colección a la izquierda, edita y guarda: el sitio usa los cambios de inmediato.</li><li>Cada guardado crea una versión: puedes volver atrás en "Historial".</li><li>Los textos admiten <code>**negritas**</code> y enlaces <code>[texto](https://…)</code>.</li><li>Las fechas de verificación ayudan a saber qué datos revisar.</li></ul></div>
+    <div class="grid2" style="margin-top:16px"><div class="card"><h3>Cómo funciona</h3><ul class="small"><li>Elige una colección a la izquierda, edita y guarda.${ME.sitioPublico ? ' El sitio público se actualiza solo en 1–2 minutos (cada guardado es un commit en GitHub y Render lo vuelve a publicar).' : ' El sitio usa los cambios de inmediato.'}</li><li>Cada guardado crea una versión: puedes volver atrás en "Historial".</li><li>Los textos admiten <code>**negritas**</code> y enlaces <code>[texto](https://…)</code>.</li><li>Las fechas de verificación ayudan a saber qué datos revisar.</li></ul></div>
     <div class="card"><h3>Integraciones</h3><p class="small">Planet API: <b style="color:${ME.planet ? 'var(--neon-green)' : 'var(--warm-orange)'}">${ME.planet ? 'configurada' : 'sin llave'}</b>${ME.planet ? '' : ' — agrega <code>PLANET_API_KEY</code> en las variables de entorno del servidor.'}</p><p class="small">Las llaves nunca se muestran aquí ni llegan al navegador.</p></div></div>`;
 }
 
@@ -135,7 +137,7 @@ function collect(form, S) {
 function editor(v, col, id) {
   const S = SCHEMA[col]; const it = id ? (DATA[col] || []).find((x) => x.id === id) : null;
   if (id && !it) { v.innerHTML = '<p class="empty">No encontrado.</p>'; return; }
-  const prev = it && PREVIEW[col] ? './' + PREVIEW[col](it.id) : null;
+  const prev = it && PREVIEW[col] ? site() + PREVIEW[col](it.id) : null;
   v.innerHTML = `<a class="small" href="#/c/${col}">← ${esc(S.titulo)}</a><div class="row between gap wrap"><h1 style="margin:8px 0">${it ? esc(label(col, it)) : 'Nuevo elemento'}</h1>${prev ? `<a class="btn sm" href="${esc(prev)}" target="_blank">Ver en el sitio ↗</a>` : ''}</div>
     <form class="adm-form card" id="ef" novalidate>${S.fields.map((f) => fieldHTML(f, it?.[f.k], f.k)).join('')}<div class="err-list" id="errs"></div>
     <div class="sticky-actions"><button class="btn primary" type="submit">${it ? 'Guardar cambios' : 'Crear'}</button><a class="btn" href="#/c/${col}" id="cancel">Cancelar</a></div></form>`;

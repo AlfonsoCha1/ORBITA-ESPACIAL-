@@ -26,3 +26,13 @@ services:
         value: data/content.json
       - key: PLANET_API_KEY
         sync: false
+
+  # Frontend estático: CDN, nunca se duerme. Lee data/content.json del repositorio.
+  - type: web
+    name: orbita-espacial
+    runtime: static
+    buildCommand: node scripts/build-static.mjs
+    staticPublishPath: ./public
+    envVars:
+      - key: ORBITA_API_URL
+        value: https://orbita-laboratorio-espacial.onrender.com

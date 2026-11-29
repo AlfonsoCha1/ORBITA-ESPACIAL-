@@ -1,6 +1,6 @@
 // Misiones: Atlas espacial global (globo 3D, filtros, fichas, línea del tiempo, comparador, ¿quién hace qué?, ISS y basura).
 import { $, $$, esc, fmt, icons, modal, rng, toast, storage } from '../core/util.js';
-import { content, byId, agencyName, REGIONES, TIPOS_AGENCIA, ESTADOS, DESTINOS, TIPOS_MISION } from '../core/content.js';
+import { content, byId, agencyName, apiUrl, REGIONES, TIPOS_AGENCIA, ESTADOS, DESTINOS, TIPOS_MISION } from '../core/content.js';
 import { THREE, createViewer, starfield, webglOK, planetTexture, glowSprite } from '../three/core.js';
 import { createEarth, ll2v, marker, arc } from '../three/earth.js';
 import { solECI, elevSol, R_EARTH } from '../labs/astro.js';
@@ -207,8 +207,8 @@ export async function mount(el, params) {
 
 async function loadTLE() {
   const parse = (txt, fuente) => { const L = txt.trim().split(/\r?\n/).map((s) => s.trim()); const i = L.findIndex((l) => l.startsWith('1 ')); if (i < 0 || !L[i + 1]?.startsWith('2 ')) throw new Error('TLE inválido'); const satrec = SAT.twoline2satrec(L[i], L[i + 1]); const yy = +L[i].slice(18, 20), dd = +L[i].slice(20, 32); const ep = new Date(Date.UTC(yy < 57 ? 2000 + yy : 1900 + yy, 0, 1) + (dd - 1) * 86400000); return { satrec, fuente, epoca: ep.toLocaleString('es-MX', { dateStyle: 'medium', timeStyle: 'short' }) }; };
-  const tries = [['api/tle?catnr=25544', 'el servidor de ÓRBITA (CelesTrak)'], ['https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE', 'CelesTrak']];
-  for (const [u, f] of tries) { try { const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 5000); const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm); if (r.ok) return parse(await r.text(), f); } catch { /* siguiente opción */ } }
+  const tries = [[apiUrl('tle?catnr=25544'), 'el servidor de ÓRBITA (CelesTrak)'], ['https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE', 'CelesTrak']];
+  for (const [u, f] of tries) { try { const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 9000); const r = await fetch(u, { signal: ctl.signal }); clearTimeout(tm); if (r.ok) return parse(await r.text(), f); } catch { /* siguiente opción */ } }
   return { satrec: null };
 }
 

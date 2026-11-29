@@ -1,7 +1,7 @@
 // Tierra desde el espacio: imágenes reales de NASA GIBS con comparador antes/después, casos de México,
 // laboratorios de espectro, resolución, NDVI y búsqueda de escenas de Planet a través del servidor.
 import { $, $$, esc, fmt, icons, md, rng, makeNoise, clamp, copy } from '../core/util.js';
-import { content, byId, DESTINOS } from '../core/content.js';
+import { content, byId, apiUrl, DESTINOS } from '../core/content.js';
 import { complete, addPortfolio } from '../core/store.js';
 import { espectro, clasificador } from '../labs/widgets.js';
 
@@ -195,15 +195,16 @@ r = requests.post(
            "config": {"lte": 0.1}}]}})
 print(len(r.json()["features"]), "escenas")</code></pre><button class="btn sm" id="cp">Copiar</button></div></aside></div>`;
   $('#cp', tv).addEventListener('click', () => copy($('pre', tv).textContent));
-  let ok = false; try { const r = await fetch('api/planet/status', { cache: 'no-store' }); ok = r.ok && (await r.json()).configurado; } catch { ok = false; }
+  $('#pl', tv).innerHTML = '<h3>Búsqueda de escenas</h3><p class="muted small">Conectando con el servidor de ÓRBITA… si estaba en reposo puede tardar hasta un minuto.</p>';
+  let ok = false; try { const r = await fetch(apiUrl('planet/status'), { cache: 'no-store' }); ok = r.ok && (await r.json()).configurado; } catch { ok = false; }
   const pl = $('#pl', tv);
   if (!ok) { pl.innerHTML = `<h3>Búsqueda de escenas</h3><div class="note">El servidor de ÓRBITA no tiene configurada una llave de Planet (o estás viendo la versión estática del sitio). Sigue los pasos de la derecha para activarla. Mientras tanto, usa las imágenes abiertas de NASA en "Comparar imágenes".</div>`; return; }
   pl.innerHTML = `<h3>Buscar escenas PlanetScope</h3><div class="grid2"><label class="field"><span>Área</span><select id="pa" class="input">${c.casosTierra.map((k) => `<option value="${k.id}">${esc(k.titulo)}</option>`).join('')}</select></label><label class="field"><span>Nubosidad máxima</span><select id="pc" class="input"><option value="0.1">10 %</option><option value="0.3">30 %</option><option value="0.6">60 %</option></select></label>
     <label class="field"><span>Desde</span><input id="pd1" type="date" class="input" value="2024-04-01"></label><label class="field"><span>Hasta</span><input id="pd2" type="date" class="input" value="2024-04-30"></label></div><button class="btn primary" id="pgo">Buscar</button><div id="pres" style="margin-top:12px"></div>`;
   $('#pgo', tv).addEventListener('click', async () => {
     const k = byId('casosTierra', $('#pa', tv).value); const out = $('#pres', tv); out.innerHTML = '<p class="muted">Buscando…</p>';
-    try { const r = await fetch('api/planet/search', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ bbox: k.bbox, desde: $('#pd1', tv).value, hasta: $('#pd2', tv).value, nubes: +$('#pc', tv).value }) }); const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status);
-      out.innerHTML = j.escenas.length ? `<p class="small muted">${j.escenas.length} escenas (máximo 24).</p><div class="pf-grid">${j.escenas.map((s) => `<div class="card flat"><img src="api/planet/thumb/${encodeURIComponent(s.tipo)}/${encodeURIComponent(s.id)}" alt="Vista previa ${esc(s.id)}" loading="lazy" style="width:100%;border-radius:8px;background:#0b1530;aspect-ratio:1;object-fit:cover"><p class="small" style="margin:8px 0 0"><b>${esc(s.fecha.slice(0, 16).replace('T', ' '))} UTC</b><br>Nubes: ${fmt(s.nubes * 100, 0)} % · Satélite ${esc(s.satelite || '—')}<br><span class="muted">${esc(s.id)}</span></p></div>`).join('')}</div>` : '<p class="muted">Sin escenas con esos filtros.</p>';
+    try { const r = await fetch(apiUrl('planet/search'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ bbox: k.bbox, desde: $('#pd1', tv).value, hasta: $('#pd2', tv).value, nubes: +$('#pc', tv).value }) }); const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status);
+      out.innerHTML = j.escenas.length ? `<p class="small muted">${j.escenas.length} escenas (máximo 24).</p><div class="pf-grid">${j.escenas.map((s) => `<div class="card flat"><img src="${apiUrl('planet/thumb/')}${encodeURIComponent(s.tipo)}/${encodeURIComponent(s.id)}" alt="Vista previa ${esc(s.id)}" loading="lazy" style="width:100%;border-radius:8px;background:#0b1530;aspect-ratio:1;object-fit:cover"><p class="small" style="margin:8px 0 0"><b>${esc(s.fecha.slice(0, 16).replace('T', ' '))} UTC</b><br>Nubes: ${fmt(s.nubes * 100, 0)} % · Satélite ${esc(s.satelite || '—')}<br><span class="muted">${esc(s.id)}</span></p></div>`).join('')}</div>` : '<p class="muted">Sin escenas con esos filtros.</p>';
     } catch (e) { out.innerHTML = `<p class="note">No se pudo consultar Planet: ${esc(e.message)}</p>`; }
   });
 }
