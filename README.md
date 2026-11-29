@@ -2,6 +2,8 @@
 
 > **Un regalo para mi hermano Jorge Antonio Chavarín Montoya — de Alfonso Chavarín.**
 
+**🌐 Sitio:** https://orbita-laboratorio-espacial.vercel.app · **🛠 Panel:** https://orbita-laboratorio-espacial.onrender.com/admin.html
+
 ÓRBITA es una plataforma web educativa **3D y 2D** para explorar el universo, entender la Tierra desde el espacio y diseñar misiones: satélites, CubeSats, rovers, órbitas, control de actitud, telescopios y agujeros negros. Todo en español, con datos verificados en fuentes oficiales (con fecha de verificación) y un **panel de administración** para agregar, editar y eliminar contenido **sin tocar el código**.
 
 No es una demo: los laboratorios calculan física real (órbitas, Kepler, Hohmann, Tsiolkovsky, presupuestos de enlace, PID, filtro de Kalman, geodésicas de luz alrededor de un agujero negro), la Tierra 3D muestra el día y la noche **en tiempo real**, y la ISS se calcula con elementos orbitales (TLE) reales de CelesTrak.
@@ -35,6 +37,7 @@ No es una demo: los laboratorios calculan física real (órbitas, Kepler, Hohman
 - **Glosario** de 45 términos, **44 misiones**, **28 agencias y organizaciones**, **16 hitos históricos**, **47 fuentes** ordenadas.
 - **Progreso, XP y rangos** (Cadete → Comandante de misión), portafolio y bitácora de ingeniería guardados en el navegador, con exportación/importación en JSON.
 - **Búsqueda global** (Ctrl + K) en planetas, lunas, misiones, agencias, lecciones, glosario, proyectos y fuentes.
+- **Efectos visuales**: cosmos animado con paralaje, estrellas fugaces, salto warp entre secciones, estela de polvo estelar con el cursor, tarjetas con inclinación 3D, apariciones al hacer scroll, cohete que despega, astronauta flotante, cinta de datos en vivo y contadores animados (se pueden apagar desde el perfil y respetan *reducir movimiento*).
 - **Diseño responsivo** (computadora, tableta y celular), modo de movimiento reducido y navegación con teclado.
 
 ## Secciones del sitio
@@ -102,7 +105,7 @@ npm run reset:content  # regenera el contenido inicial desde scripts/seed (¡sob
 
 | Parte | Tipo en Render | ¿Se duerme? | Para qué |
 |---|---|---|---|
-| **Frontend** | Static Site (CDN) | **Nunca** | El sitio que ven todos. Se construye con `node scripts/build-static.mjs`. |
+| **Frontend** | Vercel (o Render Static Site) | **Nunca** | El sitio que ven todos. Se construye con `node scripts/build-static.mjs` (salida `public/`, variable `ORBITA_API_URL`). |
 | **Backend** | Web Service (Node) | Sí, tras 15 min sin uso (plan gratis) | Panel de administración y API (ISS en vivo, Planet). El frontend lo "despierta" en segundo plano al abrirse. |
 
 Variables: el Static Site usa `ORBITA_API_URL` (URL del backend) y el backend usa `FRONTEND_ORIGIN` (URL del frontend, para permitir CORS solo en rutas públicas). Con `GITHUB_TOKEN` en el backend, cada guardado del panel es un commit y el frontend se vuelve a publicar solo en 1–2 minutos.
