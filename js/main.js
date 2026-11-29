@@ -3,6 +3,7 @@ import { $, $$, esc, icons, modal, toast, download, storage, debounce } from './
 import { loadContent, content, contentSource, sitio } from './core/content.js';
 import { state, setPerfil, rango, exportAll, importAll, resetAll, subscribe } from './core/store.js';
 import { playIntro } from './core/intro.js';
+import { initFX, afterRoute, warp, setFx, fxEnabled } from './core/fx.js';
 
 const ROUTES = {
   inicio: () => import('./pages/home.js'),
@@ -40,6 +41,7 @@ async function render() {
   const app = $('#app');
   if (current === route && cleanup?.update) { cleanup.update(params); return; }
   try { cleanup?.(); } catch (e) { console.warn(e); }
+  if (current && current !== route) warp(1.2);
   cleanup = null; current = route;
   app.innerHTML = '<div class="boot"><div class="boot-ring"></div><p>Cargando…</p></div>';
   $$('#top [data-route]').forEach((a) => a.classList.toggle('on', a.dataset.route === route));
@@ -58,6 +60,7 @@ async function render() {
   window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   document.title = (route === 'inicio' ? '' : ($('#app h1')?.textContent?.trim() + ' · ')) + 'ÓRBITA — Laboratorio espacial';
   $('#app').focus({ preventScroll: true });
+  afterRoute();
 }
 
 function header() {
@@ -180,12 +183,13 @@ function openPerfil() {
     <div class="rank"><div><small>Rango</small><b>${esc(r.nombre)}</b></div><div><small>Experiencia</small><b>${r.xp} XP</b></div><div class="grow"><div class="meter"><i style="width:${Math.round(r.pct * 100)}%"></i></div><small>${r.siguiente ? `${r.falta} XP para ${esc(r.siguiente)}` : 'Rango máximo'}</small></div></div>
     ${perfilForm(p)}
     <hr><h3>Tus datos</h3><p class="muted small">Progreso, portafolio y bitácora viven en este navegador. Respáldalos para no perderlos.</p>
-    <div class="row gap wrap"><button class="btn" data-a="exp">Exportar respaldo (JSON)</button><label class="btn">Importar respaldo<input type="file" accept="application/json" hidden data-a="imp"></label><button class="btn" data-a="intro">Ver la intro otra vez</button><button class="btn danger" data-a="reset">Borrar todo</button></div>`, { title: 'Perfil y ajustes', wide: true });
+    <div class="row gap wrap"><button class="btn" data-a="exp">Exportar respaldo (JSON)</button><label class="btn">Importar respaldo<input type="file" accept="application/json" hidden data-a="imp"></label><button class="btn" data-a="intro">Ver la intro otra vez</button><button class="btn" data-a="fx">Efectos visuales: ${fxEnabled() ? 'activados ✨' : 'desactivados'}</button><button class="btn danger" data-a="reset">Borrar todo</button></div>`, { title: 'Perfil y ajustes', wide: true });
   bindPerfil(m);
   m.el.addEventListener('click', (e) => {
     const a = e.target.closest('[data-a]')?.dataset.a;
     if (a === 'exp') download(`orbita-respaldo-${new Date().toISOString().slice(0, 10)}.json`, exportAll(), 'application/json');
     if (a === 'intro') { m.close(); playIntro(sitio(), { force: true }); }
+    if (a === 'fx') { setFx(!fxEnabled()); e.target.textContent = 'Efectos visuales: ' + (fxEnabled() ? 'activados ✨' : 'desactivados'); }
     if (a === 'reset') { if (m.el.querySelector('[data-a=reset]').dataset.sure) { resetAll(); m.close(); toast('Datos borrados'); render(); } else { e.target.textContent = '¿Seguro? Toca otra vez'; e.target.dataset.sure = 1; } }
   });
   $('[data-a=imp]', m.el).addEventListener('change', async (e) => {
@@ -205,6 +209,7 @@ function footer() {
 }
 
 async function boot() {
+  initFX();
   header();
   try { await loadContent(); }
   catch (e) { $('#app').innerHTML = `<section class="wrap"><div class="card error"><h2>No se pudo cargar el contenido</h2><p>Abre el sitio desde un servidor (por ejemplo <code>npm start</code>) en lugar de abrir el archivo directamente.</p></div></section>`; return; }

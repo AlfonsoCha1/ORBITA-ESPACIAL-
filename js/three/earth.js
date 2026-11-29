@@ -54,10 +54,11 @@ export function createEarth(renderer, { radius = 1, mode = 'real', clouds = true
         vec3 N=normalize(vN); vec3 V=normalize(cameraPosition-vW); float d=dot(N,normalize(sunDir));
         float dayMix=smoothstep(-0.14,0.2,d);
         vec3 day=texture2D(dayTex,vUv).rgb; vec3 mk=texture2D(maskTex,vUv).rgb; float land=mk.r;
+        float ln=fbm(normalize(vO)*11.0)*0.6+fbm(normalize(vO)*29.0)*0.4; day*=mix(1.0,0.72+0.56*ln,land*0.9); day=mix(day,day*vec3(0.92,1.05,0.95),land*smoothstep(0.55,0.7,ln));
         vec3 q=normalize(vO)*2.4; q.x+=time*0.006;
         float c=fbm(q*1.6+vec3(0.0,0.0,time*0.004)); float c2=fbm(q*5.0-vec3(time*0.01));
         float cl=smoothstep(0.52,0.78,c*0.75+c2*0.35)*cloudAmt;
-        vec3 lit=day*(0.06+1.15*max(d,0.0))*dayAmt;
+        vec3 lit=pow(day,vec3(0.8))*(0.1+1.85*pow(max(d,0.0),0.8))*dayAmt;
         vec3 R=reflect(-normalize(sunDir),N); float sp=pow(max(dot(R,V),0.0),38.0)*(1.0-land)*0.55*dayMix;
         lit+=vec3(1.0,0.95,0.85)*sp;
         lit=mix(lit,vec3(0.95,0.97,1.0)*(0.05+1.05*max(d,0.0)),cl*0.92);

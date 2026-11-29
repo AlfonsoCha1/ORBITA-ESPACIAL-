@@ -6,6 +6,12 @@ import { routeProgress } from './aprender.js';
 import { THREE, createViewer, starfield, nebulaSphere, makePlanet, webglOK, planetTexture } from '../three/core.js';
 import { createEarth, ll2v, orbitLine } from '../three/earth.js';
 import { satellite } from '../three/models.js';
+import { launch } from '../core/fx.js';
+import { distanciaTierra, tiempoLuzMin, faseLunar } from '../labs/astro.js';
+
+const words = (t, i0 = 0) => String(t).split(/\s+/).filter(Boolean).map((w, i) => `<span class="w" style="--i:${i0 + i}">${esc(w)}</span>`).join(' ');
+const ASTRONAUT = `<svg viewBox="0 0 120 150" aria-hidden="true"><defs><radialGradient id="vz" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#B79BFF"/><stop offset=".45" stop-color="#3a2a7a"/><stop offset="1" stop-color="#0b0720"/></radialGradient><linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#d9d3f0"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#a89fc9"/></linearGradient></defs><path d="M60 118 C 40 140, 10 140, -20 150" fill="none" stroke="#49DDF2" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/><rect x="30" y="62" width="60" height="34" rx="10" fill="#8d84b4"/><rect x="34" y="56" width="52" height="58" rx="20" fill="url(#st)"/><rect x="48" y="74" width="24" height="16" rx="4" fill="#2B214A"/><circle cx="54" cy="82" r="2.4" fill="#B7FF3C"/><circle cx="62" cy="82" r="2.4" fill="#FF61C7"/><circle cx="68" cy="82" r="1.6" fill="#49DDF2"/><path d="M36 66 C 18 70, 14 86, 20 98" stroke="url(#st)" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M84 66 C 102 62, 108 48, 104 36" stroke="url(#st)" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M46 110 L 40 136" stroke="url(#st)" stroke-width="14" stroke-linecap="round"/><path d="M74 110 L 84 134" stroke="url(#st)" stroke-width="14" stroke-linecap="round"/><circle cx="60" cy="36" r="28" fill="url(#st)"/><ellipse cx="60" cy="38" rx="20" ry="17" fill="url(#vz)"/><path d="M47 30 q6 -8 16 -6" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".75"/><rect x="86" y="30" width="4" height="14" rx="2" fill="#cfc8e8"/><circle cx="88" cy="28" r="3" fill="#B7FF3C" class="blink"/></svg>`;
+const TYPER = ['diseñar un CubeSat en 3D', 'manejar un rover con el retardo de Marte', 'asomarte a un agujero negro', 'rastrear la ISS en vivo', 'comparar huracanes desde el espacio', 'calcular una transferencia de Hohmann', 'ver la Tierra de día y de noche ahora mismo'];
 
 export async function mount(el) {
   const s = sitio(); const c = content(); const p = state().perfil;
@@ -17,15 +23,19 @@ export async function mount(el) {
     <div class="hero-live" title="La iluminación del globo se calcula con la posición real del Sol">Tierra en tiempo real · día y noche a las <b>${hora}</b></div>
     <div class="wrap"><div class="hero-copy">
       ${p.alias ? `<p class="muted">Hola, ${esc(p.alias)}.</p>` : ''}
-      <h1>${esc(s.heroTitulo1 || 'Del aula al')} <em>${esc(s.heroTitulo2 || 'espacio')}</em></h1>
+      <h1>${words(s.heroTitulo1 || 'Del aula al')} <em class="glow-text">${esc(s.heroTitulo2 || 'espacio')}</em></h1>
       <div class="rule"></div>
       <p class="sub">${esc(s.heroSubtitulo || '')}</p>
+      <p class="typer" aria-live="off">Hoy puedes <span class="tw"></span><i class="caret"></i></p>
       <div class="ctas">
-        <a class="btn primary" href="${esc(prog.next.href)}">Comenzar misión ${icons.arrow}</a>
+        <a class="btn primary" data-launch href="${esc(prog.next.href)}">Comenzar misión ${icons.arrow}</a>
         <a class="btn outline" href="#/misiones">${icons.map} Ver el atlas espacial</a>
       </div>
     </div></div>
+    <div class="astro-float" aria-hidden="true">${ASTRONAUT}</div>
+    <div class="hero-scroll" aria-hidden="true"><span></span></div>
   </section>
+  <section class="ticker" aria-label="Datos del espacio en vivo"><div class="ticker-track" id="tick"></div></section>
   <section class="wrap progress-strip">
     <div class="pstrip">
       <span class="icon">${icons.cap}</span><b>Mi progreso de aprendizaje</b>
@@ -38,6 +48,15 @@ export async function mount(el) {
       <a class="fcard" href="#/misiones"><canvas data-art="misiones"></canvas><span class="lbl"><i>${icons.globe}</i>Misiones globales<span class="go">${icons.arrow}</span></span></a>
       <a class="fcard" href="#/ingenieria"><canvas data-art="ingenieria"></canvas><span class="lbl"><i>${icons.gear}</i>Ingeniería espacial<span class="go">${icons.arrow}</span></span></a>
       <a class="fcard" href="#/tierra"><canvas data-art="tierra"></canvas><span class="lbl"><i>${icons.layers}</i>Tierra desde el espacio<span class="go">${icons.arrow}</span></span></a>
+    </div>
+  </section>
+  <section class="wrap band">
+    <div class="stats-row">
+      <div class="stat"><b data-count="${(c.misiones || []).length}">0</b><span>misiones en el atlas</span></div>
+      <div class="stat"><b data-count="${(c.agencias || []).length}">0</b><span>agencias y organizaciones</span></div>
+      <div class="stat"><b data-count="${(c.lecciones || []).length + (c.relampago || []).length}">0</b><span>lecciones y misiones relámpago</span></div>
+      <div class="stat"><b data-count="6000" data-suffix="+">0</b><span>exoplanetas confirmados</span></div>
+      <div class="stat"><b data-count="${(c.fuentes || []).length}">0</b><span>fuentes verificadas</span></div>
     </div>
   </section>
   <section class="wrap band">
@@ -77,6 +96,34 @@ export async function mount(el) {
   const t0 = Date.UTC(2026, 10, 18, 10, 16, 7);
   const vg = () => { const d = (Date.now() - t0) / 86400000; const n = $('#vgDays', el); if (n) n.textContent = d >= 0 ? `${Math.floor(d)} d ${Math.floor((d % 1) * 24)} h` : 'pronto'; };
   vg(); const vgI = setInterval(vg, 60000);
+  // ---- Cinta de datos en vivo ----
+  const opened = Date.now(); const LD = 299792.458 * 86400; const luna = faseLunar(); const marte = tiempoLuzMin(distanciaTierra('marte'));
+  const items = [
+    ['🛰', 'Voyager 1 está a ≈', '<b data-live="vg"></b> km de la Tierra'],
+    ['🌍', 'Desde que abriste ÓRBITA la Tierra recorrió', '<b data-live="tierra"></b> km alrededor del Sol'],
+    ['🔴', 'La luz de Marte tarda hoy', `<b>${marte.toFixed(1)} min</b> en llegar`],
+    ['🌙', 'La Luna hoy:', `<b>${esc(luna.nombre)} · ${Math.round(luna.ilum * 100)} %</b>`],
+    ['🚀', 'La ISS viaja a', '<b>≈ 27,600 km/h</b>: una vuelta cada ~92 min'],
+    ['✨', 'Exoplanetas confirmados:', '<b>más de 6,000</b> (NASA)'],
+    ['☀️', 'La luz del Sol tarda', '<b>8 min 20 s</b> en llegar a ti'],
+    ['🕳', 'Sagitario A*, el agujero negro de nuestra galaxia, tiene', '<b>≈ 4 millones</b> de masas solares'],
+  ].map(([ic, a, b]) => `<span class="ticker-item"><i>${ic}</i>${a} ${b}</span>`).join('');
+  $('#tick', el).innerHTML = items + items;
+  const live = () => {
+    const now = Date.now(); const vgKm = LD + ((now - t0) / 1000) * 16.9; const tKm = ((now - opened) / 1000) * 29.78;
+    el.querySelectorAll('[data-live="vg"]').forEach((n) => (n.textContent = Math.round(vgKm).toLocaleString('es-MX')));
+    el.querySelectorAll('[data-live="tierra"]').forEach((n) => (n.textContent = Math.round(tKm).toLocaleString('es-MX')));
+  };
+  live(); const liveI = setInterval(live, 120);
+  // ---- Máquina de escribir ----
+  const tw = $('.tw', el); let ti = 0, ci = 0, del = false, twT = 0;
+  const type = () => { const w = TYPER[ti % TYPER.length]; if (!tw) return; if (reducedMotion()) { tw.textContent = w; return; }
+    ci += del ? -1 : 1; tw.textContent = w.slice(0, ci);
+    let d = del ? 28 : 55 + Math.random() * 40; if (!del && ci >= w.length) { del = true; d = 1900; } else if (del && ci <= 0) { del = false; ti++; d = 350; }
+    twT = setTimeout(type, d); };
+  twT = setTimeout(type, 1400);
+  // ---- Despegue del cohete ----
+  el.querySelector('[data-launch]')?.addEventListener('click', (e) => { e.preventDefault(); launch(e.currentTarget, e.currentTarget.getAttribute('href')); });
   drawCards(el);
 
   let viewer = null;
@@ -124,7 +171,7 @@ export async function mount(el) {
     });
     viewer.ro = ro;
   }
-  return () => { clearInterval(vgI); viewer?.ro?.disconnect(); viewer?.dispose(); };
+  return () => { clearInterval(vgI); clearInterval(liveI); clearTimeout(twT); viewer?.ro?.disconnect(); viewer?.dispose(); };
 }
 
 // ---- Arte 2D para las tarjetas ----
